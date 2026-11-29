@@ -1,0 +1,124 @@
+<!--meta
+{
+  "id": "60-percent-keyboard",
+  "lang": "de",
+  "slug": "60-prozent-tastatur",
+  "title": "60-Prozent-Tastatur: Fn-Ebene, HHKB und 60 vs. 65 vs. 75 %",
+  "description": "Eine 60-%-Tastatur behält Buchstaben, Zahlen und Modifikatoren und legt Pfeile und F-Tasten auf eine Fn-Ebene. Tastenzahl, HHKB, 60 vs. 65 vs. 75 %, Modelle.",
+  "h1": "60-%-Tastatur: was sie behält, was sie streicht und was auf Ebenen wandert",
+  "keyword": "60 Tastatur",
+  "keywords_secondary": ["60 Prozent Tastatur", "Gaming Tastatur 60 Prozent", "Tastatur 60 Prozent", "60-%-Tastatur kabellos", "HHKB Layout"],
+  "summary": "Eine 60-%-Tastatur behält nur den Buchstabenblock einer Tastatur in voller Größe: Buchstaben, Zahlenreihe und Modifikatortasten, auf ANSI etwa 61 Tasten. Funktionsreihe, Pfeiltasten, Navigationstasten und Nummernblock fallen weg und liegen auf einer Fn-Ebene. Das HHKB-Layout ist eine Variante mit 60 Tasten und Strg neben dem A. Die Tastaturdatenbank von petitdoigt führt 79 Tastaturen mit 60 %, 30 davon kabellos.",
+  "faq": [
+    {"q": "Wie viele Tasten hat eine 60-%-Tastatur?", "a": "Auf ANSI meist 61, laut Deskthority-Wiki. In der Tastaturdatenbank von petitdoigt nennen 22 der 79 Tastaturen mit 60 % eine Tastenzahl: 11 geben 61 an und 7 geben 60 an, die Zahl jedes HHKB. Einige als 60 % verkaufte Tastaturen nennen 63 oder 64 Tasten; die MOUNTAIN Everest 60 nutzt die zusätzlichen Tasten für Pfeile."},
+    {"q": "Hat eine 60-%-Tastatur Pfeiltasten?", "a": "Eigene Pfeiltasten hat sie keine. Die Pfeile liegen auf einer Ebene: Du hältst Fn und drückst eine andere Taste. Auf Corsairs K70 PRO MINI Wireless macht die gehaltene rechte Fn-Taste aus WASD Pfeiltasten, und das HHKB erreicht Pfeile und Funktionstasten über Fn. Eine 65-%-Tastatur bringt eigene Pfeiltasten mit."},
+    {"q": "Was ist der Unterschied zwischen einer 60-%- und einer 65-%-Tastatur?", "a": "Eine 65-%-Tastatur ist laut Deskthority-Wiki eine 60-%-Tastatur mit eigenen Pfeiltasten, und Corsair ergänzt, dass sie meist auch Entf, Bild auf und Bild ab behält. Deskthority zählt 61 Tasten bei 60 % und 69 bei 65 %."},
+    {"q": "Welche ist die beste 60-%-Tastatur?", "a": "RTINGS nennt die Wooting 60HE v2 die beste 60-%-Tastatur, die NuPhy Air60 HE seine Wahl in der Mittelklasse, die MonsGeek FUN60 Ultra seine Budget-Wahl und die ROYAL KLUDGE RK61 seine günstigste Empfehlung. Die ersten drei nutzen magnetische Switches mit einstellbarem Auslösepunkt."},
+    {"q": "Ist eine 60-%-Tastatur gut zum Zocken und zum Schreiben?", "a": "Corsair empfiehlt sie vor allem für Ego-Shooter, und in der petitdoigt-Datenbank haben 35 der 79 Modelle einen einstellbaren Auslösepunkt, 33 Rapid Trigger. Zum Schreiben behält sie jeden Buchstaben, jede Ziffer und jede Modifikatortaste an der gewohnten Stelle. Corsair warnt, dass Vielschreiber, die Pfeiltasten brauchen, sie vermissen könnten, weil Fn-Kürzel nie so bequem sind wie eigene Tasten."},
+    {"q": "Gibt es 60-%-Tastaturen mit deutschem Layout?", "a": "Die ISO-Form, die deutsche Tastaturen nutzen, bieten 20 der 79 Tastaturen mit 60 % in der Tastaturdatenbank von petitdoigt an, 70 gibt es in ANSI und 5 in JIS. Prüf beim Händler die genaue Beschriftung, denn ein Modell in ISO gibt es nicht automatisch mit ISO-DE. Umlaute und ß liegen auf einer 60-%-Tastatur an denselben Stellen wie auf einer großen deutschen Tastatur."}
+  ],
+  "sources": [
+    {"title": "Deskthority wiki: Compact keyboard", "url": "https://deskthority.net/wiki/Compact_keyboard"},
+    {"title": "Corsair: Keyboard sizes explained", "url": "https://www.corsair.com/explorer/gamer/keyboards/keyboard-sizes-explained/"},
+    {"title": "QMK documentation: Keymap overview", "url": "https://docs.qmk.fm/keymap"},
+    {"title": "VIA", "url": "https://www.caniusevia.com/"},
+    {"title": "Wikipedia: Happy Hacking Keyboard", "url": "https://en.wikipedia.org/wiki/Happy_Hacking_Keyboard"},
+    {"title": "Deskthority wiki: Happy Hacking Keyboard", "url": "https://deskthority.net/wiki/Happy_Hacking_Keyboard"},
+    {"title": "HHKB: Professional HYBRID Type-S", "url": "https://www.hhkeyboard.com/uk/products/hybrid-type-s"},
+    {"title": "HHKB: Studio (Ricoh store)", "url": "https://store.pfu-us.ricoh.com/cg01000-310002/"},
+    {"title": "PC Gamer: HHKB Professional Hybrid Type-S review", "url": "https://www.pcgamer.com/hhkb-professional-hybrid-type-s-review/"},
+    {"title": "Tom's Hardware: HHKB Professional Hybrid Type-S Snow review", "url": "https://www.tomshardware.com/reviews/hhkb-professional-hybrid-type-s-snow-review-pretty-white-and-very-niche"},
+    {"title": "RTINGS: The 4 Best 60% Keyboards", "url": "https://www.rtings.com/keyboard/reviews/best/60-percent"},
+    {"title": "RTINGS: ROYAL KLUDGE RK61 review", "url": "https://www.rtings.com/keyboard/reviews/royal-kludge/rk61"},
+    {"title": "Wooting: 60HE v2", "url": "https://wooting.io/wooting-60he-v2"},
+    {"title": "Wooting: 60HE+ Module", "url": "https://wooting.io/wooting-60he-module"},
+    {"title": "MOUNTAIN: Everest 60", "url": "https://mountain.gg/keyboards/everest-60"},
+    {"title": "Durgod: K330w", "url": "https://www.durgod.com/product/k330w-mint/"},
+    {"title": "MonsGeek: FUN60 Pro and Max", "url": "https://www.monsgeek.com/product/fun60-pro-max/"}
+  ],
+  "updated": "2026-11-28",
+  "try": {"label": "Trainiere die Buchstabentasten, die jede 60-%-Tastatur behält", "drill": "anchors"}
+}
+-->
+<p>Eine 60-%-Tastatur behält den Buchstabenblock einer Tastatur in voller Größe und sonst nichts: die Buchstaben, die Zahlenreihe und die Modifikatortasten wie Umschalt, Strg und Alt. Funktionsreihe, Pfeiltasten, Navigationstasten und Nummernblock fehlen, und viele 60-%-Tastaturen erreichen sie über eine zweite Ebene hinter einer Fn-Taste. Die Buchstaben liegen genau dort, wo ein Zehnfingerschreiber sie erwartet. Die <a href="db:keyboards">Tastaturdatenbank von petitdoigt</a> führt 79 Tastaturen mit 60 %.</p>
+
+<h2>Was ist eine 60-%-Tastatur?</h2>
+<p>Sie ist die kleinste verbreitete Größe, die das normale Schreibfeld behält. Das Deskthority-Wiki nennt 60 % die wohl bekannteste Größe und beschreibt sie als Tastatur, die nur den alphanumerischen Bereich der Standardtastatur umfasst: 61 Tasten auf ANSI, 59 % einer Tastatur in voller Größe. Corsair zählt als behaltene Tasten die alphanumerischen Tasten (Zahlenreihe und Buchstaben) und die Modifikatoren auf. Weil Pfeiltasten, Nummernblock und Funktionsreihe fehlen, ist sie laut Corsair eine sehr kleine Bauform.</p>
+<table>
+<caption>Was eine 60-%-Tastatur von der vollen Größe behält und wohin die fehlenden Tasten wandern</caption>
+<thead><tr><th scope="col">Tastengruppe</th><th scope="col">Auf einer 60-%-Tastatur</th><th scope="col">So erreichst du sie</th></tr></thead>
+<tbody>
+<tr><th scope="row">Buchstaben, Zahlenreihe, Satzzeichen</th><td>Behalten</td><td>Gleiche Positionen wie bei voller Größe</td></tr>
+<tr><th scope="row">Umschalt, Strg, Alt, Enter, Rücktaste</th><td>Behalten</td><td>Gleiche Positionen; das HHKB verschiebt Strg und Rücktaste</td></tr>
+<tr><th scope="row">F1 bis F12</th><td>Gestrichen</td><td>Fn-Ebene</td></tr>
+<tr><th scope="row">Pfeiltasten</th><td>Gestrichen</td><td>Fn-Ebene</td></tr>
+<tr><th scope="row">Einfg, Entf, Pos1, Ende, Bild auf, Bild ab</th><td>Gestrichen</td><td>Fn-Ebene</td></tr>
+<tr><th scope="row">Nummernblock</th><td>Gestrichen</td><td>Ein separater Block, den Corsair für Zahlenarbeit empfiehlt</td></tr>
+</tbody>
+</table>
+<p>Jede Tastatur der 60-%-Gruppe in der Datenbank hat versetzte Reihen, und 78 der 79 bestehen aus einem Stück. Die Ausnahme ist die geteilte <a href="db:keyboard/uhk-60-v2">UHK 60 v2</a>. Die meisten kommen fertig montiert: 73 Komplettmodelle, 4 Barebones und 2 Bausätze. Der Ratgeber zu <a href="guide:keyboard-sizes">Tastaturgrößen</a> ordnet 60 % auf der ganzen Leiter von Full Size bis 40 % ein.</p>
+
+<h2>Wie viele Tasten hat eine 60-%-Tastatur?</h2>
+<p>Auf ANSI meist 61, wobei die Hersteller den Namen dehnen. Von den 79 Tastaturen mit 60 % in der Datenbank nennen 22 eine Tastenzahl, und diese reicht von 59 bis 64.</p>
+<table>
+<caption>Tastenzahlen, die 60-%-Tastaturen in der petitdoigt-Datenbank angeben</caption>
+<thead><tr><th scope="col">Tasten</th><th scope="col">Tastaturen</th><th scope="col">Beispiele</th></tr></thead>
+<tbody>
+<tr><th scope="row">59</th><td>1</td><td><a href="db:keyboard/angry-miao-compact-touch">Angry Miao Compact Touch</a></td></tr>
+<tr><th scope="row">60</th><td>7</td><td>Jedes HHKB, etwa das <a href="db:keyboard/hhkb-professional-classic">HHKB Professional Classic</a>, und die <a href="db:keyboard/leopold-fc630mbt">Leopold FC630MBT</a></td></tr>
+<tr><th scope="row">61</th><td>11</td><td><a href="db:keyboard/durgod-k330w">Durgod K330w</a>, <a href="db:keyboard/keychron-k9-max">Keychron K9 Max</a>, <a href="db:keyboard/redragon-k617-fizz">Redragon K617 Fizz</a></td></tr>
+<tr><th scope="row">63</th><td>1</td><td><a href="db:keyboard/filco-majestouch-minila-r-convertible">Filco Majestouch MINILA-R Convertible</a></td></tr>
+<tr><th scope="row">64</th><td>2</td><td><a href="db:keyboard/mountain-everest-60">MOUNTAIN Everest 60</a>, <a href="db:keyboard/iqunix-ev63">IQUNIX EV63</a></td></tr>
+</tbody>
+</table>
+<p>MOUNTAIN nutzt die zusätzlichen Tasten der Everest 60 für Pfeile und verkauft einen separaten Nummernblock, der sich links oder rechts andocken lässt. Die Formen folgen denen der vollen Größe: Von den 79 Tastaturen gibt es 70 in ANSI, 20 in ISO und 5 in JIS. Deutsche Tastaturen mit ISO-DE gehören zur ISO-Gruppe, und auf ISO kommt eine Taste dazu. Wie sich die ersten beiden Formen unterscheiden, zeigt der Ratgeber <a href="guide:iso-vs-ansi">ANSI vs. ISO</a>.</p>
+
+<h2>Wie funktionieren Pfeiltasten und F-Tasten auf einer 60-%-Tastatur?</h2>
+<p>Sie liegen auf einer Ebene: Solange du Fn hältst, senden andere Tasten Pfeile, F-Tasten oder Navigationstasten. Corsair nennt als Beispiel seine K70 PRO MINI Wireless, bei der die gehaltene rechte Fn-Taste aus WASD Pfeiltasten macht, und räumt ein, dass solche Kürzel nie so einfach und ergonomisch sind wie eigene Tasten.</p>
+<p>Wie eine Ebene darunter funktioniert, zeigt die Firmware QMK. Ihre Dokumentation definiert die Fn-Taste als <code>MO(_FL)</code>, eine Taste, die auf die Ebene <code>_FL</code> wechselt, solange du sie hältst. Eine Tastenbelegung kann bis zu 32 Ebenen enthalten, und eine transparente Taste auf einer oberen Ebene reicht den Druck an die Ebenen darunter weiter, sodass du nur die Tasten neu belegst, die du brauchst. Auf Tastaturen mit QMK oder VIA belegst du diese Ebene selbst um, Tastaturen mit eigener Firmware nutzen die App des Herstellers.</p>
+<table>
+<caption>Firmware der 79 Tastaturen mit 60 % in der petitdoigt-Datenbank (eine Tastatur kann mehrere nennen)</caption>
+<thead><tr><th scope="col">Firmware</th><th scope="col">Tastaturen</th></tr></thead>
+<tbody>
+<tr><th scope="row">Eigene Firmware (App oder Einstellungen des Herstellers)</th><td>47</td></tr>
+<tr><th scope="row">VIA</th><td>14</td></tr>
+<tr><th scope="row">QMK</th><td>11</td></tr>
+<tr><th scope="row">ZMK</th><td>2</td></tr>
+<tr><th scope="row">Vial</th><td>2</td></tr>
+<tr><th scope="row">Keine Angabe</th><td>19</td></tr>
+</tbody>
+</table>
+<p>VIA gibt an, mit mehr als 1.400 Tastaturen zu funktionieren und sich leicht zu weiteren QMK-Tastaturen hinzufügen zu lassen. Die 60-%-Tastaturen von Keychron, etwa die <a href="db:keyboard/keychron-v4-max">V4 Max</a>, nennen QMK und VIA. HHKB setzt auf ein eigenes Werkzeug: Die Belegungen werden laut HHKB im HHKB selbst geschrieben und gespeichert, und die Software braucht eine USB-Verbindung zu einem Computer mit Windows oder macOS.</p>
+
+<h2>Was ist das HHKB-Layout, und wie unterscheidet es sich von einer normalen 60-%-Tastatur?</h2>
+<p>Das HHKB-Layout ist eine Anordnung mit 60 Tasten für die Arbeit unter Unix, mit Strg dort, wo die meisten Tastaturen die Feststelltaste haben. Das Happy Hacking Keyboard entwickelten der Informatiker Eiiti Wada und PFU Limited gemeinsam, vorgestellt wurde es laut Wikipedia am 20. Dezember 1996, mit einem Design, das auf Unix-Umgebungen zugeschnitten war. HHKB nennt die Anordnung auf seiner Seite zur Professional HYBRID Type-S ein nahezu symmetrisches, abgewandeltes US-ANSI-Layout mit 60 Tasten und setzt Strg links neben das <kbd>A</kbd>.</p>
+<p>Die übrigen Änderungen sitzen rechts. Laut Wikipedia liegt Entf direkt über Enter, die Rücktaste auf Fn plus Entf, und ein DIP-Schalter tauscht die beiden. Das Deskthority-Wiki schreibt der Lage der Fn-Taste zu, dass sie Funktions- und Pfeiltasten erreichbar macht. Das erste Modell von 1996 nutzte Gummidom-Schalter, die Professional-Reihe wechselte 2003 zu elektrostatisch-kapazitiven Topre-Switches, die der Ratgeber zu <a href="guide:topre-switches">Topre-Switches</a> vorstellt.</p>
+<p>Die Datenbank führt sechs Tastaturen von <a href="db:brand/hhkb">HHKB</a>, alle mit 60 Tasten. Das <a href="db:keyboard/hhkb-studio">HHKB Studio</a> ist das erste mit mechanischen Switches, in Hot-Swap-Sockeln für MX-Switches mit 3 oder 5 Pins, und hat zusätzlich einen Trackpoint. PC Gamer gab dem <a href="db:keyboard/hhkb-professional-hybrid-type-s">Professional HYBRID Type-S</a> 90 von 100 Punkten und merkte an, dass das Layout Eingewöhnung braucht. Tom's Hardware gab der Snow-Edition 3,5 von 5 Punkten und nannte sie teuer und speziell. Vier Tastaturen anderer Marken bieten ein Layout im HHKB-Stil an: die <a href="db:keyboard/kbdfans-agar">KBDfans Agar</a>, die <a href="db:keyboard/kbdfans-tofu60-3-0">Tofu60 3.0</a>, die <a href="db:keyboard/iqunix-tilly-60">IQUNIX TILLY 60</a> und die <a href="db:keyboard/vortex-m0110">Vortex M0110</a>.</p>
+
+<h2>60 vs. 65 vs. 75 %: welche Größe passt?</h2>
+<p>Entscheide nach den Tasten, die du ohne Nachdenken drückst. Eine 65-%-Tastatur ist laut Deskthority eine 60-%-Tastatur mit eigenen Pfeiltasten, und eine 75-%-Tastatur setzt die Funktionsreihe obendrauf.</p>
+<table>
+<caption>60, 65 und 75 % im Vergleich: Tastenzahl für ANSI laut Deskthority, Beschreibung laut Corsair, Zahlen aus der petitdoigt-Datenbank</caption>
+<thead><tr><th scope="col">Größe</th><th scope="col">ANSI-Tasten (Deskthority)</th><th scope="col">Behält</th><th scope="col">Tastaturen in der Datenbank</th><th scope="col">Davon kabellos</th><th scope="col">Häufigste angegebene Tastenzahl</th><th scope="col">Median des Listenpreises</th></tr></thead>
+<tbody>
+<tr><th scope="row">60 %</th><td>61</td><td>Buchstaben, Zahlenreihe, Modifikatortasten</td><td>79</td><td>30</td><td>61</td><td>119,99 US-$</td></tr>
+<tr><th scope="row">65 %</th><td>69</td><td>Dazu Pfeiltasten und meist Entf, Bild auf und Bild ab</td><td>133</td><td>64</td><td>68</td><td>119,99 US-$</td></tr>
+<tr><th scope="row">75 %</th><td>84</td><td>Dazu die Funktionsreihe; Druck, Rollen, Pause, Einfg und Ende fehlen oft</td><td>207</td><td>142</td><td>84</td><td>etwa 129 US-$</td></tr>
+</tbody>
+</table>
+<p>Laut Corsair sind die Tasten am rechten Rand einer 65-%-Tastatur weniger einheitlich, und wem 65 % zu wenige Tasten bietet und TKL zu breit für die Maus ist, dem empfiehlt Corsair 75 %. Der Median des Listenpreises ist in der Datenbank für 60 und 65 % gleich. Wenn du die Pfeiltasten täglich nutzt, bekommst du sie mit 65 % für 8 Tasten mehr nach Deskthoritys Zählung. Für Tabellen und andere Zahlenarbeit empfiehlt Corsair einen separaten Nummernblock.</p>
+
+<h2>Für wen eignet sich eine 60-%-Tastatur?</h2>
+<p>Tester nennen Ego-Shooter-Spieler und alle, die ihre Tastatur mitnehmen. Corsair empfiehlt 60 % für Gamer, die vor allem Ego-Shooter spielen, und hält sie für weniger geeignet für Leute, die beruflich schreiben und dabei Pfeiltasten brauchen. RTINGS fand die <a href="db:keyboard/royal-kludge-rk61">ROYAL KLUDGE RK61</a> leicht zu transportieren und merkt an, dass manche die fehlenden Pfeiltasten stören dürften.</p>
+<p>Die Datenbank zeigt die Ausrichtung aufs Gaming. Von den 79 Tastaturen mit 60 % haben 35 einen einstellbaren Auslösepunkt, eine Funktion von Hall-Effect- und anderen analogen Switches, mit der du festlegst, wo jede Taste auslöst, und 33 bieten Rapid Trigger. Dieser Anteil von 44 % mit einstellbarem Auslösepunkt ist der höchste aller Größen in der Datenbank. Die Technik erklärt der Ratgeber zu <a href="guide:hall-effect-switches">Hall-Effect-Switches</a>. Nur 4 der 79 sind Low-Profile-Tastaturen.</p>
+<p>Zum Zehnfingerschreiben liegen Grundreihe, Zahlenreihe und Modifikatortasten dort, wo sie auch auf einer Tastatur in voller Größe liegen. Der Ratgeber zum <a href="guide:touch-typing">Zehnfingersystem</a> behandelt diesen Block, und die <a href="app:anchors">Übung Anker</a> von petitdoigt trainiert jeden Finger von seiner Grundtaste aus auf den Tasten, die jede 60-%-Tastatur behält.</p>
+
+<h2>Welche sind die besten 60-%-Tastaturen?</h2>
+<p>Switch-Art, Verbindung, Hot-Swap-Sockel und Layout entscheiden. Die Liste der besten 60-%-Tastaturen von RTINGS, aktualisiert im Oktober 2026, nennt vier:</p>
+<ul>
+<li><strong><a href="db:keyboard/wooting-60he-v2">Wooting 60HE v2</a></strong>, laut RTINGS die beste 60-%-Tastatur: außergewöhnlich niedrige Latenz, magnetische Switches mit einstellbarem Auslöse- und Rückstellpunkt, eine Konfigurationssoftware, die RTINGS zu den besten der Branche zählt, und vier Jahre Garantie. Sie arbeitet nur mit Kabel.</li>
+<li><strong><a href="db:keyboard/nuphy-air60-he">NuPhy Air60 HE</a></strong>, die Wahl in der Mittelklasse: magnetische Switches in einem flachen Gehäuse, nur mit Kabel, ein Jahr Garantie.</li>
+<li><strong><a href="db:keyboard/monsgeek-fun60-ultra">MonsGeek FUN60 Ultra</a></strong>, die Budget-Wahl, mit Aluminiumgehäuse, optionalem Funk und einer Leistung, die laut RTINGS fast an die Wooting 60HE v2 heranreicht. Ihre TMR-Version nimmt auch mechanische Switches.</li>
+<li><strong>ROYAL KLUDGE RK61</strong>, die günstigste Empfehlung, mit Hot-Swap-Sockeln und einer kabellosen Version, aber mit deutlich höherer Latenz als die anderen.</li>
+</ul>
+<p>Die Datenbank zeigt das breitere Feld. Von den 79 Tastaturen verbinden sich 30 kabellos, 42 haben Hot-Swap-Sockel irgendeiner Art und 65 nennen einen Preis, von 29,99 US-$ für die <a href="db:keyboard/monsgeek-fun60-pro">MonsGeek FUN60 Pro</a> bis 559 US-$ für die <a href="db:keyboard/angry-miao-retro-63-rt">Angry Miao Retro 63 RT</a>, mit einem Median von 119,99 US-$. Wooting verkauft außerdem das <a href="db:keyboard/wooting-60he-plus-module">60HE+ Module</a>, eine nackte Platine im GH60-Format ohne Gehäuse, Switches und Keycaps. Um die Liste mit eigenen Worten zu durchsuchen, tipp etwas wie „kabellose 60-%-Tastatur mit Hot-Swap unter 150 US-$“ in den <a href="db:finder">Tastaturfinder</a>. Die Datenbank hat 11 Tastaturen, die zu dieser Beschreibung passen, darunter die Keychron V4 Max und die MonsGeek FUN60 Ultra. Die Ratgeber zur <a href="guide:wireless-mechanical-keyboard">kabellosen mechanischen Tastatur</a> und zur <a href="guide:hot-swappable-keyboard">Hot-Swap-Tastatur</a> behandeln diese beiden Merkmale.</p>

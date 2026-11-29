@@ -18,6 +18,7 @@ import { DB_LANGS, OG_LOCALE, RECORD_LANGS, recLang, recordText } from './i18n.m
 import { strings } from './strings.mjs';
 import { parseGuide } from '../guides/content.mjs';
 import { STRINGS as GUIDE_STRINGS } from '../guides/strings.mjs';
+import { appPath, trainerHref } from '../app-pages/pages.mjs';
 
 const SITE = 'https://petitdoigt.ca';
 const repo = join(import.meta.dirname, '..', '..');
@@ -129,12 +130,12 @@ ${image ? `<meta property="og:image" content="${esc(image)}">\n<meta property="o
 <body>
 <a class="skip" href="#content">${esc(t.skip)}</a>
 <header class="site-head">
-  <a class="brand" href="${u}">${MARK}<span>petitdoigt</span></a>
+  <a class="brand" href="${u}${appPath(lang)}">${MARK}<span>petitdoigt</span></a>
   <nav class="site-nav" aria-label="petitdoigt">
     ${nav('guides', `${lang}/`, g.guides)}
     ${nav('keyboards', hubPath('keyboards', lang), t.nav.keyboards)}
     ${nav('switches', hubPath('switches', lang), t.nav.switches)}
-    <a class="cap-button" href="${u}?lang=${lang}#words">${esc(g.start)}${ARROW}</a>
+    <a class="cap-button" href="${trainerHref(lang, u)}">${esc(g.start)}${ARROW}</a>
   </nav>
 </header>
 <main id="content">
@@ -442,7 +443,7 @@ function switchPage(L, s) {
       <h1>${esc(name)}</h1>
       <p class="lede">${esc(lede)}</p>
       ${photoFigure(L, s.id, alt, s.family ? `${maker.name} ${s.family}` : '')}
-      <p class="meta">${s.official_url ? `<a href="${esc(s.official_url)}" rel="noopener">${esc(t.makerPage(maker.name))}${OUT_ARROW}</a>` : ''}<span>${esc(t.nSources(s.sources.length, f.date(checkedOf(s) ?? CHECKED)))}</span><a href="${u}?lang=${lang}#words">${esc(t.soundsLink)}${ARROW}</a></p>
+      <p class="meta">${s.official_url ? `<a href="${esc(s.official_url)}" rel="noopener">${esc(t.makerPage(maker.name))}${OUT_ARROW}</a>` : ''}<span>${esc(t.nSources(s.sources.length, f.date(checkedOf(s) ?? CHECKED)))}</span><a href="${trainerHref(lang, u)}">${esc(t.soundsLink)}${ARROW}</a></p>
       ${note ? `<p class="note-line">${esc(note)}</p>` : ''}
       ${travelFigure(L, s)}
       ${sheet(L, s, groups)}

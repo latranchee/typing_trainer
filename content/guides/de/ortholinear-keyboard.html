@@ -1,0 +1,77 @@
+<!--meta
+{
+  "id": "ortholinear-keyboard",
+  "lang": "de",
+  "slug": "ortholineare-tastatur",
+  "title": "Ortholinear Keyboard: Planck, Ebenen, Keycaps und Firmware",
+  "description": "Was eine ortholineare Tastatur ist, welche Modelle das Gitter nutzen (Planck, Preonic, Equals 48, Keychron Q15 Max), Ebenen, Keycaps, QMK, VIA und ZMK.",
+  "h1": "Ortholineare Tastatur: das Gitter, die Modelle und worauf du achten solltest",
+  "keyword": "Ortholinear Keyboard",
+  "keywords_secondary": ["ortholineare Tastatur", "Ortho-Tastatur", "Planck Keyboard", "Split ortholinear", "40-%-Tastatur ortholinear"],
+  "summary": "Eine ortholineare Tastatur, englisch Ortholinear Keyboard, setzt ihre Tasten in ein gerades Gitter ohne Reihenversatz, sodass jede Taste direkt über und unter ihren Nachbarn sitzt. Das bekannteste Modell ist die OLKB Planck, ein 40-%-Gitter aus 12 Spalten und 4 Reihen mit 47 oder 48 Tasten, auf dem Lower und Raise Ebenen für Ziffern und Sonderzeichen erreichen. Gitter brauchen Keycaps mit einheitlichem Profil. Die meisten laufen mit QMK, oft mit VIA oder ZMK.",
+  "faq": [
+    {"q": "Was ist eine ortholineare Tastatur?", "a": "Eine Tastatur mit Tasten in einem starren Gitter aus geraden Reihen und Spalten, ohne seitlichen Versatz zwischen den Reihen. Switch and Click beschreibt perfekt ausgerichtete Reihen und Spalten mit meist gleich großen Tasten. Deskthority nennt die Anordnung ohne Versatz Matrix-Layout und schreibt, das Wort ortho-linear sei bei einer Bewertung der TypeMatrix entstanden."},
+    {"q": "Ist die Planck ortholinear?", "a": "Ja. QMK beschreibt die OLKB Planck als kompakten ortholinearen Bausatz im 40-%-Format (12x4), hergestellt und verkauft von OLKB und Massdrop. Switch and Click nennt ein Grid-Layout mit 48 Tasten in 4x12 und ein MIT-Layout mit 47 Tasten aus 3x12 und einer unteren Reihe mit 11 Tasten. ZSA verkaufte bis 2023 eine fertige Version, die Planck EZ."},
+    {"q": "Kann ich normale Keycaps auf einer ortholinearen Tastatur nutzen?", "a": "Viele Sets passen, aber das Profil zählt. Laut Switch and Click brauchen ortholineare Keycaps eine bestimmte Form und haben über alle Reihen dieselbe Höhe, weil ein Gitter keine geformten Reihen hat. Das MIT-Layout mit 47 Tasten braucht außerdem eine 2u-Leertaste. Prüf vor der Bestellung die Keycap-Liste des Bausatzes."},
+    {"q": "Haben ortholineare Tastaturen eine Zahlenreihe?", "a": "Kompakte wie die Planck mit vier Reihen haben keine: Die Ziffern liegen auf einer Ebene, die du erreichst, indem du Lower oder Raise hältst. Größere Gitter haben eine Zahlenreihe. splitkb gibt für seine ortholineare Aurora Helix eine Zahlenreihe und bis zu 64 Tasten an."},
+    {"q": "Welche Firmware nutzen ortholineare Tastaturen?", "a": "Die meisten nutzen QMK, laut Switch and Click kostenlos. Die Tastatur-Datenbank von petitdoigt führt QMK und KMK auf der Boardsource Equals 48, QMK und VIA auf der Keychron Q15 Max, QMK und ZMK auf der splitkb Aurora Helix und ZMK auf der kabellosen beekeeb FelixKeeb."}
+  ],
+  "sources": [
+    {"title": "Deskthority wiki: Ortholinear", "url": "https://deskthority.net/wiki/Ortholinear"},
+    {"title": "Deskthority wiki: Matrix layout", "url": "https://deskthority.net/wiki/Matrix_layout"},
+    {"title": "Switch and Click: Best ortholinear keyboards", "url": "https://switchandclick.com/best-ortholinear-keyboards/"},
+    {"title": "The Sweet Setup: A first impressions review of the Planck EZ 40 keyboard", "url": "https://thesweetsetup.com/a-first-impressions-review-of-the-planck-ez-40-keyboard/"},
+    {"title": "QMK firmware: Planck readme", "url": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/planck/readme.md"},
+    {"title": "QMK firmware: Planck default keymap", "url": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/planck/keymaps/default/keymap.c"},
+    {"title": "ZSA blog: Goodbye Planck EZ", "url": "https://blog.zsa.io/2307-goodbye-planck-ez/"},
+    {"title": "Keychron: Q15 Max", "url": "https://www.keychron.com/products/keychron-q15-max-qmk-wireless-custom-mechanical-keyboard"},
+    {"title": "Boardsource", "url": "https://boardsource.xyz/"},
+    {"title": "splitkb Aurora (GitHub)", "url": "https://github.com/splitkb/aurora"},
+    {"title": "Wikipedia: Ergonomic keyboard", "url": "https://en.wikipedia.org/wiki/Ergonomic_keyboard"},
+    {"title": "ZSA: Moonlander", "url": "https://www.zsa.io/moonlander"}
+  ],
+  "updated": "2026-11-28",
+  "try": {"label": "Übe jeden Finger von seiner Grundtaste aus", "drill": "anchors"}
+}
+-->
+<p>Eine ortholineare Tastatur setzt ihre Tasten in ein gerades Gitter: Reihen laufen von links nach rechts, Spalten von oben nach unten, und keine Reihe ist gegen die nächste verschoben. Die OLKB Planck hat die Form unter Tastatur-Bastlern bekannt gemacht, und heute verkauft eine Handvoll Hersteller Gitter-Tastaturen, einteilig wie geteilt. Den Vergleich mit reihen- und spaltenversetzten Tastaturen zieht der Ratgeber <a href="guide:staggered-vs-ortholinear-vs-columnar">ortholinear, reihen- oder spaltenversetzt</a>.</p>
+
+<h2>Was ist eine ortholineare Tastatur?</h2>
+<p>Eine ortholineare Tastatur hat keinen Versatz: Ihre Tasten bilden ein Gitter aus vollkommen geraden Reihen und Spalten. Deskthority definiert das Layout als eines ohne Versatz und nennt als andere Namen Matrix-Layout, ortho-linear und orthogonal. Eine reihenversetzte Tastatur verschiebt ihre Reihen nach dem Schreibmaschinenmuster um 1/2, 1/4 und 1/2 Taste, und das Gitter setzt all diese Versätze auf null.</p>
+<p>Die meisten Tasten einer solchen Tastatur sind gleich groß, mit der Leertaste als gelegentlicher Ausnahme. Versetzte Tastaturen bleiben die Regel, und Switch and Click nennt ortholineare eine Nischenwahl. Ein Gitter kann groß sein: Die <a href="db:keyboard/keychron-q15-max">Keychron Q15 Max</a> ist eine ortholineare Tastatur ganz aus Metall mit zwei Drehreglern, und die <a href="db:keyboard/splitkb-aurora-helix">splitkb Aurora Helix</a> ist eine ortholineare Split-Tastatur mit bis zu 64 Tasten, Zahlenreihe und bis zu zwei Drehgebern.</p>
+<p>Manche glauben, Matrix-Layouts linderten RSI-Beschwerden, und Deskthority hat dazu keine Forschung gefunden. Keine der hier ausgewerteten Quellen zeigt, dass das Gitter Verletzungen verhindert oder behandelt.</p>
+
+<h2>Was ist die Planck, und wie funktioniert eine ortholineare 40-%-Tastatur?</h2>
+<p>Die Planck ist laut QMK-Readme ein ortholinearer 12x4-Bausatz mit 47 oder 48 Tasten, hergestellt und verkauft von OLKB und Massdrop, und die Tastatur, die die meisten Ratgeber meinen, wenn sie von einer ortholinearen Tastatur sprechen. Sie hat zwölf Spalten und vier Reihen. Switch and Click nennt zwei Layouts: ein Grid-Layout mit 48 Tasten in 4x12 und ein MIT-Layout mit 47 Tasten aus 3x12 und einer unteren Reihe mit 11 Tasten.</p>
+<p>Die Standard-Keymap von QMK legt eine QWERTY-Belegung auf die Grundebene: oben <kbd>Tab</kbd>, dann <kbd>Q</kbd> bis <kbd>P</kbd>, dann <kbd>Bksp</kbd>; in der Grundreihe <kbd>Esc</kbd> und <kbd>A</kbd> bis <kbd>'</kbd>; darunter <kbd>Shift</kbd>, <kbd>Z</kbd> bis <kbd>/</kbd> und <kbd>Enter</kbd>; ganz unten <kbd>Ctrl</kbd>, <kbd>Alt</kbd>, <kbd>GUI</kbd>, <kbd>Lower</kbd>, <kbd>Space</kbd>, <kbd>Raise</kbd> und die Pfeiltasten. Eine Zahlenreihe gibt es nicht. Die Raise-Ebene dieser Keymap trägt die Ziffern <kbd>1</kbd> bis <kbd>0</kbd>, Minus, Gleichheitszeichen, Klammern, Backslash und Funktionstasten; die Lower-Ebene trägt die Zeichen mit Umschalt und dieselben Funktionstasten. Laut dem Tester der Planck EZ bei The Sweet Setup kann die Tastatur über 30 programmierbare Ebenen tragen, und Raise und Lower neben der Leertaste erreichen die beiden Standardebenen.</p>
+<p>Ebenen ändern die Fingerarbeit: Für eine Ziffer hältst du <kbd>Raise</kbd> mit einem Daumen und drückst die Ziffer mit einem Finger. Der Tester von The Sweet Setup tippte nach weniger als einem Tag wieder normal schnell und brauchte etwa zwei Wochen, bis die Ebenen im Muskelgedächtnis saßen. Switch and Click schätzt die Umgewöhnung an die Form selbst länger: Wochen oder Monate, mit langsamerem und fehleranfälligerem Tippen am Anfang. Größere Gitter behalten eine Zahlenreihe und sparen sich den Umweg über die Ebenen.</p>
+<p>ZSAs <a href="db:keyboard/zsa-planck-ez">Planck EZ</a>, eine fertig gebaute Version mit 47 Tasten, entstanden zusammen mit Jack Humbert, wurde im August 2023 eingestellt. Laut ZSAs Abschiedsbeitrag hat sich die Tastatur nie besonders gut verkauft und kam trotz jahrelanger Mühe kommerziell nicht in Gang.</p>
+
+<h2>Welche Tastaturen sind ortholinear?</h2>
+<p>Fünf Tastaturen in der <a href="db:keyboards">Tastatur-Datenbank von petitdoigt</a> sind ortholinear, drei einteilig und zwei geteilt. Switch and Click nennt außerdem OLKB Planck und Preonic, die QMK und die Testseite beschreiben und die Datenbank nicht führt.</p>
+<table>
+<caption>Ortholineare Tastaturen, wie Hersteller und Tester sie beschreiben (Daten geprüft am 23. November 2026)</caption>
+<thead><tr><th scope="col">Tastatur</th><th scope="col">Form</th><th scope="col">Tasten</th><th scope="col">Firmware</th><th scope="col">Hinweise</th></tr></thead>
+<tbody>
+<tr><th scope="row">OLKB Planck</th><td>Einteilig, 40 %</td><td>47 oder 48</td><td>QMK</td><td>12x4-Bausatz von OLKB und Massdrop; laut Switch and Click ein Bausatz zum Selbstbauen mit Hot-Swap-Platine</td></tr>
+<tr><th scope="row">OLKB Preonic</th><td>Einteilig, 60 %</td><td>Nicht angegeben</td><td>QMK</td><td>Bausatz mit Hot-Swap-Switches, RGB und zusätzlichen Footprints, laut Switch and Click</td></tr>
+<tr><th scope="row">ZSA Planck EZ</th><td>Einteilig, 40 %</td><td>47</td><td>QMK (Oryx)</td><td>Im August 2023 eingestellt</td></tr>
+<tr><th scope="row"><a href="db:keyboard/boardsource-equals-48">Boardsource Equals 48</a></th><td>Einteilig, 40 %</td><td>48</td><td>QMK, KMK</td><td>4x12-Gitter, CNC-gefrästes Aluminiumgehäuse, RP2040, MX-Hot-Swap ohne Angabe zu den Pins; bei der Prüfung ausverkauft</td></tr>
+<tr><th scope="row">Keychron Q15 Max</th><td>Einteilig</td><td>Nicht angegeben</td><td>QMK, VIA</td><td>Ganz aus Metall, zwei Drehregler; USB, Bluetooth und 2,4 GHz; MX-Hot-Swap (5-Pin); 229,99 US-$ im Keychron-Shop</td></tr>
+<tr><th scope="row">splitkb Aurora Helix</th><td>Geteilt</td><td>Bis zu 64</td><td>QMK, ZMK</td><td>Zahlenreihe, bis zu zwei Drehgeber; Bausatz mit MX- oder Choc-Hot-Swap</td></tr>
+<tr><th scope="row"><a href="db:keyboard/beekeeb-felixkeeb-choc">beekeeb FelixKeeb</a></th><td>Geteilt, kabellos</td><td>64</td><td>ZMK</td><td>Helix-Layout 5x12+4, Choc-v1-Hot-Swap; bei der Prüfung ausverkauft</td></tr>
+</tbody>
+</table>
+<p>Die ersten beiden Zeilen stammen von QMK und Switch and Click, die übrigen aus den Angeboten der Hersteller, wie die Tastatur-Datenbank von petitdoigt sie erfasst. Switch and Click zählt ZSA Moonlander und ErgoDox EZ zu den geteilten ortholinearen Tastaturen, ZSA selbst nennt die Moonlander spaltenversetzt. Diese Familie behandelt der Ratgeber zur <a href="guide:columnar-keyboard">spaltenversetzten Tastatur</a>. Eine Teilung ändert die Haltung der Hände und lässt das Gitter, wie es ist, deshalb bleiben die geteilten Modelle oben ortholinear. Den geteilten Teil erklärt der Ratgeber zur <a href="guide:split-keyboard">Split-Tastatur</a>.</p>
+
+<h2>Passen normale Keycaps auf eine ortholineare Tastatur?</h2>
+<p>Meistens, wenn das Profil passt. Laut Switch and Click brauchen ortholineare Keycaps, also die Tastenkappen, eine bestimmte Form, damit sie richtig funktionieren, und haben über alle Reihen dieselbe Höhe. Die Keycaps der Planck EZ teilen ein einheitliches Profil (OEM Row 3), sodass jede Kappe ohne Formprobleme auf jeden Platz passt, wie The Sweet Setup anmerkt.</p>
+<p>Auch die Breite zählt: Das Grid-Layout mit 48 Tasten ist 4x12, und das MIT-Layout mit 47 Tasten hat eine untere Reihe mit 11 Tasten, die auf eine 12 Einheiten breite Tastatur nur mit einer breiteren Taste passt. Vergleich vor der Bestellung die Liste der Tasten, die der Bausatz braucht, mit dem Keycap-Set.</p>
+<p>Eine Tastatur mit Ebenen legt mehrere Zeichen auf eine Taste, deshalb zeigt die Beschriftung nur einen Teil dessen, was sie tippt. petitdoigt zeichnet am Bildschirm eine Tastatur mit Fingerfarben, und die <a href="app:anchors">Übung Anker</a> zeigt, welcher Finger jede Taste übernimmt. Sie erfasst, welche Tasten du drückst, und kann nicht sehen, mit welchem Finger.</p>
+
+<h2>Welche Firmware nutzen ortholineare Tastaturen?</h2>
+<p>Auf den meisten läuft QMK, auf manchen dazu VIA, KMK oder ZMK. QMK ist Open-Source-Firmware und laut Switch and Click kostenlos, und die Seite der Planck liegt in QMKs eigenem Repository, mit Build-Befehlen für jede Revision. Die Tastatur-Datenbank von petitdoigt erfasst QMK und VIA auf der Keychron Q15 Max, QMK und KMK auf der Equals 48, QMK und ZMK auf der Aurora Helix und ZMK auf der kabellosen FelixKeeb. Die Keychron Q15 Max stellst du in Keychrons Web-App ein, dem Keychron Launcher. ZSAs Tastaturen nutzen den Editor Oryx im Browser, und die Seite der Moonlander nennt bis zu 32 Ebenen.</p>
+<p>ZMK läuft auf der kabellosen FelixKeeb und der Bluetooth-fähigen Aurora Helix, QMK auf der kabelgebundenen Equals 48 und der Planck. Der Bausatz der Aurora Helix unterstützt beide Firmwares.</p>
+
+<h2>Passt eine ortholineare Tastatur zu dir?</h2>
+<p>Eine ortholineare Tastatur passt zu dir, wenn du gerade senkrechte Griffe willst und bereit bist, ein paar Gewohnheiten neu aufzubauen. Tester beschreiben eine Umgewöhnung von einem Tag bis zu mehreren Wochen, und die Buchstaben behalten meist ihre Finger: <kbd>B</kbd> sitzt direkt unter <kbd>G</kbd>, beim linken Zeigefinger, und <kbd>Y</kbd> über <kbd>H</kbd>, beim rechten Zeigefinger (mit deutscher Belegung liegt dort das <kbd>Z</kbd>). Der Ratgeber zur <a href="guide:finger-placement">Fingerhaltung auf der Tastatur</a> hat die ganze Grafik, und der Ratgeber zum <a href="guide:touch-typing">Zehnfingersystem</a> zeigt, wie du die Gewohnheit neu aufbaust. Der Ratgeber zu <a href="guide:keyboard-sizes">Tastaturgrößen</a> ordnet 40-%- und 60-%-Tastaturen unter den anderen Größen ein, und der Ratgeber zur <a href="guide:ergonomic-keyboard">ergonomischen Tastatur</a> wägt die Komfortversprechen ab. Der <a href="db:finder">Tastatur-Finder</a> listet die Gitter-Tastaturen der Tastatur-Datenbank von petitdoigt, wenn du eine beschreibst, etwa „ortholineare Tastatur mit Hot-Swap“.</p>

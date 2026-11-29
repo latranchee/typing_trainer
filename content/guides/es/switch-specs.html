@@ -1,0 +1,105 @@
+<!--meta
+{
+  "id": "switch-specs",
+  "lang": "es",
+  "slug": "fuerza-de-actuacion",
+  "title": "Fuerza de actuación del switch de teclado: gf, cN y recorrido",
+  "description": "Fuerza de actuación, punto de actuación, pre-recorrido, fuerza final y vida útil: qué dice la ficha de un switch de teclado, en gf y en cN.",
+  "h1": "Fuerza de actuación y punto de actuación: cómo leer la ficha de un switch",
+  "keyword": "fuerza de actuación",
+  "keywords_secondary": ["punto de actuación", "recorrido del switch", "pre-recorrido", "fuerza de actuación de un switch", "gf y cN"],
+  "summary": "La fuerza de actuación es la fuerza que necesita una tecla para que el switch registre la pulsación, y el punto de actuación es la profundidad a la que ocurre. Los fabricantes dan las fuerzas en gramos-fuerza (gf) o centinewtons (cN), y 1 gf equivale a unos 0,98 cN. El pre-recorrido llega hasta la actuación, y el recorrido total, hasta el fondo, donde se mide la fuerza final. Son cifras de los fabricantes y pueden diferir de las mediciones.",
+  "faq": [
+    {"q": "¿Qué es la fuerza de actuación?", "a": "Es la fuerza que necesita una tecla para que el switch registre la pulsación. Cherry anuncia 45 cN para su MX2A Red, y Razer, 45 g para su switch óptico lineal. La cifra corresponde a la fuerza en el punto de actuación; la fuerza al llegar al fondo se indica aparte."},
+    {"q": "¿Qué es el punto de actuación?", "a": "Es la profundidad a la que se registra la pulsación, también llamada distancia de actuación. La página del MX Red de Cherry indica 2,0 mm de pre-recorrido en un recorrido de 4 mm, y Razer anuncia 1,2 mm para su switch óptico lineal. Los teclados ajustables te dejan elegirlo por software, dentro de un margen como de 0,1 a 4,0 mm."},
+    {"q": "¿Qué diferencia hay entre el pre-recorrido y el recorrido total?", "a": "El pre-recorrido es lo que baja la tecla antes del punto de actuación, y el recorrido total llega hasta el fondo. Cherry indica 2,0 mm de pre-recorrido y 4,0 mm de recorrido total para el MX Red, y Kailh, 1,3 mm y 3,2 mm para el Choc v2 Red. Los switches ópticos cortos, como el OPX de Corsair, bajan a 1,0 mm de pre-recorrido."},
+    {"q": "¿Cuál es el mejor punto de actuación para jugar?", "a": "Las fuentes no dan un valor ideal. Un punto poco profundo, de 1,0 a 1,5 mm, responde antes; Wooting y Razer permiten ajustar de 0,1 a 4,0 mm tecla por tecla, y Corsair señala que la fuerza aumenta con la profundidad elegida. Los analistas valoran estos teclados por la latencia y el margen de ajuste, así que elige según el juego, la costumbre de tus dedos y las pulsaciones accidentales."},
+    {"q": "¿Qué diferencia hay entre gf y cN?", "a": "El gramo-fuerza y el centinewton son dos unidades de la misma magnitud. La wiki de Deskthority da 1 gf = 0,98 cN y 1 cN = 1,02 gf, valores tan próximos que los aficionados los tratan como equivalentes. Cherry escribe cN; Kailh, Gateron y la mayoría de los demás escriben gf."},
+    {"q": "¿Coinciden las fuerzas anunciadas con las mediciones?", "a": "No siempre. A4Tech anuncia su switch óptico LK Libra Orange con 40 gf, y TechPowerUp midió una fuerza de actuación media de unos 49 gf en 20 switches. Los fabricantes también dan tolerancias, como los 50 gf, más o menos 10, que Kailh indica para el Choc v2 Red, y ThereminGoat publica curvas de fuerza medidas."}
+  ],
+  "sources": [
+    {"title": "Deskthority wiki: Force curve", "url": "https://deskthority.net/wiki/Force_curve"},
+    {"title": "ThereminGoat: force-curves repository", "url": "https://github.com/ThereminGoat/force-curves"},
+    {"title": "ThereminGoat's Switches", "url": "https://www.theremingoat.com/"},
+    {"title": "Cherry: MX2A Red", "url": "https://www.cherry.de/en-gb/product/mx2a-red"},
+    {"title": "Cherry: MX2A Brown", "url": "https://www.cherry.de/en-gb/product/mx2a-brown"},
+    {"title": "Cherry: MX2A Blue", "url": "https://www.cherry.de/en-gb/product/mx2a-blue"},
+    {"title": "Cherry: MX ULP Tactile", "url": "https://www.cherry.de/en-gb/product/mx-ulp-tactile"},
+    {"title": "Cherry: switches", "url": "https://www.cherry.de/en-gb/products/switches"},
+    {"title": "Kailh: Choc v2 low profile switch", "url": "https://www.kailhswitch.com/mechanical-keyboard-switches/key-switches/kailh-low-profile-switch-choc-v2.html"},
+    {"title": "Kailh: Choc v1 tactile (Brown) low profile switches", "url": "https://www.kailhswitch.com/mechanical-keyboard-switches/low-profile-key-switches/tactile-mechanical-keyboard-switches.html"},
+    {"title": "Deskthority wiki: Kailh Choc V2", "url": "https://deskthority.net/wiki/Kailh_Choc_V2"},
+    {"title": "Wooting: Wooting 60HE v2", "url": "https://wooting.io/wooting-60he-v2"},
+    {"title": "Wooting: Lekker switch Linear60 (L60) V2", "url": "https://wooting.io/product/lekker-switch-l60-v2"},
+    {"title": "Wooting: Flaretech, the optical keyboard switch", "url": "https://wooting.io/post/flaretech-the-optical-keyboard-switch"},
+    {"title": "Razer: Razer Optical Switch", "url": "https://www.razer.com/razer-optical-switch"},
+    {"title": "Razer: Razer Analog Optical Switch", "url": "https://www.razer.com/technology/razer-analog-optical-switch"},
+    {"title": "Corsair: key switches compared", "url": "https://www.corsair.com/us/en/explorer/gamer/keyboards/corsair-key-switches-compared/"},
+    {"title": "Corsair: MGX magnetic key switches explained", "url": "https://www.corsair.com/us/en/explorer/gamer/keyboards/corsair-mgx-magnetic-key-switches-explained/"},
+    {"title": "TechPowerUp: Bloody B945 review, measurements", "url": "https://techpowerup.com/review/bloody-b945/4.html"},
+    {"title": "RTINGS: Wooting 60HE v2 review", "url": "https://www.rtings.com/keyboard/reviews/wooting/60he-v2-magnetic"},
+    {"title": "PC Gamer: Wooting 60HE v2 review", "url": "https://www.pcgamer.com/hardware/gaming-keyboards/wooting-60he-v2-review/"}
+  ],
+  "updated": "2026-11-28",
+  "try": {"label": "Practica en el navegador con cada tecla del color de su dedo", "drill": "words"}
+}
+-->
+<p>La ficha técnica de un switch de teclado mecánico trae unas pocas cifras: la fuerza que hace falta para activarlo, la profundidad a la que se activa, la fuerza al final del recorrido y una vida útil declarada. Cada una tiene un significado preciso, y cada fabricante usa sus propias unidades y etiquetas. Si lo que buscas es cómo se siente cada tipo de switch, consulta la guía de <a href="guide:linear-vs-tactile-vs-clicky">switches lineales, táctiles y clicky</a>.</p>
+
+<h2>¿Qué es la fuerza de actuación?</h2>
+<p>La fuerza de actuación es la fuerza con la que el switch registra la pulsación. También se llama fuerza de operación (operating force). La página de Cherry del MX2A Red indica 45 cN de fuerza de operación y repite esa cifra como fuerza de actuación en su tabla de características. Cuanto más alta es la cifra, más firme es la tecla.</p>
+<p>La fuerza cambia a lo largo del recorrido, así que una sola cifra describe un único momento. La wiki de Deskthority define la curva de fuerza como un gráfico con la fuerza en el eje vertical y el recorrido en el horizontal. Marca el punto de actuación (make) con un punto negro relleno y el punto de reinicio (release) con un punto hueco. La curva muestra además otros rasgos:</p>
+<ul>
+<li><strong>La precarga</strong> (preload) es la fuerza inicial, antes de que la tecla se mueva; según la wiki, evita una sensación floja.</li>
+<li><strong>La fuerza táctil</strong> es la que hay que vencer para pasar el bache (bump) de un switch táctil, y la actuación suele llegar justo después, cuando la fuerza cae. La wiki añade que en los switches táctiles la cifra anunciada suele ser esta fuerza táctil, la más fácil de medir.</li>
+<li><strong>La fuerza final</strong> (terminal force o bottom-out force) es la que opone la tecla al llegar al fondo.</li>
+<li><strong>La histéresis</strong> es la diferencia entre la curva de bajada y la de subida, sobre todo en los switches diseñados para tenerla.</li>
+</ul>
+<p>La página del Cherry MX Red indica una fuerza inicial de 30 cN, una fuerza de actuación de 45 cN y una fuerza final de 100 cN: el muelle (el resorte) empieza en 30 cN, llega a 45 cN en el punto de actuación y termina en 100 cN contra el fondo.</p>
+
+<h2>¿Qué son el punto de actuación, el pre-recorrido y el recorrido total?</h2>
+<p>El punto de actuación es la profundidad a la que la tecla se registra, medida desde arriba. El pre-recorrido es esa misma distancia, contada como lo que baja la tecla antes de activarse; el recorrido total llega hasta el fondo. La página del MX Red de Cherry da 2,0 mm de pre-recorrido y 4,0 mm de recorrido total, sin un punto de actuación aparte.</p>
+<table>
+<caption>Cifras de recorrido y de fuerza, en la unidad de cada fabricante</caption>
+<thead><tr><th scope="col">Switch</th><th scope="col">Fuerza en la actuación</th><th scope="col">Fuerza final</th><th scope="col">Pre-recorrido</th><th scope="col">Recorrido total</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="db:switch/cherry-mx2a-red">Cherry MX2A Red</a></th><td>45 cN</td><td>100 cN</td><td>2,0 mm</td><td>4,0 mm</td></tr>
+<tr><th scope="row"><a href="db:switch/cherry-mx2a-brown">Cherry MX2A Brown</a></th><td>45 cN (fuerza táctil de 55 cN)</td><td>80 cN</td><td>2,0 mm</td><td>4,0 mm</td></tr>
+<tr><th scope="row"><a href="db:switch/cherry-mx2a-blue">Cherry MX2A Blue</a></th><td>50 cN (fuerza táctil de 60 cN)</td><td>No indicada</td><td>2,2 mm</td><td>4,0 mm</td></tr>
+<tr><th scope="row"><a href="db:switch/kailh-choc-v2-red">Kailh Choc v2 Red</a></th><td>50 gf, con una tolerancia de más o menos 10</td><td>No indicada</td><td>1,3 mm</td><td>3,2 mm</td></tr>
+<tr><th scope="row"><a href="db:switch/razer-linear-optical">Razer Linear Optical</a></th><td>45 g</td><td>No indicada</td><td>1,2 mm</td><td>No indicado</td></tr>
+<tr><th scope="row">Corsair OPX</th><td>45 g</td><td>No indicada</td><td>1,0 mm</td><td>3,2 mm</td></tr>
+<tr><th scope="row"><a href="db:switch/wooting-lekker-l60-v2">Wooting Lekker L60 V2</a></th><td>40 gf al inicio de la pulsación</td><td>60 gf al final</td><td>Se ajusta por software</td><td>4,0 mm</td></tr>
+</tbody>
+</table>
+<p>Corsair dice que el OPX se activa a 1,0 mm, más o menos la mitad de los 2,0 mm de un switch mecánico típico, y Razer afirma que el punto de actuación de su switch óptico lineal, a 1,2 mm, es un 16,67 % más corto que el de los switches lineales estándar. Una distancia de actuación más corta responde a una pulsación menos profunda. La guía de <a href="guide:finger-placement">posición de los dedos</a> explica dónde descansa cada dedo entre pulsación y pulsación.</p>
+
+<h2>¿Qué diferencia hay entre gf y cN?</h2>
+<p>Son dos unidades de la misma magnitud. La wiki de Deskthority da 1 gf = 0,98 cN y 1 cN = 1,02 gf, y señala que los aficionados las tratan como equivalentes. Cherry escribe cN; Kailh, Gateron, Wooting y la mayoría de los demás fabricantes escriben gf, y Razer y Corsair, una simple g. Algunos fabricantes usan el newton, y los documentos antiguos de Estados Unidos pueden usar la onza.</p>
+<p>Como las dos unidades casi coinciden, un Cherry Red de 45 cN y un Gateron Red de 45 gf se diferencian en alrededor de 1 gramo-fuerza.</p>
+
+<h2>¿Coinciden las cifras de los fabricantes entre sí y con las mediciones?</h2>
+<p>Los fabricantes publican tolerancias, y algunos dan dos cifras para un mismo switch. Kailh anuncia el Choc v2 Red con 50 gf, más o menos 10. Las propias páginas de Cherry se contradicen en algunos switches: la del MX ULP Tactile indica 65 cN de fuerza de operación en sus puntos destacados y 52 cN en su tabla de características, y la hoja de datos del Ergo Clear da un punto de presión de 40 cN mientras su página de producto anuncia 55 cN.</p>
+<p>Las etiquetas también varían de un fabricante a otro. La página del <a href="db:switch/kailh-choc-v1-brown">Choc v1 Brown</a> de Kailh llama fuerza de actuación a los 60 gf (más o menos 10) y fuerza de operación a los 50 gf (más o menos 10), y la <a href="db:switches">base de datos de switches de petitdoigt</a> los registra como una fuerza táctil de 60 gf y una fuerza de actuación de 50 gf. Comprueba qué fuerza nombra una cifra antes de comparar dos switches.</p>
+<p>Existen mediciones independientes de algunos switches. TechPowerUp midió una fuerza de actuación media de unos 49 gf en 20 switches ópticos A4Tech LK Libra Orange, que A4Tech anuncia con 40 gf. Un solo modelo en una sola prueba basta para ver que puede haber diferencias y no dice con qué frecuencia aparecen.</p>
+<p>Para ver curvas medidas, ThereminGoat publica en GitHub un repositorio de curvas de fuerza de switches. La carpeta de cada switch contiene un PDF con la curva, una hoja XLSX con los datos procesados y un archivo CSV en bruto, y el autor pide que se le cite cuando alguien reutiliza los datos. Las curvas acompañan sus análisis detallados desde mayo de 2022. El repositorio está en <a href="https://github.com/ThereminGoat/force-curves">github.com/ThereminGoat/force-curves</a>, y el blog de análisis, en <a href="https://www.theremingoat.com/">theremingoat.com</a>.</p>
+
+<h2>¿Cuál es el mejor punto de actuación para jugar?</h2>
+<p>Ninguna fuente señala un punto de actuación ideal. La elección depende del juego, de cómo apoyas los dedos y de qué te cuesta más caro, una pulsación accidental o una respuesta tardía.</p>
+<table>
+<caption>Opciones de actuación según el fabricante</caption>
+<thead><tr><th scope="col">Switch</th><th scope="col">Ajuste</th><th scope="col">Lo que dice el fabricante</th></tr></thead>
+<tbody>
+<tr><th scope="row">Cherry MX Red</th><td>Fijo, 2,0 mm de pre-recorrido</td><td>Lineal, poca resistencia del muelle</td></tr>
+<tr><th scope="row">Corsair OPX</th><td>Fijo, 1,0 mm</td><td>Más corto que un switch típico de 2,0 mm</td></tr>
+<tr><th scope="row"><a href="db:switch/razer-analog-optical-gen-2">Razer Analog Optical (Gen-2)</a></th><td>De 0,1 a 4,0 mm por software</td><td>Incluye Rapid Trigger y actuación en dos pasos</td></tr>
+<tr><th scope="row"><a href="db:keyboard/wooting-60he-v2">Wooting 60HE v2</a></th><td>De 0,1 a 4,0 mm por tecla, en pasos de 0,1 mm</td><td>El Rapid Trigger reinicia y activa las teclas en cuanto mueves el dedo</td></tr>
+<tr><th scope="row"><a href="db:switch/corsair-mgx-hyperdrive">Corsair MGX Hyperdrive</a></th><td>De 0,1 a 3,8 mm en la tabla de Corsair</td><td>La fuerza sube de 30 g a 55 g según la profundidad elegida</td></tr>
+</tbody>
+</table>
+<p>Los analistas puntúan estos teclados por la latencia y el margen de ajuste. Para RTINGS, el Wooting 60HE v2 es un teclado para juegos sobresaliente, con una latencia muy baja y constante, y PC Gamer le pone un 93/100. Ninguno de los dos análisis recomienda un valor concreto en milímetros. La guía de <a href="guide:hall-effect-switches">teclados hall effect</a> explica cómo funcionan la actuación ajustable y el rapid trigger, y la de <a href="guide:optical-switches">switches ópticos</a> presenta las versiones que usan un haz de luz.</p>
+
+<h2>¿Qué significa la vida útil declarada?</h2>
+<p>La vida útil declarada es el número de pulsaciones que un switch aguanta según su fabricante. Cherry garantiza para el MX Red más de 100 millones de pulsaciones sin pérdida de calidad, y anuncia más de 50 millones para el MX ULP Tactile. Razer indica 100 millones para sus switches ópticos y compara esa cifra con un estándar del sector de 50 millones. Corsair anuncia 150 millones para el OPX y el MGX Hyperdrive, y 80 millones para el OPX Low-Profile. La base de datos de switches de petitdoigt registra 10 millones para algunos Kailh Choc v1 clicky y 50 millones para la mayoría de los Choc v2.</p>
+<p>Todas son afirmaciones de los fabricantes. Las fuentes consultadas aquí no incluyen ninguna prueba de durabilidad independiente, y la página comparativa de Wooting advierte de que sus propios datos pueden contener errores.</p>
+<p>La guía de <a href="guide:keyboard-switches">switches de teclado</a> explica cómo el sonido y el tacto de un switch se derivan de su tipo. petitdoigt ofrece en el navegador ejercicios con cada tecla del color de su dedo y sonidos de teclas grabados en 13 switches reales, que eliges en un menú desplegable de sus ajustes. El entrenador no afirma que ninguna especificación mejore tu velocidad.</p>

@@ -3,6 +3,7 @@ import type { SizeKind, SwitchKind } from '../core/keyboards';
 import { MODEL_MAX, SIZE_KINDS, SWITCH_KINDS, SWITCH_NAMES } from '../core/keyboards';
 import type { Lang } from '../core/lang';
 import { HANDLE } from '../core/online';
+import { atRoot } from '../core/root';
 import { ApiError, api } from '../net/api';
 import type { Online } from '../net/online';
 import { el } from './dom';
@@ -74,7 +75,7 @@ export class AccountView {
       return;
     }
     const parts = online.account ? this.signedIn() : this.signedOut();
-    parts.push(el('p.acct-foot', {}, el('a.acct-link.ctl', { href: `./privacy/#${this.lang()}`, target: '_blank', rel: 'noopener' }, o.privacy)));
+    parts.push(el('p.acct-foot', {}, el('a.acct-link.ctl', { href: atRoot(`privacy/#${this.lang()}`), target: '_blank', rel: 'noopener' }, o.privacy)));
     this.root.replaceChildren(...parts, this.models);
   }
 

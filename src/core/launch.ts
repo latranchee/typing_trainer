@@ -39,6 +39,25 @@ export function readLaunch(search: string): Launch {
   return launch;
 }
 
+/**
+ * The language a trainer page is written in: `<html data-ui="de">` on the copies served per
+ * language. The page at the root has none and follows the browser.
+ */
+export function pageLang(html: { dataset: Record<string, string | undefined> }): Lang | undefined {
+  const lang = html.dataset.ui ?? '';
+  return (LANGS as string[]).includes(lang) ? (lang as Lang) : undefined;
+}
+
+/**
+ * The browser's languages with `lang` first. The browser's own tags in that language keep
+ * their region, so es-ES still picks the Spanish layout and es-MX the Latin American one;
+ * the bare tag stands in when the browser names none.
+ */
+export function leadWith(lang: Lang, languages: readonly string[]): string[] {
+  const same = languages.filter((tag) => tag.toLowerCase().split('-')[0] === lang);
+  return [...(same.length ? same : [lang]), ...languages.filter((tag) => !same.includes(tag))];
+}
+
 /** The address without `lang` and `layout`, so a reload does not apply them again. Other parameters and the hash stay. */
 export function withoutLaunch(search: string, hash: string): string {
   const params = new URLSearchParams(search);

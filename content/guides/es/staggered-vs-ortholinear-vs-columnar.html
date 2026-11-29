@@ -1,0 +1,112 @@
+<!--meta
+{
+  "id": "staggered-vs-ortholinear-vs-columnar",
+  "lang": "es",
+  "slug": "teclado-ortolineal-escalonado-o-columnar",
+  "title": "Teclado ortolineal, escalonado o columnar: las diferencias",
+  "description": "Teclado ortolineal, escalonado o escalonado por columnas: desplazamiento de las teclas, recorrido de los dedos, qué dedo pulsa cada tecla, adaptación y modelos.",
+  "h1": "Teclado escalonado, ortolineal o columnar: qué cambia para tus dedos",
+  "keyword": "ortolineal vs escalonado",
+  "keywords_secondary": ["teclado ortolineal", "teclado escalonado", "escalonado por columnas", "teclado columnar", "escalonado por filas"],
+  "summary": "Un teclado escalonado desplaza cada fila en horizontal, herencia de las máquinas de escribir. Un teclado ortolineal elimina esos desplazamientos y alinea las teclas en una cuadrícula de filas y columnas rectas. Un teclado escalonado por columnas (columnar) mantiene columnas verticales y sube o baja cada una según el largo de su dedo. Cada forma cambia de dedo unas pocas teclas, sobre todo la B, la Y y las de los meñiques. Adaptarse lleva de días a meses.",
+  "faq": [
+    {"q": "¿Qué diferencia hay entre un teclado escalonado y uno ortolineal?", "a": "Un teclado escalonado desplaza cada fila de teclas hacia un lado respecto a la de abajo: media tecla, un cuarto y otra media en el patrón clásico de la máquina de escribir. Un teclado ortolineal no desplaza nada. Sus teclas forman una cuadrícula y cada columna sube recta. Deskthority llama a esa disposición sin escalonado una matriz (matrix layout)."},
+    {"q": "¿Qué es un teclado escalonado por columnas?", "a": "Es un teclado cuyas teclas forman columnas verticales rectas, cada una subida o bajada según el dedo que la usa. Deskthority describe columnas desplazadas en distinta medida para adaptarse mejor a cada dedo. El Corne, el Lily58, el Moonlander y el Glove80 son ejemplos."},
+    {"q": "¿Un teclado ortolineal es mejor para escribir?", "a": "Ninguna fuente demuestra una ventaja de velocidad ni de salud. Deskthority señala que hay quien cree que una disposición en matriz alivia los síntomas de las lesiones por esfuerzo repetitivo, pero no encontró investigaciones al respecto. Fabricantes y analistas describen alcances más cortos hacia la Y y la B. Wikipedia añade que las columnas verticales alargan otros alcances, así que el resultado depende de quien escribe."},
+    {"q": "¿Cuánto se tarda en acostumbrarse a un teclado ortolineal?", "a": "Los testimonios varían mucho. Un analista del Planck EZ recuperó su velocidad normal en menos de un día y necesitó unas dos semanas para que los atajos de capas le salieran solos. Switch and Click advierte de que acostumbrarse a una cuadrícula lleva semanas o meses, con una escritura más lenta y con más errores durante el cambio."},
+    {"q": "¿Un teclado split es un teclado ortolineal?", "a": "No necesariamente. Split significa dos mitades separadas; ortolineal y columnar describen cómo se colocan las teclas dentro de cada mitad. En la base de datos de teclados de petitdoigt, 65 de los 73 teclados escalonados por columnas son split, y también 2 de los 5 ortolineales. Algunos teclados de una sola pieza, como el Planck, son ortolineales."}
+  ],
+  "sources": [
+    {"title": "Deskthority wiki: Ortholinear", "url": "https://deskthority.net/wiki/Ortholinear"},
+    {"title": "Deskthority wiki: Staggering", "url": "https://deskthority.net/wiki/Staggering"},
+    {"title": "Deskthority wiki: Matrix layout", "url": "https://deskthority.net/wiki/Matrix_layout"},
+    {"title": "Wikipedia: Ergonomic keyboard", "url": "https://en.wikipedia.org/wiki/Ergonomic_keyboard"},
+    {"title": "Colemak Mod-DH", "url": "https://colemakmods.github.io/mod-dh/"},
+    {"title": "The Sweet Setup: A first impressions review of the Planck EZ 40 keyboard", "url": "https://thesweetsetup.com/a-first-impressions-review-of-the-planck-ez-40-keyboard/"},
+    {"title": "Switch and Click: Best ortholinear keyboards", "url": "https://switchandclick.com/best-ortholinear-keyboards/"},
+    {"title": "QMK firmware: Planck default keymap", "url": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/planck/keymaps/default/keymap.c"},
+    {"title": "QMK firmware: Planck readme", "url": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/planck/readme.md"},
+    {"title": "xcmkb docs: Why columnar staggered?", "url": "https://xcmkb-docs.gitbook.io/doc/why-columnar-staggered"},
+    {"title": "GitHub: foostan/crkbd (Corne)", "url": "https://github.com/foostan/crkbd"},
+    {"title": "ZSA: Moonlander", "url": "https://www.zsa.io/moonlander"},
+    {"title": "ZSA: Voyager", "url": "https://www.zsa.io/voyager"},
+    {"title": "Kinesis: Advantage2", "url": "https://kinesis-ergo.com/shop/advantage2/"},
+    {"title": "MoErgo: Glove80", "url": "https://www.moergo.com/pages/glove80"},
+    {"title": "Dygma: Defy", "url": "https://dygma.com/pages/defy"},
+    {"title": "Keychron: Q15 Max", "url": "https://www.keychron.com/products/keychron-q15-max-qmk-wireless-custom-mechanical-keyboard"},
+    {"title": "ZSA blog: Goodbye Planck EZ", "url": "https://blog.zsa.io/2307-goodbye-planck-ez/"}
+  ],
+  "updated": "2026-11-28",
+  "try": {"label": "Entrena un dedo cada vez en un teclado en pantalla", "drill": "anchors"}
+}
+-->
+<p>Escalonado, ortolineal y columnar son tres maneras de colocar las mismas teclas en un teclado. Un teclado escalonado desplaza cada fila hacia un lado. Un teclado ortolineal alinea todas las teclas en una cuadrícula. Un teclado escalonado por columnas, también llamado columnar, conserva las columnas verticales de la cuadrícula y sube o baja cada una para ajustarla a su dedo. La forma decide a qué teclas llega cada dedo. La guía de <a href="guide:finger-placement">qué dedo pulsa cada tecla</a> parte de un teclado escalonado, y la tabla de dedos de más abajo muestra lo que cambia con otra forma. Los desplazamientos se dan en unidades de tecla: una unidad (1u) es el ancho de una tecla de letra estándar.</p>
+
+<h2>¿Qué diferencia hay entre un teclado escalonado, uno ortolineal y uno columnar?</h2>
+<p>Cambia la dirección en la que se desplazan las teclas. Los teclados escalonados desplazan las filas hacia los lados, los ortolineales no desplazan nada y los columnares suben y bajan las columnas.</p>
+<figure data-figure="stagger-shapes"><figcaption>Las mismas letras QWERTY en tres formas, del color del dedo que las pulsa. La B, la N, la Y y la Z van rodeadas: son las teclas que sigue la tabla de dedos de más abajo. Los desplazamientos de columna del teclado split son un ejemplo; cada teclado columnar fija los suyos.</figcaption></figure>
+<table>
+<caption>Las tres disposiciones de las teclas</caption>
+<thead><tr><th scope="col">Disposición</th><th scope="col">Qué se desplaza</th><th scope="col">Desplazamientos</th><th scope="col">Columnas</th></tr></thead>
+<tbody>
+<tr><th scope="row">Escalonado por filas (patrón de la máquina de escribir)</th><td>Cada fila, hacia un lado, de izquierda a derecha</td><td>1/2, 1/4 y 1/2 de tecla entre filas sucesivas</td><td>Se inclinan a la izquierda al subir</td></tr>
+<tr><th scope="row">Escalonado uniforme por filas</th><td>Cada fila, hacia un lado, siempre en la misma medida</td><td>1/4 de tecla (Filco Minila Air) o 1/2 tecla (teclados antiguos y de punto de venta)</td><td>Inclinadas</td></tr>
+<tr><th scope="row">Ortolineal (matriz)</th><td>Nada</td><td>0</td><td>Rectas, filas y columnas en cuadrícula</td></tr>
+<tr><th scope="row">Escalonado por columnas (columnar)</th><td>Cada columna, en vertical</td><td>Varían según la columna; Deskthority no da valores</td><td>Rectas, a distintas alturas</td></tr>
+</tbody>
+</table>
+<p>Deskthority describe el patrón clásico de la máquina de escribir como doblemente escalonado, y una disposición sin escalonado como matriz u «ortho-linear». Según la wiki, la palabra «ortho-linear» surgió en una evaluación del teclado TypeMatrix.</p>
+
+<h2>¿Por qué los teclados son escalonados?</h2>
+<p>Los teclados son escalonados porque las máquinas de escribir lo eran. El escalonado dejaba sitio a las uniones físicas entre cada tecla y el mecanismo interno de la máquina. Los desplazamientos permitían colocar las palancas de las teclas a la misma distancia unas de otras, y la altura de sus soportes limitaba cuánto podía moverse cada fila, lo que fijó el patrón irregular de 1/2, 1/4 y 1/2.</p>
+<p>Los ordenadores no tienen palancas, y el escalonado se quedó porque quienes ya habían aprendido con él podían cambiar de máquina sin esfuerzo. El artículo de Wikipedia sobre teclados ergonómicos dice también que la disposición escalonada puede obligar a movimientos y posturas incómodos y repetitivos, una afirmación que el propio artículo marca como posible investigación original.</p>
+<p>En un teclado ANSI, el patrón deja la fila guía un cuarto de tecla a la derecha de la fila superior de letras, y la fila inferior, media tecla a la derecha de la fila guía. El teclado español es ISO y comparte esos desplazamientos; la <a href="guide:iso-vs-ansi">guía de teclados ISO y ANSI</a> explica las teclas de los bordes que cambian entre normas, como la tecla de <kbd>&lt;</kbd> y <kbd>&gt;</kbd> junto a la Mayús izquierda.</p>
+
+<h2>¿Qué es un teclado ortolineal?</h2>
+<p>Un teclado ortolineal tiene las teclas en una cuadrícula rígida, de modo que cada fila y cada columna quedan alineadas con sus vecinas. Switch and Click habla de filas y columnas perfectamente alineadas, con casi todas las teclas del mismo tamaño y, a veces, la barra espaciadora como excepción. Son ejemplos el OLKB Planck, una cuadrícula de 12x4 con 47 o 48 teclas, y el <a href="db:keyboard/keychron-q15-max">Keychron Q15 Max</a>. La guía del <a href="guide:ortholinear-keyboard">teclado ortolineal</a> repasa los modelos.</p>
+<p>Como las teclas están alineadas, un dedo llega a la tecla de debajo de su tecla guía bajando en línea recta. Un analista del Planck EZ en The Sweet Setup dice que la cuadrícula acorta el camino de los dedos hacia teclas como la Y y la B, que en un teclado escalonado quedan en diagonal respecto a la fila guía.</p>
+
+<h2>¿Qué es un teclado escalonado por columnas?</h2>
+<p>Un teclado escalonado por columnas coloca las teclas en columnas rectas y desplaza cada columna en vertical para ajustarla a su dedo. La documentación de xcmkb lo describe como teclas alineadas en vertical dentro de cada columna, con un escalonado que sigue el largo natural de los dedos. ZSA dice que en sus teclados columnares el dedo llega a las teclas de encima y de debajo de la fila guía sin desviarse hacia los lados. Kinesis afirma que las columnas rectas siguen mejor el movimiento natural de los dedos que las filas escalonadas. Son afirmaciones de los fabricantes.</p>
+<p>Wikipedia señala el precio que se paga: las columnas verticales sin escalonado reducen el movimiento lateral de los dedos entre filas y alargan la distancia entre la posición neutra del índice y algunas de sus teclas secundarias. Desplazar cada columna según el largo de su dedo corrige ese segundo punto en teclados como el <a href="db:keyboard/open-source-corne">Corne</a>, el <a href="db:keyboard/zsa-moonlander">Moonlander</a> y el <a href="db:keyboard/moergo-glove80">Glove80</a>. Muchos teclados columnares añaden además grupos de teclas para los pulgares (thumb clusters). La guía del <a href="guide:columnar-keyboard">teclado escalonado por columnas</a> los recorre.</p>
+
+<h2>¿Qué dedo pulsa cada tecla en cada forma?</h2>
+<p>La mayoría de las letras se quedan con el dedo que ya las pulsa. Cambian las teclas que en un teclado escalonado quedaban entre dos columnas, y también parte del trabajo de los meñiques en los teclados con teclas para los pulgares. La tabla sigue el mapa de dedos de la <a href="guide:finger-placement">guía de posición de los dedos</a> y el mapa QWERTY del keymap de QMK por defecto del Planck, donde la columna izquierda lleva <kbd>Tab</kbd>, <kbd>Esc</kbd> y <kbd>Mayús</kbd> y las cinco columnas siguientes, de la <kbd>Q</kbd> a la <kbd>T</kbd>.</p>
+<table>
+<caption>Qué dedo pulsa cada tecla (deducido de los desplazamientos anteriores)</caption>
+<thead><tr><th scope="col">Tecla</th><th scope="col">Escalonado (ANSI)</th><th scope="col">Cuadrícula ortolineal</th><th scope="col">Columnar, con teclas de pulgar</th></tr></thead>
+<tbody>
+<tr><th scope="row"><kbd>B</kbd></th><td>Índice izquierdo, media tecla a la derecha de la <kbd>G</kbd>, así que tan cerca de la <kbd>H</kbd> como de la <kbd>G</kbd></td><td>Índice izquierdo, justo debajo de la <kbd>G</kbd></td><td>Índice izquierdo, debajo de la <kbd>G</kbd></td></tr>
+<tr><th scope="row"><kbd>N</kbd></th><td>Índice derecho, media tecla a la derecha de la <kbd>H</kbd></td><td>Índice derecho, justo debajo de la <kbd>H</kbd></td><td>Índice derecho, debajo de la <kbd>H</kbd></td></tr>
+<tr><th scope="row"><kbd>Y</kbd></th><td>Índice derecho, arriba y a la izquierda de la <kbd>H</kbd></td><td>Índice derecho, justo encima de la <kbd>H</kbd></td><td>Índice derecho, encima de la <kbd>H</kbd></td></tr>
+<tr><th scope="row"><kbd>Z</kbd></th><td>Meñique izquierdo, media tecla a la derecha de la <kbd>A</kbd></td><td>Meñique izquierdo, justo debajo de la <kbd>A</kbd></td><td>Meñique izquierdo, debajo de la <kbd>A</kbd></td></tr>
+<tr><th scope="row">Números del <kbd>1</kbd> al <kbd>0</kbd></th><td>Entre dos columnas de letras; hay tres métodos de digitación</td><td>En las cuadrículas con fila de números, justo encima de la columna de letras: el <kbd>1</kbd> sobre la <kbd>Q</kbd>, el <kbd>2</kbd> sobre la <kbd>W</kbd>, como en el método de columnas. El Planck de 4 filas no tiene fila de números</td><td>Suelen ir en una capa, porque los teclados de 3x6 como el Corne no tienen fila de números</td></tr>
+<tr><th scope="row"><kbd>Intro</kbd> y <kbd>Retroceso</kbd></th><td>Meñique derecho</td><td>Meñique derecho, en la columna exterior de la cuadrícula de 12 columnas</td><td>A menudo un pulgar: Kinesis pone <kbd>Intro</kbd>, <kbd>Espacio</kbd>, <kbd>Retroceso</kbd> y <kbd>Supr</kbd> en los grupos de pulgar</td></tr>
+</tbody>
+</table>
+<p>La fila inferior de un teclado escalonado queda media tecla a la derecha de la fila guía, lo que deja la <kbd>B</kbd> a medio camino entre la <kbd>G</kbd> y la <kbd>H</kbd>. El mapa se la da al índice izquierdo. En una cuadrícula o en un teclado columnar, la <kbd>B</kbd> queda justo debajo de la <kbd>G</kbd>, así que el mismo dedo conserva la tecla y el alcance se endereza. La fila de números es la que más cambia. La guía de posición de los dedos enseña tres formas de pulsarla en un teclado escalonado, y una cuadrícula con fila de números solo deja el método de columnas, porque cada número queda encima de la letra que su dedo ya pulsa.</p>
+<p>Los grupos de pulgar quitan trabajo a los meñiques. Dygma anuncia un grupo de 16 teclas para el pulgar en el <a href="db:keyboard/dygma-defy">Defy</a>, y MoErgo dice que las seis teclas de pulgar del Glove80 se alcanzan sin mover la palma. Pasar el <kbd>Intro</kbd>, el <kbd>Retroceso</kbd> o los modificadores a los pulgares exige reaprender, porque en el mapa de dedos los pulgares solo pulsan la barra espaciadora.</p>
+<p>Colemak-DH tiene una variante para teclados escalonados. Su angle mod desplaza la <kbd>Z</kbd>, la <kbd>X</kbd> y la <kbd>C</kbd> un puesto a la izquierda en la fila inferior para dar simetría a un teclado escalonado estándar, y la página de Mod-DH recomienda la asignación original para cualquier otro tipo de teclado, incluidos los ergonómicos y los ortolineales. La <a href="guide:colemak">guía del teclado Colemak</a> explica la distribución.</p>
+
+<h2>¿Cuánto se tarda en acostumbrarse a un teclado ortolineal o columnar?</h2>
+<p>Las fuentes hablan de un día a varios meses, y ninguna lo mide en un estudio. El analista de The Sweet Setup recuperó su velocidad normal en menos de un día con el Planck EZ, necesitó unas dos semanas para que los atajos de capas le resultaran naturales y ahora encuentra incómodos los teclados escalonados. Switch and Click advierte de que pasarse a un teclado ortolineal lleva semanas o meses, con una escritura más lenta y con más errores mientras tanto. Wikipedia dice que un teclado de columnas verticales puede exigir un periodo de adaptación mientras el usuario reeduca los movimientos de los dedos.</p>
+<p>Las cuadrículas del 40 % suman una segunda tarea a la forma: los números y los símbolos viven en capas, a las que se llega con una tecla Lower o Raise. Los teclados con más filas conservan la fila de números y se ahorran ese paso. El mapa de dedos de quien ya escribe al tacto se mantiene, así que la guía de <a href="guide:touch-typing">mecanografía al tacto</a> sigue siendo el punto de partida, y la de <a href="guide:type-without-looking">escribir sin mirar el teclado</a> ayuda a mantener la vista en la pantalla mientras se asientan los nuevos alcances.</p>
+<p>Si alguna de las tres formas es más sana sigue sin saberse. Deskthority señala que hay quien cree que las disposiciones en matriz ayudan con las lesiones por esfuerzo repetitivo, y no encontró investigaciones al respecto. Wikipedia cita la guía de la Universidad Cornell, según la cual hay pocas pruebas de que los teclados ergonómicos prevengan lesiones. Kinesis atribuye beneficios ergonómicos a su diseño inclinado y cóncavo en la página del producto y no cita ningún estudio.</p>
+
+<h2>¿Qué teclados usan cada forma?</h2>
+<p>La <a href="db:keyboards">base de datos de teclados de petitdoigt</a> recoge 989 teclados: 911 escalonados por filas, 73 escalonados por columnas y 5 ortolineales. Los columnares superan a los ortolineales por 73 a 5.</p>
+<table>
+<caption>Teclados de la base de datos de teclados de petitdoigt según la disposición de las teclas (comprobado el 2026-11-25)</caption>
+<thead><tr><th scope="col">Disposición</th><th scope="col">Teclados</th><th scope="col">Ejemplos</th><th scope="col">Forma</th></tr></thead>
+<tbody>
+<tr><th scope="row">Escalonado por filas</th><td>911</td><td>Casi todos los teclados completos, TKL, del 75 %, del 65 % y del 60 %</td><td>Casi todos de una pieza; 47 son split o en ángulo</td></tr>
+<tr><th scope="row">Ortolineal</th><td>5</td><td><a href="db:keyboard/zsa-planck-ez">ZSA Planck EZ</a> (47 teclas, descatalogado), <a href="db:keyboard/boardsource-equals-48">Boardsource Equals 48</a>, Keychron Q15 Max, <a href="db:keyboard/splitkb-aurora-helix">splitkb Aurora Helix</a>, <a href="db:keyboard/beekeeb-felixkeeb-choc">beekeeb FelixKeeb</a></td><td>3 de una pieza, 2 split</td></tr>
+<tr><th scope="row">Escalonado por columnas</th><td>73</td><td>Corne, <a href="db:keyboard/open-source-sofle">Sofle</a>, <a href="db:keyboard/open-source-lily58">Lily58</a>, <a href="db:keyboard/open-source-sweep">Ferris Sweep</a>, ZSA Moonlander y <a href="db:keyboard/zsa-voyager">Voyager</a>, MoErgo Glove80, <a href="db:keyboard/kinesis-advantage360">Kinesis Advantage360</a>, Dygma Defy</td><td>65 split, 7 de una pieza en ángulo, 1 de una pieza</td></tr>
+</tbody>
+</table>
+<p>La base de datos registra 72 de los 73 teclados columnares con grupo de pulgar y 23 con switches de perfil bajo. Las fuentes etiquetan las formas de manera distinta: Switch and Click clasifica el Moonlander y el ErgoDox EZ como teclados split ortolineales, mientras que ZSA dice que el Moonlander es columnar y Dygma describe el Defy como un diseño split columnar parecido a los teclados ortolineales. La base de datos sigue la descripción de cada fabricante.</p>
+<p>ZSA retiró el Planck EZ en agosto de 2023 porque, según la marca, nunca se vendió muy bien. La guía del <a href="guide:split-keyboard">teclado split</a> trata los diseños split de la familia columnar, la del <a href="guide:ergonomic-keyboard">teclado ergonómico</a>, la cuestión de la comodidad, y la de <a href="guide:keyboard-sizes">tamaños de teclado</a>, términos como 40 % y 60 %.</p>
+
+<h2>¿Qué forma elegir?</h2>
+<p>Una cuadrícula conserva el mapa de dedos de las letras y alinea cada tecla con la de arriba y la de abajo. Un teclado columnar desplaza las columnas según los dedos y, si tiene grupo de pulgar, añade tareas nuevas para los pulgares. Un teclado escalonado no exige ningún cambio y es, con diferencia, el que ofrece más modelos, juegos de keycaps y distribuciones físicas, entre ellas la ISO del teclado mecánico español: 911 de los 989 teclados de la base de datos de teclados de petitdoigt. El <a href="db:finder">buscador de teclados</a> filtra esa base de datos por forma cuando describes el teclado que quieres, por ejemplo «teclado split escalonado por columnas por menos de 300 US$».</p>
+<p>Los keycaps (las teclas o capuchones) limitan la elección en las cuadrículas: Switch and Click dice que los keycaps ortolineales necesitan una forma concreta para funcionar bien. petitdoigt dibuja en pantalla un teclado con cada tecla del color de su dedo, así que el ejercicio <a href="app:anchors">anclas</a> muestra qué dedo pulsa cada tecla. Registra las teclas que pulsas, pero no puede ver qué dedo usaste.</p>

@@ -17,6 +17,7 @@ import type {
 } from '../core/online';
 import type { TextKind } from '../core/texts';
 import type { CentileAnswer } from '../core/centile';
+import { ROOT } from '../core/root';
 
 /**
  * The page's side of the Worker's /api. The online parts live at petitdoigt.ca only: a copy
@@ -35,7 +36,7 @@ export class ApiError extends Error {
   }
 }
 
-const BASE = new URL('./api/', document.baseURI);
+const BASE = new URL('api/', ROOT);
 
 async function call<T>(method: string, path: string, body?: unknown): Promise<T> {
   let response: Response;

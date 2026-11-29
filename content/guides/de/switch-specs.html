@@ -1,0 +1,105 @@
+<!--meta
+{
+  "id": "switch-specs",
+  "lang": "de",
+  "slug": "ausloesekraft",
+  "title": "Auslösekraft und Auslösepunkt: Switch-Daten erklärt",
+  "description": "Was Auslösekraft, Auslösepunkt, Endkraft, Vorweg und Lebensdauer im Datenblatt eines Switches bedeuten, in gf und cN, und wie die Angaben im Test abschneiden.",
+  "h1": "Auslösekraft und Auslösepunkt: So liest du die Daten eines Switches",
+  "keyword": "Auslösekraft",
+  "keywords_secondary": ["Auslösepunkt", "Hubweg", "Vorweg", "Switch Gewicht", "gf und cN", "Betätigungskraft"],
+  "summary": "Die Auslösekraft ist die Kraft, die eine Taste braucht, damit der Anschlag zählt; der Auslösepunkt ist die Tiefe, in der das passiert. Hersteller geben Kräfte in Gramm-Kraft (gf) oder Zentinewton (cN) an, und 1 gf entspricht etwa 0,98 cN. Der Vorweg führt bis zur Auslösung, der Hubweg bis zum Anschlag, wo die Endkraft wirkt. Die Zahlen stammen von den Herstellern und können von Messungen abweichen.",
+  "faq": [
+    {"q": "Was ist die Auslösekraft?", "a": "Die Kraft, die eine Taste braucht, damit der Switch den Druck meldet. Cherry gibt für den MX2A Red 45 cN Betätigungskraft an, Razer für seinen linearen optischen Switch 45 g. Die Zahl gilt am Auslösepunkt; die Kraft am Ende des Hubwegs steht getrennt im Datenblatt."},
+    {"q": "Was ist der Auslösepunkt?", "a": "Die Tiefe im Tastenweg, in der ein Anschlag zählt, auch Auslöseweg genannt. Cherry nennt für den MX Red 2,0 mm Vorweg bei 4 mm Hubweg, Razer 1,2 mm für seinen linearen optischen Switch. Auf einstellbaren Tastaturen legst du ihn per Software fest, etwa zwischen 0,1 und 4,0 mm."},
+    {"q": "Was ist der Unterschied zwischen Vorweg und Hubweg?", "a": "Der Vorweg ist die Strecke, die eine Taste bis zum Auslösepunkt zurücklegt; der Hubweg reicht bis zum Anschlag. Cherry nennt für den MX Red 2,0 mm Vorweg und 4,0 mm Hubweg, Kailh für den Choc v2 Red 1,3 mm und 3,2 mm. Kurze optische Switches wie Corsairs OPX kommen auf 1,0 mm Vorweg."},
+    {"q": "Welcher Auslösepunkt ist der beste fürs Gaming?", "a": "Die Quellen nennen keinen besten Wert. Flache Punkte wie 1,0 bis 1,5 mm reagieren früher, Wooting und Razer lassen dich 0,1 bis 4,0 mm pro Taste einstellen, und Corsair weist darauf hin, dass die Kraft mit der gewählten Tiefe steigt. Tester bewerten Latenz und Einstellbereich, also wähl nach Spiel, Fingergewohnheit und Fehlanschlägen."},
+    {"q": "Was ist der Unterschied zwischen gf und cN?", "a": "Gramm-Kraft und Zentinewton sind zwei Einheiten für dieselbe Größe. Laut Deskthority-Wiki ist 1 gf etwa 0,98 cN und 1 cN etwa 1,02 gf, so nah beieinander, dass Enthusiasten sie gleichsetzen. Cherry schreibt cN, Kailh, Gateron und die meisten anderen schreiben gf."},
+    {"q": "Stimmen die Kraftangaben der Hersteller mit Messungen überein?", "a": "Nicht immer. A4Tech gibt seinen optischen Switch LK Libra Orange mit 40 gf an, TechPowerUp hat an 20 Exemplaren im Schnitt etwa 49 gf Auslösekraft gemessen. Hersteller nennen außerdem Toleranzen, etwa Kailh 50 gf plus/minus 10 für den Choc v2 Red, und ThereminGoat veröffentlicht gemessene Kraftkurven."}
+  ],
+  "sources": [
+    {"title": "Deskthority wiki: Force curve", "url": "https://deskthority.net/wiki/Force_curve"},
+    {"title": "ThereminGoat: force-curves repository", "url": "https://github.com/ThereminGoat/force-curves"},
+    {"title": "ThereminGoat's Switches", "url": "https://www.theremingoat.com/"},
+    {"title": "Cherry: MX2A Red", "url": "https://www.cherry.de/en-gb/product/mx2a-red"},
+    {"title": "Cherry: MX2A Brown", "url": "https://www.cherry.de/en-gb/product/mx2a-brown"},
+    {"title": "Cherry: MX2A Blue", "url": "https://www.cherry.de/en-gb/product/mx2a-blue"},
+    {"title": "Cherry: MX ULP Tactile", "url": "https://www.cherry.de/en-gb/product/mx-ulp-tactile"},
+    {"title": "Cherry: switches", "url": "https://www.cherry.de/en-gb/products/switches"},
+    {"title": "Kailh: Choc v2 low profile switch", "url": "https://www.kailhswitch.com/mechanical-keyboard-switches/key-switches/kailh-low-profile-switch-choc-v2.html"},
+    {"title": "Kailh: Choc v1 tactile (Brown) low profile switches", "url": "https://www.kailhswitch.com/mechanical-keyboard-switches/low-profile-key-switches/tactile-mechanical-keyboard-switches.html"},
+    {"title": "Deskthority wiki: Kailh Choc V2", "url": "https://deskthority.net/wiki/Kailh_Choc_V2"},
+    {"title": "Wooting: Wooting 60HE v2", "url": "https://wooting.io/wooting-60he-v2"},
+    {"title": "Wooting: Lekker switch Linear60 (L60) V2", "url": "https://wooting.io/product/lekker-switch-l60-v2"},
+    {"title": "Wooting: Flaretech, the optical keyboard switch", "url": "https://wooting.io/post/flaretech-the-optical-keyboard-switch"},
+    {"title": "Razer: Razer Optical Switch", "url": "https://www.razer.com/razer-optical-switch"},
+    {"title": "Razer: Razer Analog Optical Switch", "url": "https://www.razer.com/technology/razer-analog-optical-switch"},
+    {"title": "Corsair: key switches compared", "url": "https://www.corsair.com/us/en/explorer/gamer/keyboards/corsair-key-switches-compared/"},
+    {"title": "Corsair: MGX magnetic key switches explained", "url": "https://www.corsair.com/us/en/explorer/gamer/keyboards/corsair-mgx-magnetic-key-switches-explained/"},
+    {"title": "TechPowerUp: Bloody B945 review, measurements", "url": "https://techpowerup.com/review/bloody-b945/4.html"},
+    {"title": "RTINGS: Wooting 60HE v2 review", "url": "https://www.rtings.com/keyboard/reviews/wooting/60he-v2-magnetic"},
+    {"title": "PC Gamer: Wooting 60HE v2 review", "url": "https://www.pcgamer.com/hardware/gaming-keyboards/wooting-60he-v2-review/"}
+  ],
+  "updated": "2026-11-28",
+  "try": {"label": "Übe mit fingerfarbigen Wörtern im Browser", "drill": "words"}
+}
+-->
+<p>Das Datenblatt eines Switches nennt eine Handvoll Zahlen: die Kraft, bei der er auslöst, die Tiefe, in der das passiert, die Kraft am Ende des Hubs und eine Lebensdauer. Jede dieser Zahlen hat eine genaue Bedeutung, und die Hersteller schreiben sie in unterschiedlichen Einheiten und unter unterschiedlichen Namen. Wie sich die Switch-Typen anfühlen, erklärt der Ratgeber zu <a href="guide:linear-vs-tactile-vs-clicky">linearen, taktilen und clicky Switches</a>.</p>
+
+<h2>Was ist die Auslösekraft?</h2>
+<p>Die Auslösekraft ist die Kraft, bei der ein Switch den Tastendruck meldet. Manche Hersteller nennen sie Betätigungskraft (englisch operating force). Cherry gibt auf der Seite des MX2A Red eine Betätigungskraft von 45 cN an und führt denselben Wert in der Eigenschaftstabelle als Auslösekraft. Je höher die Zahl, desto fester geht die Taste. In Foren heißt dieser Wert oft einfach das Gewicht des Switches.</p>
+<p>Die Kraft ändert sich auf dem Weg nach unten, deshalb beschreibt eine einzelne Zahl nur einen Moment. Das Deskthority-Wiki definiert die Kraftkurve (force curve) als Grafik mit der Kraft auf der y-Achse und dem Weg auf der x-Achse. Der Auslösepunkt (make point) ist darauf ein ausgefüllter schwarzer Punkt, der Rücksetzpunkt (release point) ein hohler. Weitere Merkmale der Kurve:</p>
+<ul>
+<li><strong>Vorspannung</strong> (preload) ist die Kraft, die schon anliegt, bevor sich die Taste bewegt. Laut Wiki verhindert sie, dass sich die Taste lose und schlaff anfühlt.</li>
+<li><strong>Taktile Kraft</strong> ist die Kraft, die es braucht, um den Druckpunkt eines taktilen Switches zu überwinden. Die Auslösung folgt meist kurz danach, wenn die Kraft abfällt. Laut Wiki meint die angegebene Zahl bei taktilen Switches meist diese taktile Kraft, weil sie sich am leichtesten messen lässt.</li>
+<li><strong>Endkraft</strong> (terminal force oder bottom-out force) ist die Kraft am Ende des Hubwegs, wenn die Taste am Anschlag sitzt.</li>
+<li><strong>Hysterese</strong> heißt, dass sich die Kurven für Drücken und Loslassen unterscheiden, vor allem bei Switches, die darauf ausgelegt sind.</li>
+</ul>
+<p>Für den MX Red nennt Cherry eine Anfangskraft von 30 cN, eine Auslösekraft von 45 cN und eine Endkraft von 100 cN: Die Feder startet mit 30 cN, erreicht am Auslösepunkt 45 cN und liegt am Anschlag bei 100 cN.</p>
+
+<h2>Was bedeuten Auslösepunkt, Vorweg und Hubweg?</h2>
+<p>Der Auslösepunkt ist die Tiefe, in der die Taste auslöst, gemessen von der Ruhestellung oben. Der Vorweg (pre-travel) ist dieselbe Strecke, angegeben als Weg bis zur Auslösung; der Hubweg (total travel) ist der ganze Weg bis zum Anschlag. Cherry gibt für den MX Red 2,0 mm Vorweg und 4,0 mm Hubweg an und nennt keinen eigenen Auslösepunkt.</p>
+<table>
+<caption>Weg und Kraft, in der Einheit des jeweiligen Herstellers</caption>
+<thead><tr><th scope="col">Switch</th><th scope="col">Kraft bei Auslösung</th><th scope="col">Endkraft</th><th scope="col">Vorweg</th><th scope="col">Hubweg</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="db:switch/cherry-mx2a-red">Cherry MX2A Red</a></th><td>45 cN</td><td>100 cN</td><td>2,0 mm</td><td>4,0 mm</td></tr>
+<tr><th scope="row"><a href="db:switch/cherry-mx2a-brown">Cherry MX2A Brown</a></th><td>45 cN (taktile Kraft 55 cN)</td><td>80 cN</td><td>2,0 mm</td><td>4,0 mm</td></tr>
+<tr><th scope="row"><a href="db:switch/cherry-mx2a-blue">Cherry MX2A Blue</a></th><td>50 cN (taktile Kraft 60 cN)</td><td>Nicht angegeben</td><td>2,2 mm</td><td>4,0 mm</td></tr>
+<tr><th scope="row"><a href="db:switch/kailh-choc-v2-red">Kailh Choc v2 Red</a></th><td>50 gf, Toleranz plus/minus 10</td><td>Nicht angegeben</td><td>1,3 mm</td><td>3,2 mm</td></tr>
+<tr><th scope="row"><a href="db:switch/razer-linear-optical">Razer Linear Optical</a></th><td>45 g</td><td>Nicht angegeben</td><td>1,2 mm</td><td>Nicht angegeben</td></tr>
+<tr><th scope="row">Corsair OPX</th><td>45 g</td><td>Nicht angegeben</td><td>1,0 mm</td><td>3,2 mm</td></tr>
+<tr><th scope="row"><a href="db:switch/wooting-lekker-l60-v2">Wooting Lekker L60 V2</a></th><td>40 gf zu Beginn des Drucks</td><td>60 gf am Ende</td><td>Per Software einstellbar</td><td>4,0 mm</td></tr>
+</tbody>
+</table>
+<p>Laut Corsair löst OPX nach 1,0 mm aus, etwa halb so tief wie die 2,0 mm eines typischen mechanischen Switches, und laut Razer liegt der Auslösepunkt seines linearen optischen Switches mit 1,2 mm um 16,67 % kürzer als bei üblichen linearen Switches. Ein kürzerer Auslöseweg reagiert schon auf einen flacheren Druck. Wo jeder Finger zwischen zwei Anschlägen ruht, zeigt der Ratgeber zur <a href="guide:finger-placement">Fingerhaltung auf der Tastatur</a>.</p>
+
+<h2>Was ist der Unterschied zwischen gf und cN?</h2>
+<p>Beide Einheiten messen dieselbe Größe. Das Deskthority-Wiki rechnet 1 gf als 0,98 cN und 1 cN als 1,02 gf und merkt an, dass Enthusiasten die beiden als austauschbar behandeln. Cherry schreibt cN; Kailh, Gateron, Wooting und die meisten anderen Hersteller schreiben gf (Gramm-Kraft), Razer und Corsair ein schlichtes g. Manche Hersteller nutzen Newton, und ältere US-Dokumente geben auch Unzen an.</p>
+<p>Weil die Einheiten so nah beieinander liegen, trennt einen Cherry Red mit 45 cN und einen Gateron Red mit 45 gf etwa 1 Gramm Kraft.</p>
+
+<h2>Stimmen die Herstellerangaben untereinander und mit Messungen überein?</h2>
+<p>Hersteller geben Toleranzen an, und manche nennen für einen Switch zwei Zahlen. Kailh führt den Choc v2 Red mit 50 gf plus/minus 10. Bei einigen Switches widersprechen sich Cherrys eigene Seiten: Die Seite des MX ULP Tactile nennt in den Highlights 65 cN Betätigungskraft und in der Eigenschaftstabelle 52 cN. Beim Ergo Clear gibt das Datenblatt einen Druckpunkt von 40 cN an, die Produktseite 55 cN.</p>
+<p>Auch die Bezeichnungen unterscheiden sich. Kailh nennt auf der Seite des <a href="db:switch/kailh-choc-v1-brown">Choc v1 Brown</a> 60 plus/minus 10 gf die Auslösekraft (actuation force) und 50 plus/minus 10 gf die Betätigungskraft (operation force), und die <a href="db:switches">Switch-Datenbank von petitdoigt</a> erfasst das als taktile Kraft von 60 gf und Auslösekraft von 50 gf. Prüf vor jedem Vergleich, welche Kraft eine Zahl meint.</p>
+<p>Für einige Switches gibt es unabhängige Messungen. TechPowerUp hat an 20 optischen Switches vom Typ A4Tech LK Libra Orange im Schnitt etwa 49 gf Auslösekraft gemessen; A4Tech gibt 40 gf an. Ein Switch-Modell in einem Test zeigt, dass eine solche Lücke vorkommt, und sagt nichts darüber, wie oft.</p>
+<p>Gemessene Kurven veröffentlicht ThereminGoat in einem Repository auf GitHub. Jeder Switch-Ordner enthält die Kurve als PDF, die aufbereiteten Daten als XLSX-Tabelle und die Rohdaten als CSV-Datei, und der Autor bittet darum, genannt zu werden, wenn jemand die Daten weiterverwendet. Die Kurven stehen seit Mai 2022 in seinen ausführlichen Tests. Das Repository liegt unter <a href="https://github.com/ThereminGoat/force-curves">github.com/ThereminGoat/force-curves</a>, der Testblog unter <a href="https://www.theremingoat.com/">theremingoat.com</a>.</p>
+
+<h2>Welcher Auslösepunkt ist der beste fürs Gaming?</h2>
+<p>Keine Quelle nennt einen besten Auslösepunkt. Die Wahl hängt vom Spiel ab, davon, wie deine Finger auf den Tasten ruhen, und davon, ob dich versehentliche Anschläge mehr kosten als eine späte Reaktion.</p>
+<table>
+<caption>Einstellungen zur Auslösung nach Hersteller</caption>
+<thead><tr><th scope="col">Switch</th><th scope="col">Einstellung</th><th scope="col">Was der Hersteller sagt</th></tr></thead>
+<tbody>
+<tr><th scope="row">Cherry MX Red</th><td>Fest, 2,0 mm Vorweg</td><td>Linear, geringer Federwiderstand</td></tr>
+<tr><th scope="row">Corsair OPX</th><td>Fest, 1,0 mm</td><td>Kürzer als ein typischer Switch mit 2,0 mm</td></tr>
+<tr><th scope="row"><a href="db:switch/razer-analog-optical-gen-2">Razer Analog Optical (Gen-2)</a></th><td>0,1 bis 4,0 mm per Software</td><td>Mit Rapid Trigger und zweistufiger Auslösung</td></tr>
+<tr><th scope="row"><a href="db:keyboard/wooting-60he-v2">Wooting 60HE v2</a></th><td>0,1 bis 4,0 mm pro Taste, in Schritten von 0,1 mm</td><td>Rapid Trigger setzt Tasten zurück und löst sie aus, sobald du dich bewegst</td></tr>
+<tr><th scope="row"><a href="db:switch/corsair-mgx-hyperdrive">Corsair MGX Hyperdrive</a></th><td>0,1 bis 3,8 mm laut Corsairs Tabelle</td><td>Die Kraft steigt mit der gewählten Tiefe von 30 g auf 55 g</td></tr>
+</tbody>
+</table>
+<p>Tester bewerten solche Tastaturen nach Latenz und Einstellbereich. RTINGS nennt die Wooting 60HE v2 eine hervorragende Gaming-Tastatur mit extrem niedriger, gleichmäßiger Latenz, und PC Gamer gibt ihr 93/100. Keiner der beiden Tests bewertet einen bestimmten Millimeterwert. Wie einstellbare Auslösung und Rapid Trigger funktionieren, erklärt der Ratgeber zu <a href="guide:hall-effect-switches">Hall-Effect-Switches</a>; die Varianten mit Lichtschranke behandelt der Ratgeber zu <a href="guide:optical-switches">optischen Switches</a>.</p>
+
+<h2>Was bedeutet die angegebene Lebensdauer?</h2>
+<p>Die Lebensdauer ist die Zahl der Anschläge, die ein Switch laut Hersteller übersteht. Cherry verspricht für den MX Red über 100 Millionen Anschläge ohne Qualitätsverlust und garantiert das; den MX ULP Tactile legt Cherry auf über 50 Millionen aus. Razer nennt 100 Millionen für seine optischen Switches und stellt sie einem Branchenstandard von 50 Millionen Anschlägen gegenüber. Corsair nennt 150 Millionen für OPX und MGX Hyperdrive und 80 Millionen für OPX Low-Profile. Die Switch-Datenbank von petitdoigt führt 10 Millionen für einige clicky Switches der Reihe Kailh Choc v1 und 50 Millionen für die meisten Choc v2.</p>
+<p>Alle diese Zahlen sind Angaben der Hersteller. Die hier verwendeten Quellen enthalten keinen unabhängigen Haltbarkeitstest, und Wooting warnt auf seiner Vergleichsseite, dass auch die eigenen Daten Fehler enthalten können.</p>
+<p>Wie Klang und Gefühl eines Switches aus seinem Typ folgen, zeigt der <a href="guide:keyboard-switches">Überblick über Tastatur-Switches</a>. Der Trainer bietet im Browser Übungen, in denen jede Taste die Farbe ihres Fingers trägt, mit Tastenklängen, die von 13 echten Switches aufgenommen wurden und die du in den Einstellungen aus einer Liste wählst. Er behauptet nicht, dass irgendein Wert aus dem Datenblatt dich schneller macht.</p>

@@ -28,7 +28,8 @@ import { AXES, FONT_FEATURES, featureOn, setFeature } from '../core/font';
 import { LANG_NAMES, o, preferredLang, preferredLayout, setUiLang, t } from '../core/i18n';
 import type { Command, KeyEvt } from '../core/input';
 import { attachInput, SOFT_FIELD } from '../core/input';
-import { readLaunch, withoutLaunch, withShare } from '../core/launch';
+import { leadWith, pageLang, readLaunch, withoutLaunch, withShare } from '../core/launch';
+import { atRoot } from '../core/root';
 import type { Layout, Stroke } from '../core/layouts';
 import { getLayout, LAYOUTS } from '../core/layouts';
 import { intervalToWpm, MIN_SAMPLES, PairWatch, RollingWpm, SetStats } from '../core/metrics';
@@ -95,12 +96,16 @@ const keySoundNames = (): string[] => [t.options.keySoundOff, ...SWITCHES.map((i
 const WORDS_KEPT_NOTE = 0.97;
 
 /**
- * The store, opened the way the address asks: `?lang=` stands in for the browser's language
- * on a first visit, `?layout=` switches the layout. Both leave the address once read.
+ * The store, opened the way the address asks: the page's own language (the trainer page of
+ * /de/…) and then `?lang=` stand in for the browser's language on a first visit, `?layout=`
+ * switches the layout. The two parameters leave the address once read.
  */
 function launchStore(): Store {
   const launch = readLaunch(location.search);
-  const languages = [...(launch.lang ? [launch.lang] : []), ...(navigator.languages ?? [])];
+  let languages: string[] = [...(navigator.languages ?? [])];
+  const page = pageLang(document.documentElement);
+  if (page) languages = leadWith(page, languages);
+  if (launch.lang) languages = leadWith(launch.lang, languages);
   const store = new Store(undefined, preferredLang(languages), preferredLayout(languages));
   if (launch.layout) store.update({ layout: launch.layout });
   if (launch.lang || launch.layout) history.replaceState(null, '', `${location.pathname}${withoutLaunch(location.search, location.hash)}`);
@@ -2556,10 +2561,10 @@ export class App implements DrillHost {
     this.stage.append(this.strip.root);
 
     // A plain link to the written guides in the interface language: crawlable, and it works without the app.
-    const guides = this.label(this.label(el('a.top-guides.ctl'), () => t.top.guides), () => `./${this.store.settings.ui}/`, 'href');
+    const guides = this.label(this.label(el('a.top-guides.ctl'), () => t.top.guides), () => atRoot(`${this.store.settings.ui}/`), 'href');
     // The keyboard and switch database in the interface language, or English for the languages it is not in.
     const DB_HOME: Record<string, string> = { en: 'en/keyboards/', fr: 'fr/claviers/', de: 'de/tastaturen/', es: 'es/teclados/' };
-    const keyboards = this.label(this.label(el('a.top-guides.ctl'), () => t.top.keyboards), () => `./${DB_HOME[this.store.settings.ui] ?? DB_HOME.en}`, 'href');
+    const keyboards = this.label(this.label(el('a.top-guides.ctl'), () => t.top.keyboards), () => atRoot(DB_HOME[this.store.settings.ui] ?? DB_HOME.en), 'href');
 
     this.root.append(
       this.softField,

@@ -270,6 +270,8 @@ function columnSplit() {
 export const STAGGER_NAMES = {
   en: { row: 'Row stagger (ANSI)', ortho: 'Ortholinear grid', column: 'Column stagger, split, with thumb keys' },
   fr: { row: 'Décalage en rangées (ANSI)', ortho: 'Grille ortholinéaire', column: 'Décalage en colonnes, split, avec touches de pouce' },
+  de: { row: 'Reihenversetzt (ANSI)', ortho: 'Ortholineares Raster', column: 'Spaltenversetzt, geteilt, mit Daumentasten' },
+  es: { row: 'Escalonado por filas (ANSI)', ortho: 'Cuadrícula ortolineal', column: 'Escalonado por columnas, dividido, con teclas para el pulgar' },
 };
 
 /** The three board shapes one under the other, letters colored by finger, with a finger legend. */

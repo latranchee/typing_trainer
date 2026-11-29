@@ -1,0 +1,109 @@
+<!--meta
+{
+  "id": "hot-swappable-keyboard",
+  "lang": "es",
+  "slug": "teclado-hot-swap",
+  "title": "Teclado hot swap: zócalos, 3 o 5 pines y switches compatibles",
+  "description": "Qué es un teclado hot swap: los zócalos (Kailh, Gateron, Mill-Max), switches de 3 o 5 pines, MX, Choc o magnéticos, y cómo cambiar switches sin dañarlos.",
+  "h1": "Teclado hot swap: zócalos, switches de 3 o 5 pines y cuáles encajan",
+  "keyword": "teclado hot swap",
+  "keywords_secondary": ["teclado hot swappable", "teclado mecánico hot swap", "switches hot swap", "PCB hot swap", "switches de 3 o 5 pines"],
+  "summary": "Un teclado hot swap sujeta cada switch en un zócalo de la placa de circuito, así que sacas un switch y metes otro sin soldar. Kailh fabrica los zócalos habituales, en versiones MX y Choc. Los zócalos MX aceptan switches de 3 y de 5 pines, y una placa de 3 pines solo admite uno de 5 si cortas sus dos pines de plástico. En la base de datos de teclados de petitdoigt, 593 de 989 teclados son hot swap.",
+  "faq": [
+    {"q": "¿Qué significa hot swap en un teclado?", "a": "Que cada switch va encajado en un zócalo de la placa de circuito en lugar de ir soldado. Un extractor de switches saca el switch y el siguiente entra a presión en su sitio, con el teclado desconectado."},
+    {"q": "¿Puedo poner switches de 5 pines en un teclado hot swap de 3 pines?", "a": "Sí, después de cortar a ras los dos pines pequeños de plástico con unos alicates de corte de modelismo. Glorious indica que solo se cortan esos pines de plástico, nunca los dos metálicos. El corte es definitivo. Al revés no hay que cambiar nada: un switch de 3 pines entra en un zócalo de 5 pines, aunque puede salirse al quitar el keycap."},
+    {"q": "¿Se puede convertir un teclado en hot swap?", "a": "A veces. Según la wiki de Deskthority, los zócalos Mill-Max u Holtite se pueden soldar en una placa pensada para switches soldados, y los zócalos Kailh no se pueden añadir después. La guía de Keebio usa zócalos Mill-Max y advierte de que la mayoría de las placas Choc tienen agujeros demasiado pequeños para ellos."},
+    {"q": "¿Los teclados low profile y magnéticos son hot swap?", "a": "Muchos sí, con zócalos pensados para sus switches. Los zócalos Kailh Choc aceptan switches Choc, y los teclados de perfil bajo de Gateron, switches de perfil bajo de Gateron. Teclados magnéticos como el Glorious GMMK 3 HE y el Cherry Xtrfy MX 8.2 Pro TMR indican que sus zócalos también aceptan switches MX."},
+    {"q": "¿Puedo cambiar los switches con el teclado conectado?", "a": "Glorious pide apagar y desconectar el teclado antes de sacar switches. Con el teclado desconectado también tienes tiempo de revisar los pines de cada switch nuevo antes de meterlo y de probar la tecla después."}
+  ],
+  "sources": [
+    {"title": "Deskthority wiki: Hot-swap", "url": "https://deskthority.net/wiki/Hot-swap"},
+    {"title": "Glorious: Hot-Swap Keyboard Explained", "url": "https://www.gloriousgaming.com/blogs/guides-resources/hot-swap-keyboard-explained"},
+    {"title": "Glorious: Mistakes to Avoid When Installing Switches Into a Hotswap Mechanical Keyboard", "url": "https://www.gloriousgaming.com/blogs/guides-resources/mistakes-to-avoid-when-installing-switches-into-a-hotswap-mechanical-keyboard"},
+    {"title": "splitkb.com docs: Switch sockets (Aurora build guide)", "url": "https://docs.splitkb.com/product-guides/aurora-series/build-guide/switch-sockets"},
+    {"title": "Keebio blog: How to make your keyboard hotswappable with Mill-Max sockets", "url": "https://blog.keeb.io/how-to-make-your-keyboard-hotswappable-with-mill-max-sockets/"},
+    {"title": "Glorious: GMMK 3 HE prebuilt keyboard", "url": "https://www.gloriousgaming.com/products/gmmk-3-he-prebuilt-keyboard"},
+    {"title": "Cherry Xtrfy: MX 8.2 Pro TMR Wireless", "url": "https://cherryxtrfy.com/keyboards/mx-8-2-pro-tmr-wireless/"},
+    {"title": "Ducky: Origin", "url": "https://ducky.global/products/ducky-origin-phantom-black"},
+    {"title": "Gateron: G Pro 2.0 5-pin switch set", "url": "https://www.gateron.com/products/gateron-g-pro-20-5-pin-switch-set"},
+    {"title": "Kailh", "url": "https://www.kailhswitch.com/"},
+    {"title": "Cherry: MX Multipoint Silver", "url": "https://www.cherry.de/en-gb/product/mx-multipoint-silver"},
+    {"title": "Gateron: KS-33 Low Profile 3.0", "url": "https://www.gateron.com/products/gateron-ks-33-low-profile-30-mechanical-switch"},
+    {"title": "Boardsource", "url": "https://boardsource.xyz/"},
+    {"title": "GitHub: foostan/crkbd (Corne)", "url": "https://github.com/foostan/crkbd"},
+    {"title": "GitHub: splitkb/aurora", "url": "https://github.com/splitkb/aurora"}
+  ],
+  "updated": "2026-11-28",
+  "try": {"label": "Escribe en tu teclado, dedo a dedo", "drill": "words"}
+}
+-->
+<p>Un teclado hot swap te deja cambiar los switches sin soldador: son switches intercambiables sin soldar. Cada switch del teclado se enchufa en un zócalo (socket) de la placa de circuito impreso (la PCB), así que un extractor de switches saca uno y el nuevo entra a presión. El hot swap le conviene a quien quiere probar otro tacto, sustituir una tecla que ha fallado o montar los tipos de switch que describe la guía de <a href="guide:keyboard-switches">switches de teclado</a> sin comprarse otro teclado.</p>
+
+<h2>¿Cómo funciona un zócalo hot swap?</h2>
+<p>Un zócalo hot swap es una pequeña pieza con pinzas metálicas soldada a la cara inferior de la PCB. Las dos patas metálicas del switch entran en ella y hacen contacto, y al tirar del switch hacia arriba se sueltan. El switch nunca toca el estaño, así que tanto la placa como el switch aguantan muchos cambios.</p>
+<p>Los fabricantes de zócalos más comunes se diferencian en varios puntos:</p>
+<ul>
+<li><strong>Kailh</strong> fabrica zócalos de montaje superficial para la cara inferior de la PCB, en versiones para switches Cherry MX y para switches de perfil bajo Kailh Choc. El zócalo Choc sirve también para el Choc V2.</li>
+<li><strong>Mill-Max</strong> fabrica zócalos individuales con reborde para switches MX (los modelos 0305 y 7305). El 0305 levanta el switch 0,64 mm por encima de la placa, y el 7305 tiene un reborde más fino.</li>
+<li><strong>Holtite</strong> fabrica pequeños casquillos que se meten en los agujeros de soldadura existentes. Duran menos que los zócalos Kailh.</li>
+</ul>
+<p>Los zócalos de tipo Kailh se sueldan a la PCB en fábrica. Quien los monta a mano coloca cada zócalo con el lado plano hacia fuera en la posición marcada para ese switch, como muestra la guía de montaje de splitkb.com, suelda los dos pads y comprueba que el zócalo quede pegado a la placa.</p>
+
+<h2>¿Qué diferencia hay entre hot swap de 3 y de 5 pines?</h2>
+<p>El número de pines describe las patas del switch: un switch de 3 pines tiene dos patas metálicas de contacto y un pin central de plástico, y uno de 5 pines añade otros dos pines de plástico para darle estabilidad. Los pines de más no cambian el funcionamiento; solo sujetan el switch con más firmeza en la placa metálica (plate) y en la PCB.</p>
+<p>Un zócalo de 5 pines tiene agujeros para los cinco. Uno de 3 pines solo tiene el agujero central, así que un switch de 5 pines no asienta hasta que cortas los dos pines de plástico exteriores. Glorious aconseja cortar solo esos dos pines de plástico con unos alicates de corte de modelismo y no tocar los metálicos. El corte es definitivo y convierte el switch de 5 pines en uno de 3 pines para siempre. Un switch de 3 pines en un zócalo de 5 pines no necesita cambios, aunque Glorious advierte de que puede salirse con facilidad al quitar el keycap, la tecla o capuchón que lo cubre.</p>
+<p>Los fabricantes suelen vender un mismo switch en las dos versiones. El <a href="db:switch/gateron-g-pro-2-0-white">G Pro 2.0 White</a> de Gateron, por ejemplo, aparece en versiones de 3 y de 5 pines en la página del producto. En la <a href="db:switches">base de datos de switches de petitdoigt</a>, 976 de los 1 162 switches usan el formato MX; de ellos, 466 figuran como de 5 pines, 62 como de 3 pines y 448 no indican el número de pines.</p>
+<p>Muchas marcas de teclados ponen «hot-swappable» sin indicar el número de pines: la <a href="db:keyboards">base de datos de teclados de petitdoigt</a> recoge 111 teclados así, de 35 marcas. Si la página no lo dice, compra switches de 3 pines o busca un teclado de 5 pines.</p>
+
+<h2>¿Qué switches encajan en un teclado hot swap?</h2>
+<p>Un switch encaja cuando su formato coincide con el del zócalo. La mayoría de los teclados están pensados para switches de tipo MX, la forma que introdujo Cherry y que copian Gateron, Kailh y muchos otros. Los teclados de perfil bajo usan otros formatos, y cada uno necesita su propio zócalo.</p>
+<table>
+<caption>Tipos de zócalo y los switches que aceptan</caption>
+<thead><tr><th scope="col">Zócalo</th><th scope="col">Acepta</th><th scope="col">Notas</th></tr></thead>
+<tbody>
+<tr><th scope="row">MX (Kailh, Gateron, Glorious)</th><td>Switches Cherry MX y de tipo MX, de 3 y de 5 pines</td><td>El zócalo más común; los de 5 pines aceptan los dos tipos</td></tr>
+<tr><th scope="row">Choc (Kailh)</th><td>Switches de perfil bajo Kailh Choc, v1 y v2</td><td>Necesita keycaps Choc; consulta la guía de <a href="guide:low-profile-switches">switches low profile</a></td></tr>
+<tr><th scope="row">Gateron de perfil bajo</th><td>Switches de perfil bajo de Gateron</td><td>Gateron dice que su KS-33 3.0 solo encaja en los Nos75, Kick75, Air75 V3 y Node75 de NuPhy</td></tr>
+<tr><th scope="row">Mill-Max</th><td>Switches MX</td><td>Sirve para adaptar placas soldadas; los zócalos aceptan Choc, pero la mayoría de las placas Choc tienen agujeros demasiado pequeños</td></tr>
+<tr><th scope="row">Teclados magnéticos</th><td>Sus propios switches magnéticos, y MX en algunos modelos</td><td>Glorious y Cherry Xtrfy indican que sus zócalos aceptan también switches MX</td></tr>
+</tbody>
+</table>
+<p>Los switches que detectan la pulsación sin contactos metálicos no necesitan un zócalo especial, porque la detección está en la PCB; el <a href="db:maker/adomax">Adomax Flaretech</a> y el Input Club Silo son ejemplos. Algunos teclados magnéticos usan aun así zócalos hot swap con forma MX. El Glorious GMMK 3 HE acepta en los mismos zócalos los switches magnéticos de Glorious y switches MX de 3 o 5 pines, y el <a href="db:keyboard/cherry-xtrfy-mx-8-2-pro-tmr-wireless">Cherry Xtrfy MX 8.2 Pro TMR</a> acepta tanto los switches magnéticos Cherry MK como los mecánicos MX. Un teclado construido alrededor de una sola familia de switches es la excepción: el <a href="db:switch/cherry-mx-multipoint-silver">Multipoint Silver</a> de Cherry solo funciona con placas Multipoint específicas.</p>
+<p>Algunos switches se resisten a los zócalos. Según Keebio, los switches con una pata mucho más ancha que la otra, como los Kailh Pro, cuestan de encajar en los zócalos Mill-Max. Los switches Outemu ICE llevan su propio zócalo en cada pata y solo encajan en teclados pensados para ese diseño.</p>
+<p>En la base de datos de teclados de petitdoigt, todos los teclados Alps, Topre y buckling spring figuran sin hot swap.</p>
+<p>Los teclados split suelen dar a elegir. El <a href="db:keyboard/open-source-corne">Corne</a> existe en versión Cherry (MX) y Chocolate (Choc), las dos hot swap en la v4 actual del proyecto en GitHub, y los kits Aurora de <a href="db:brand/splitkb">splitkb.com</a> se venden con hot swap MX, hot swap Choc o para soldar a mano. La <a href="db:keyboard/boardsource-corne-wireless-smt-pcb">PCB inalámbrica del Corne</a> de Boardsource acepta switches MX, Choc v1 y Choc v2 en un mismo zócalo. Las guías del <a href="guide:split-keyboard">teclado split</a> y del <a href="guide:ortholinear-keyboard">teclado ortolineal</a> tratan esos teclados más a fondo.</p>
+
+<h2>¿Cuántos teclados son hot swap?</h2>
+<p>El hot swap es mayoría en la base de datos de teclados de petitdoigt. Estas cifras cubren sus 989 teclados a 25 de noviembre de 2026 y salen de las páginas de producto de cada marca:</p>
+<table>
+<caption>Teclados según su tipo de hot swap, los 989 teclados de la base de datos de teclados de petitdoigt, 2026-11-25</caption>
+<thead><tr><th scope="col">Tipo de hot swap</th><th scope="col">Teclados</th><th scope="col">Qué significa</th></tr></thead>
+<tbody>
+<tr><th scope="row">Ninguno</th><td>314</td><td>Los switches van soldados</td></tr>
+<tr><th scope="row">5 pines</th><td>232</td><td>Los zócalos aceptan switches de 3 y de 5 pines</td></tr>
+<tr><th scope="row">Magnético</th><td>113</td><td>Zócalos para switches magnéticos</td></tr>
+<tr><th scope="row">Sí, zócalo sin especificar</th><td>111</td><td>Hot swap indicado sin tipo de zócalo ni número de pines; todos son teclados MX</td></tr>
+<tr><th scope="row">Otro</th><td>85</td><td>Un zócalo fuera de los demás grupos, casi siempre Gateron de perfil bajo (38 teclados)</td></tr>
+<tr><th scope="row">Sin datos</th><td>82</td><td>Las páginas de la marca no dicen si el teclado es hot swap</td></tr>
+<tr><th scope="row">3 pines</th><td>30</td><td>Solo consta que acepta switches de 3 pines</td></tr>
+<tr><th scope="row">Choc</th><td>18</td><td>Zócalos Kailh Choc</td></tr>
+<tr><th scope="row">Óptico</th><td>4</td><td>Switches ópticos que se cambian sin soldar</td></tr>
+</tbody>
+</table>
+<p>En total son 593 teclados hot swap de 989, el 60 % de la base de datos y el 65 % de los 907 teclados cuya marca lo aclara en un sentido u otro. La proporción cambia con el tamaño del teclado y con la forma de venta. De 207 teclados al 75 %, 158 son hot swap. De 190 teclados completos, 72. Los kits son casi siempre hot swap (45 de 47) y los barebones, en su mayoría (35 de 45), frente a 510 de los 888 teclados montados. Los teclados con switches Topre, Alps, buckling spring o Cherry de perfil bajo están todos en el grupo sin hot swap. La guía de <a href="guide:keyboard-sizes">tamaños de teclado</a> explica cada tamaño.</p>
+<p>Unos pocos teclados son hot swap solo en parte. En el <a href="db:keyboard/ducky-origin">Ducky Origin</a>, según la página de la tienda, solo las teclas grandes (Esc, Retroceso, Intro, las dos Mayús, la barra espaciadora y el 0, el + y el Intro del teclado numérico) son hot swap, y el resto va soldado.</p>
+<p>Para ver solo los teclados hot swap de un tamaño o un precio, describe el que buscas en el <a href="db:finder">buscador de teclados</a>, por ejemplo «teclado hot swap 75 % por menos de 150 US$», y filtrará la base de datos de teclados de petitdoigt.</p>
+
+<h2>¿Cómo cambiar los switches sin dañar nada?</h2>
+<p>Desconecta el teclado, quita el keycap, saca el switch tirando recto hacia arriba y mete el nuevo presionando hasta que asiente. Glorious da esta secuencia:</p>
+<ol>
+<li>Apaga el teclado y desconéctalo.</li>
+<li>Levanta el keycap recto hacia arriba con un extractor de keycaps, tirando de forma pareja.</li>
+<li>Encaja las puntas del extractor de switches en las muescas de los dos lados opuestos de la carcasa del switch y tira recto hacia arriba.</li>
+<li>Revisa los pines del switch nuevo. Corta los dos pines de plástico solo si el teclado acepta switches de 3 pines.</li>
+<li>Gira el switch para que el lado del LED quede hacia ti y presiona de forma uniforme hasta que los dos pines metálicos entren en el zócalo.</li>
+<li>Vuelve a poner el keycap, conecta el teclado y prueba la tecla.</li>
+</ol>
+<p>Dos costumbres protegen los zócalos. La primera es revisar los pines metálicos antes de cada inserción: Deskthority señala que un switch metido torcido puede doblar y dañar sus pines, y Glorious dice que un pin doblado se puede enderezar con unas pinzas, pero que queda más débil. La segunda es no forzar. Según Glorious, un switch debe entrar sin mucha presión, y si se resiste conviene sacarlo y revisar los pines. La presión desde arriba puede arrancar los pads de un zócalo Kailh de montaje superficial; por eso algunos teclados añaden un soporte de plástico bajo el zócalo, y Keebio recomienda poner topes de silicona bajo la PCB, más o menos uno por cada cuatro o cinco switches, en teclados que reciben pulsaciones fuertes.</p>
+<p>Cada cambio desgasta un poco el zócalo, así que conviene tener a mano un switch de repuesto del mismo tipo.</p>
+<p>Unos switches nuevos cambian el tacto de la tecla y el punto donde caen tus dedos, así que dale unos minutos al juego nuevo antes de juzgarlo. <a href="app:words">Escribe unas series de palabras</a> en petitdoigt con los switches nuevos puestos y fíjate en qué teclas fallan ahora tus dedos. El entrenador reproduce sonidos de teclas grabados en 13 switches reales, que eliges en un menú desplegable de sus ajustes. La guía de <a href="guide:switch-specs">fuerza de actuación</a> explica las cifras de fuerza y recorrido que trae la caja de un switch, y la de <a href="guide:touch-typing">mecanografía al tacto</a>, la posición de los dedos, que no cambia sea cual sea el switch bajo la tecla.</p>

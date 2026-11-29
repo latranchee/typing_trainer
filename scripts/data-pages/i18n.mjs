@@ -126,13 +126,13 @@ export const LIST_TEXT = {
   },
   'hall-effect-keyboards': {
     fr: { slug: 'claviers-magnetiques', name: 'Claviers magnétiques (effet Hall)', what: 'claviers à switchs magnétiques (effet Hall), dont vous réglez le point d’actionnement', q: 'magnétique' },
-    de: { slug: 'hall-effekt-tastaturen', name: 'Hall-Effekt-Tastaturen', what: 'Tastaturen mit magnetischen Switches (Hall-Effekt), deren Auslösepunkt du einstellst', q: 'hall effekt' },
-    es: { slug: 'teclados-efecto-hall', name: 'Teclados de efecto Hall', what: 'teclados con switches magnéticos (efecto Hall), en los que ajustas el punto de actuación', q: 'efecto hall' },
+    de: { slug: 'hall-effect-tastaturen', name: 'Hall-Effect-Tastaturen', what: 'Tastaturen mit magnetischen Switches (Hall-Effekt), deren Auslösepunkt du einstellst', q: 'hall effect' },
+    es: { slug: 'teclados-magneticos', name: 'Teclados magnéticos (Hall effect)', what: 'teclados con switches magnéticos (efecto Hall), en los que ajustas el punto de actuación', q: 'magnético' },
   },
   'low-profile-keyboards': {
     fr: { slug: 'claviers-low-profile', name: 'Claviers low profile', what: 'claviers à switchs et keycaps profil bas', q: 'profil bas' },
     de: { slug: 'low-profile-tastaturen', name: 'Low-Profile-Tastaturen', what: 'Tastaturen mit flachen Switches und Keycaps', q: 'low profile' },
-    es: { slug: 'teclados-perfil-bajo', name: 'Teclados de perfil bajo', what: 'teclados con switches y keycaps de perfil bajo', q: 'perfil bajo' },
+    es: { slug: 'teclados-low-profile', name: 'Teclados low profile', what: 'teclados con switches y keycaps de perfil bajo', q: 'perfil bajo' },
   },
   'hot-swappable-keyboards': {
     fr: { slug: 'claviers-hot-swap', name: 'Claviers hot-swap', what: 'claviers dont les switchs se retirent sans soudure', q: 'hot swap' },
@@ -166,7 +166,7 @@ export const LIST_TEXT = {
   },
   'full-size-keyboards': {
     fr: { slug: 'claviers-pleine-taille', name: 'Claviers pleine taille', what: 'claviers pleine taille et 96 %, avec pavé numérique', q: 'pleine taille' },
-    de: { slug: 'full-size-tastaturen', name: 'Tastaturen in voller Größe', what: 'Tastaturen in voller Größe und 96-%-Tastaturen, mit Nummernblock', q: 'volle größe' },
+    de: { slug: 'tastaturen-mit-nummernblock', name: 'Tastaturen mit Nummernblock', what: 'Tastaturen in voller Größe und 96-%-Tastaturen, beide mit Nummernblock', q: 'mit nummernblock' },
     es: { slug: 'teclados-tamano-completo', name: 'Teclados de tamaño completo', what: 'teclados de tamaño completo y 96 %, con teclado numérico', q: 'tamaño completo' },
   },
   'mac-keyboards': {

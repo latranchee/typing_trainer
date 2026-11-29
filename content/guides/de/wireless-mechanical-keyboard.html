@@ -1,0 +1,127 @@
+<!--meta
+{
+  "id": "wireless-mechanical-keyboard",
+  "lang": "de",
+  "slug": "mechanische-tastatur-kabellos",
+  "title": "Mechanische Tastatur kabellos: Bluetooth, 2,4 GHz und Akku",
+  "description": "Kabellose mechanische Tastaturen erklärt: Bluetooth, 2,4 GHz oder Kabel, Latenz und Abfragerate, Akkulaufzeit, mehrere Geräte, Firmware QMK und ZMK.",
+  "h1": "Mechanische Tastatur kabellos: Bluetooth, 2,4 GHz, Akku und Firmware",
+  "keyword": "mechanische Tastatur kabellos",
+  "keywords_secondary": ["kabellose mechanische Tastatur", "mechanische Bluetooth Tastatur", "Wireless mechanische Tastatur", "Tastatur kabellos", "Tri-Mode Tastatur"],
+  "summary": "Eine kabellose mechanische Tastatur verbindet sich über Bluetooth, einen USB-Empfänger mit 2,4 GHz oder beides, und die meisten haben zusätzlich einen Kabelmodus. Bluetooth koppelt mehrere Geräte ohne Dongle; zum Spielen fand RTINGS den Empfänger besser. Die Akkulaufzeit hängt an der Beleuchtung: Logitech gibt für die G915 X 36 Stunden mit voller RGB-Beleuchtung an und 800 Stunden ohne. In der Tastaturdatenbank von petitdoigt nennen 528 von 989 Tastaturen einen Funkmodus.",
+  "faq": [
+    {"q": "Bluetooth oder 2,4 GHz: was ist besser für eine mechanische Tastatur?", "a": "Zum Spielen der 2,4-GHz-Empfänger. RTINGS maß bei den K-Pro-Tastaturen von Keychron über Bluetooth eine Obergrenze von 125 Hz und eine deutlich höhere Latenz als über Kabel und nennt bei der NuPhy WH80 den Empfänger die beste Verbindung. Bluetooth braucht keinen Dongle und koppelt mehrere Geräte, was zu Laptops, Tablets und Handys passt."},
+    {"q": "Eignen sich kabellose mechanische Tastaturen zum Zocken?", "a": "Tastaturen mit 2,4-GHz-Empfänger schon. RTINGS maß bei der Logitech G915 X LIGHTSPEED eine bemerkenswert niedrige Latenz im Funkbetrieb und bei den Ultra-8K-Tastaturen von Keychron 8.000 Hz über den Empfänger. Tastaturen nur mit Bluetooth wie die K-Pro-Serie von Keychron reichen laut demselben Tester für gelegentliches Spielen."},
+    {"q": "Wie lange hält der Akku einer kabellosen mechanischen Tastatur?", "a": "Das hängt von der Tastatur und der Beleuchtung ab. Logitech gibt für die G915 X bis zu 36 Stunden mit voller RGB-Helligkeit an und bis zu 800 Stunden ohne RGB. Keychron wirbt bei den Q-Ultra-8K-Modellen mit bis zu 660 Stunden ohne Hintergrundbeleuchtung, und HHKB nennt für die HYBRID Type-S etwa 3 Monate mit zwei AA-Batterien."},
+    {"q": "Hat eine kabellose mechanische Tastatur Input-Lag?", "a": "Manche über Bluetooth schon. RTINGS fand die Keychron K Pro im Funkbetrieb auf 125 Hz begrenzt und die ROYAL KLUDGE RK61 auf effektive 250 Hz ausgebremst. Über einen 2,4-GHz-Empfänger maßen die Logitech G915 X und die Ultra-8K-Tastaturen von Keychron in denselben Tests eine niedrige Latenz."},
+    {"q": "Kann eine kabellose Tastatur mehrere Geräte verbinden?", "a": "Viele können das über Bluetooth und wechseln per Taste oder Tastenkürzel zwischen gekoppelten Geräten. RTINGS nennt bis zu drei Geräte bei mehreren Keychron-Modellen und der RK61, die HHKB HYBRID Type-S koppelt bis zu vier. Die Firmware ZMK bringt standardmäßig fünf Bluetooth-Profile mit. Die Logitech G915 X kann gar keine mehreren Geräte koppeln."},
+    {"q": "Welche ist die beste kabellose mechanische Tastatur?", "a": "RTINGS nennt die Keychron Q6 Ultra 8K seine beste kabellose Tastatur, die Keychron K2 Ultra 8K seine Wahl in der Mittelklasse und die NuPhy WH80 seine beste kabellose Gaming-Tastatur. Die Budget- und Spartipps derselben Liste nutzen Gummidome und Scherenmechanik und sind damit keine mechanischen Tastaturen."}
+  ],
+  "sources": [
+    {"title": "RTINGS: The 5 Best Wireless Keyboards", "url": "https://www.rtings.com/keyboard/reviews/best/by-type/wireless"},
+    {"title": "RTINGS: Keychron K8 Pro [K2 Pro, K3 Pro, K4 Pro, etc.] review", "url": "https://www.rtings.com/keyboard/reviews/keychron/k8-pro-k2-pro-k3-pro-k4-pro-etc"},
+    {"title": "RTINGS: Keychron Q6 [Q1, Q3, etc.] Ultra 8K review", "url": "https://www.rtings.com/keyboard/reviews/keychron/q6-q1-q3-etc-ultra-8k"},
+    {"title": "RTINGS: Keychron K2 [K4, K8, K10, etc.] Ultra 8K review", "url": "https://www.rtings.com/keyboard/reviews/keychron/k2-k4-k8-k10-etc-ultra-8k"},
+    {"title": "RTINGS: Logitech G915 X LIGHTSPEED review", "url": "https://www.rtings.com/keyboard/reviews/logitech/g915-x-lightspeed"},
+    {"title": "RTINGS: ROYAL KLUDGE RK61 review", "url": "https://www.rtings.com/keyboard/reviews/royal-kludge/rk61"},
+    {"title": "RTINGS: Our keyboard tests, latency", "url": "https://www.rtings.com/keyboard/tests/latency"},
+    {"title": "Corsair: Keyboard polling rates explained", "url": "https://www.corsair.com/ch/en/explorer/gamer/keyboards/keyboard-polling-rates-explained/"},
+    {"title": "Logitech G: G915 X LIGHTSPEED wireless gaming keyboard", "url": "https://www.logitechg.com/en-us/shop/p/g915-x-wireless-mechanical-gaming-keyboard"},
+    {"title": "Logitech: MX Mechanical", "url": "https://www.logitech.com/en-us/shop/p/mx-mechanical"},
+    {"title": "HHKB: Professional HYBRID Type-S", "url": "https://www.hhkeyboard.com/uk/products/hybrid-type-s"},
+    {"title": "SteelSeries: Apex Pro Mini Wireless", "url": "https://steelseries.com/gaming-keyboards/apex-pro?connectivityType=wireless&keyboardSize=mini&keyboardLanguage=english"},
+    {"title": "QMK documentation: Wireless / Bluetooth", "url": "https://docs.qmk.fm/features/wireless"},
+    {"title": "ZMK documentation: Introduction", "url": "https://zmk.dev/docs"},
+    {"title": "ZMK documentation: Bluetooth", "url": "https://zmk.dev/docs/features/bluetooth"},
+    {"title": "VIA", "url": "https://www.caniusevia.com/"}
+  ],
+  "updated": "2026-11-28",
+  "try": {"label": "Tippe ein paar Runden Wörter mit dem Klang eines echten Switches", "drill": "words"}
+}
+-->
+<p>Eine kabellose mechanische Tastatur nutzt dieselben Switches wie eine kabelgebundene und bringt zusätzlich Funk und einen Akku mit. Gefunkt wird über Bluetooth, über einen USB-Empfänger mit 2,4 GHz (oft Dongle genannt) oder über beides, und die meisten Tastaturen behalten einen Kabelmodus. Diese Teile entscheiden, wie schnell ein Tastendruck beim Computer ankommt, zwischen wie vielen Geräten die Tastatur wechseln kann und wie oft sie an die Steckdose muss. Von den 989 Tastaturen der <a href="db:keyboards">Tastaturdatenbank von petitdoigt</a> nennen 528 Bluetooth oder einen 2,4-GHz-Empfänger.</p>
+
+<h2>Was ist eine kabellose mechanische Tastatur?</h2>
+<p>Eine Tastatur mit einzelnen mechanischen Switches, die Tastendrücke ohne Kabel senden kann. Eine Tastatur mit Bluetooth, Empfänger und Kabel heißt Tri-Mode. Logitech nutzt den Begriff für die <a href="db:keyboard/logitech-g915-x-lightspeed">G915 X LIGHTSPEED</a>, die sich über ihren LIGHTSPEED-Empfänger, über Bluetooth oder über das mitgelieferte Kabel verbindet. Tri-Mode ist in der Datenbank die häufigste kabellose Ausstattung.</p>
+<table>
+<caption>Verbindungsarten der 989 Tastaturen in der petitdoigt-Datenbank</caption>
+<thead><tr><th scope="col">Verbindungsarten</th><th scope="col">Tastaturen</th></tr></thead>
+<tbody>
+<tr><th scope="row">Nur Kabel</th><td>461</td></tr>
+<tr><th scope="row">Kabel, Bluetooth und 2,4 GHz (Tri-Mode)</th><td>368</td></tr>
+<tr><th scope="row">Kabel und Bluetooth</th><td>117</td></tr>
+<tr><th scope="row">Nur Bluetooth</th><td>19</td></tr>
+<tr><th scope="row">Bluetooth und 2,4 GHz, ohne Kabelmodus</th><td>13</td></tr>
+<tr><th scope="row">Kabel und 2,4 GHz</th><td>6</td></tr>
+<tr><th scope="row">Nur 2,4 GHz</th><td>5</td></tr>
+</tbody>
+</table>
+<p>Von den 528 kabellosen Tastaturen stammen 152 von <a href="db:brand/keychron">Keychron</a>. Die häufigste kabellose Größe ist 75 % mit 142 Tastaturen, vor Full Size mit 80 und TKL mit 78; was jede Größe behält, zeigt der Ratgeber zu <a href="guide:keyboard-sizes">Tastaturgrößen</a>. Neunzehn der kabellosen Tastaturen haben Scheren-, Gummidom- oder Membrantasten, etwa Apples Magic Keyboard und Logitechs MX Keys S. Prüf deshalb neben dem Funk auch die Art der Switches. Den Unterschied erklärt der Vergleich <a href="guide:mechanical-vs-membrane-keyboard">mechanische Tastatur vs. Membran</a>.</p>
+
+<h2>Bluetooth, 2,4 GHz oder Kabel: welche Verbindung passt?</h2>
+<p>Der 2,4-GHz-Empfänger ist die Verbindung zum Spielen, Bluetooth die bequeme Verbindung für den Alltag. Bluetooth braucht keinen Empfänger und koppelt mehrere Geräte, sodass eine Tastatur Laptop und Tablet bedient. Der Empfänger belegt einen USB-Anschluss. In den Messungen von RTINGS erreichten Empfänger 1.000 bis 8.000 Hz, während die Keychron K Pro über Bluetooth auf 125 Hz fiel. In seinem Test der NuPhy WH80 hält RTINGS fest, dass Bluetooth zwischen bis zu drei gekoppelten Geräten wechselt, zum Spielen aber der Empfänger die beste Verbindung ist.</p>
+<table>
+<caption>Die drei Verbindungen, mit Zahlen aus der Datenbank und Angaben von Testern und Herstellern</caption>
+<thead><tr><th scope="col">Verbindung</th><th scope="col">Tastaturen mit dieser Verbindung</th><th scope="col">Was die Quellen berichten</th></tr></thead>
+<tbody>
+<tr><th scope="row">Bluetooth</th><td>517</td><td>Koppelt mehrere Geräte: 3 bei der Keychron K2 Ultra 8K, 4 bei der HHKB HYBRID Type-S. RTINGS fand die Keychron K Pro über Bluetooth auf 125 Hz begrenzt. Tastaturen mit ZMK brauchen ein Gerät mit Bluetooth 4.2 oder neuer.</td></tr>
+<tr><th scope="row">2,4-GHz-Empfänger</th><td>392</td><td>RTINGS maß 8.000 Hz über den Empfänger bei den Ultra-8K-Tastaturen von Keychron und eine bemerkenswert niedrige Funklatenz bei der Logitech G915 X.</td></tr>
+<tr><th scope="row">USB-Kabel</th><td>952</td><td>RTINGS bewertete die Latenz der Keychron K Pro über Kabel als ausgezeichnet, geeignet für gelegentliches und kompetitives Spielen.</td></tr>
+</tbody>
+</table>
+<p>Die <a href="db:keyboard/logitech-mx-mechanical">MX Mechanical</a> von Logitech verbindet sich über Bluetooth Low Energy oder einen Logi-Bolt-Empfänger, nennt 10 m Funkreichweite und wechselt mit ihren Easy-Switch-Tasten zwischen bis zu 3 Geräten. Die Logitech G915 X hat laut RTINGS Bluetooth und Empfänger, kann aber keine mehreren Geräte koppeln.</p>
+
+<h2>Macht Funk die Tastatur langsamer? Die Angaben zur Abfragerate</h2>
+<p>Über einen 2,4-GHz-Empfänger maßen die hier von RTINGS getesteten Tastaturen eine niedrige Latenz, über Bluetooth fielen mehrere deutlich zurück. Die Abfragerate (Polling-Rate) gibt laut Corsair an, wie oft die Tastatur Daten an das verbundene Gerät meldet, gezählt in Hz. Bei 125 Hz meldet sie sich alle 8 ms, bei 1.000 Hz jede Millisekunde und bei 8.000 Hz alle 0,125 ms. Corsair ergänzt, dass hohe Abfrageraten für die normale Computernutzung nicht nötig sind.</p>
+<p>RTINGS misst die Latenz mit einem Hubmagneten, der die Taste drückt, und einem USB-Analysator, der das Signal auf dem Weg zum Computer abfängt. Es mittelt über 200 Anschläge und stellt jede Tastatur auf ihre schnellsten Einstellungen, einschließlich der höchsten Abfragerate. Die Ergebnisse bei kabellosen Tastaturen zeigen, wie weit eine beworbene Rate von dem entfernt sein kann, was ankommt:</p>
+<ul>
+<li>Die <a href="db:keyboard/keychron-k2-pro">Keychron K2 Pro</a> und ihre Geschwister haben Bluetooth und keinen Empfänger. Im Funkbetrieb fällt die Abfragerate auf 125 Hz, mit deutlich höherer Latenz als über Kabel.</li>
+<li>Die <a href="db:keyboard/royal-kludge-rk61">ROYAL KLUDGE RK61</a> fragt auf dem Papier mit 1.000 Hz ab, und RTINGS fand, dass eine niedrige effektive Aktualisierungsrate von 250 Hz sie ausbremst.</li>
+<li>Die Logitech G915 X läuft mit 1.000 Hz, einer Rate, die laut RTINGS nicht durch andere Latenzquellen gebremst wird.</li>
+<li>Die Q-Ultra-8K-Tastaturen von Keychron erreichen effektive 8.000 Hz über Kabel oder Empfänger. RTINGS fand trotzdem, dass der Sprung auf 8.000 Hz keine spürbare Verbesserung der Latenz gebracht hat.</li>
+<li>Bei der K2 Ultra 8K schreibt RTINGS der Rate von 8.000 Hz zu, dass die Latenz gleichmäßig bleibt.</li>
+</ul>
+<p>Die Datenbank hält für jede Tastatur die höchste Abfragerate über Kabel fest. Unter den 528 kabellosen Tastaturen nennen 65 8.000 Hz, 191 nennen 1.000 Hz, eine nennt 3.000 Hz und 271 machen keine Angabe. Die Rate im Funkbetrieb kann niedriger liegen, also such nach der Zahl, die der Hersteller für jede Verbindung angibt.</p>
+
+<h2>Wie lange hält der Akku einer kabellosen mechanischen Tastatur?</h2>
+<p>Nach den Angaben der Hersteller von unter zwei Tagen bis zu mehreren Monaten, je nach Tastatur und Beleuchtung. Logitech nennt für einen Akku der G915 X drei Zahlen, und Keychron gibt seinen langen Wert ohne Hintergrundbeleuchtung an.</p>
+<table>
+<caption>Akkuangaben der Hersteller, wie veröffentlicht oder von RTINGS zitiert</caption>
+<thead><tr><th scope="col">Tastatur</th><th scope="col">Stromversorgung</th><th scope="col">Angabe des Herstellers</th></tr></thead>
+<tbody>
+<tr><th scope="row">Logitech G915 X LIGHTSPEED</th><td>Lithium-Polymer-Akku</td><td>Bis zu 36 h mit voller RGB-Helligkeit, 90 h mit halber, 800 h ohne RGB</td></tr>
+<tr><th scope="row">Logitech MX Mechanical</th><td>Akku, 1.500 mAh</td><td>Bis zu 15 Tage, ohne Hintergrundbeleuchtung bis zu 10 Monate</td></tr>
+<tr><th scope="row"><a href="db:keyboard/keychron-q6-ultra-8k">Keychron Q6 Ultra 8K</a></th><td>Akku, 4.000 mAh</td><td>Bis zu 660 h ohne Hintergrundbeleuchtung, gegenüber 180 h bei der Q Max, die sie ablöst</td></tr>
+<tr><th scope="row"><a href="db:keyboard/keychron-k2-ultra-8k">Keychron K2 Ultra 8K</a></th><td>Akku, 4.000 mAh</td><td>Über 700 h, je nach Verbindung und Beleuchtung</td></tr>
+<tr><th scope="row"><a href="db:keyboard/nuphy-wh80">NuPhy WH80</a></th><td>Akku</td><td>Bis zu 500 h im Funkbetrieb</td></tr>
+<tr><th scope="row"><a href="db:keyboard/steelseries-apex-pro-mini-wireless">SteelSeries Apex Pro Mini Wireless</a></th><td>Akku</td><td>30 h über 2,4 GHz, 40 h über Bluetooth</td></tr>
+<tr><th scope="row"><a href="db:keyboard/hhkb-professional-hybrid-type-s">HHKB Professional HYBRID Type-S</a></th><td>2 AA-Batterien</td><td>Etwa 3 Monate mit Alkalibatterien</td></tr>
+</tbody>
+</table>
+<p>Für 314 der 528 kabellosen Tastaturen nennt die Datenbank eine Kapazität. Der Median liegt bei 4.000 mAh, einem Wert, den 141 Tastaturen teilen, und die Spanne reicht von 250 mAh bei der <a href="db:keyboard/keychron-b11-pro">Keychron B11 Pro</a> bis 10.000 mAh bei Modellen wie der <a href="db:keyboard/weikav-nut108">Weikav Nut108</a> und der <a href="db:keyboard/yunzii-c98">Yunzii C98</a>. Einige Tastaturen laufen noch mit Einwegbatterien: die HHKB HYBRID mit zwei AA, die <a href="db:keyboard/realforce-r4">Realforce R4</a> mit drei AAA und die <a href="db:keyboard/leopold-fc630mbt">Leopold FC630MBT</a> mit AAA-Batterien.</p>
+
+<h2>Kann eine kabellose Tastatur mehrere Geräte verbinden?</h2>
+<p>Viele können das über Bluetooth, mit Tasten oder Tastenkürzeln, die zwischen gekoppelten Geräten wechseln. RTINGS nennt bis zu drei Bluetooth-Geräte bei Keychrons K2 Ultra 8K, Q Ultra 8K und K Pro und bei der RK61. Die HYBRID Type-S von HHKB koppelt bis zu 4 und wechselt per Tastenkürzel. Die Firmware ZMK unterstützt standardmäßig fünf Bluetooth-Profile, eines pro gekoppeltem Gerät. Unter den Tastaturen hier ist die Logitech G915 X die Ausnahme, sie kann überhaupt keine mehreren Geräte koppeln. Wenn du zwischen Computern wechselst, prüf die Zahl auf der Seite des Herstellers.</p>
+
+<h2>Welche Firmware läuft auf kabellosen Tastaturen: QMK, VIA oder ZMK?</h2>
+<p>Die Firmware entscheidet, ob du Tasten umbelegen und Ebenen anlegen kannst, und bei kabellosen Tastaturen beeinflusst sie auch die Akkulaufzeit. QMK dokumentiert nur eine begrenzte Bluetooth-Unterstützung: Sie gilt laut Dokumentation derzeit nur für AVR-Chips mit zwei unterstützten Modulen, und diese Chipsätze beherrschen kein N-Key-Rollover. VIA, eine Konfigurations-App für QMK-Tastaturen, gibt an, mit mehr als 1.400 Tastaturen zu funktionieren und sich leicht zu weiteren QMK-Tastaturen hinzufügen zu lassen. Keychron nennt beide für seine kabellosen Pro- und Max-Modelle. In der Datenbank stellt Keychron 101 der 157 kabellosen Tastaturen mit QMK und 105 der 181 mit VIA.</p>
+<p>Die Dokumentation von ZMK beschreibt die Firmware als quelloffen (MIT-Lizenz) und aufgebaut auf dem Echtzeitbetriebssystem Zephyr, ausgelegt auf geringen Stromverbrauch, Flexibilität und breite Hardware-Unterstützung. Zu ihren Funktionen zählen Bluetooth mit geringer Latenz, kabellose Split-Tastaturen, Bluetooth für mehrere Geräte und eine Anzeige des Akkustands. In der Datenbank nennen 60 kabellose Tastaturen ZMK. Die Hälfte davon sind Komplettmodelle, darunter 23 von Keychron, 21 davon aus den Ultra-8K-Reihen, und 29 sind Bausätze, meist geteilte Designs von Herstellern wie splitkb und beekeeb. Laut RTINGS stieg Keychrons Akkuschätzung für die Q Ultra 8K von 180 auf 660 Stunden, weil die ZMK-Firmware sparsamer mit Strom umgeht. Die Bausätze stellt der Ratgeber zum <a href="guide:split-keyboard">Split Keyboard</a> vor.</p>
+
+<h2>Worauf solltest du vor dem Kauf einer kabellosen mechanischen Tastatur achten?</h2>
+<p>Lies das Datenblatt für jede Verbindung einzeln, denn eine Tastatur kann sich wie drei verschiedene verhalten. Prüf diese Punkte auf der Seite des Herstellers oder in einem Test mit Messwerten:</p>
+<ul>
+<li><strong>Verbindungen.</strong> Ein Empfänger zum Spielen, Bluetooth für Tablets und Handys, ein Kabelmodus für die Tage, an denen der Akku lädt.</li>
+<li><strong>Abfragerate pro Verbindung.</strong> Die groß beworbenen 8.000 Hz gelten unter Umständen nur über Kabel oder Empfänger.</li>
+<li><strong>Zahl der Geräte.</strong> Die Tastaturen von Keychron und Logitech hier koppeln drei Geräte, die HHKB HYBRID vier und die G915 X eines.</li>
+<li><strong>Akku mit und ohne Beleuchtung.</strong> Die G915 X hält ohne RGB mehr als zwanzigmal so lange, und manche Tastaturen laufen mit AA- oder AAA-Batterien.</li>
+<li><strong>Firmware und Umbelegung.</strong> Mit QMK, VIA oder ZMK belegst du Tasten um, eigene Firmware setzt auf die App des Herstellers. Von den 528 kabellosen Tastaturen nennen 159 eine eigene Firmware, und 140 machen keine Angabe.</li>
+<li><strong>Hot-Swap-Sockel.</strong> 379 kabellose Tastaturen der Datenbank nehmen Ersatz-Switches ohne Löten auf, 113 nicht, und 36 sagen nichts dazu. Der Ratgeber zur <a href="guide:hot-swappable-keyboard">Hot-Swap-Tastatur</a> erklärt die Sockelarten.</li>
+<li><strong>Betriebssysteme.</strong> Die Marken machen dazu ungleich viele Angaben: 271 kabellose Tastaturen nennen Windows, 246 macOS und 54 iOS.</li>
+<li><strong>Form und Belegung.</strong> Wenn du auf deutscher Beschriftung tippst, prüf, ob es das Modell als ISO-DE gibt. Der Ratgeber <a href="guide:iso-vs-ansi">ANSI vs. ISO</a> erklärt den Unterschied.</li>
+</ul>
+<p>Die Wahl des Switches funktioniert wie bei einer kabelgebundenen Tastatur; der Ratgeber zu <a href="guide:keyboard-switches">Tastatur-Switches</a> vergleicht die Familien. Damit du den Unterschied vor dem Kauf hörst, spielt petitdoigt bei seinen Wortübungen Tastengeräusche ab, aufgenommen an 13 echten Switches, die du in den Einstellungen aus einer Liste wählst. Um die 528 Tastaturen auf eine kurze Liste einzugrenzen, beschreib dem <a href="db:finder">Tastaturfinder</a> in eigenen Worten, was du suchst, etwa eine Tri-Mode-TKL mit Hot-Swap-Sockeln unter 150 US-$.</p>
+
+<h2>Welche kabellosen mechanischen Tastaturen empfehlen Tester?</h2>
+<p>Die Liste der besten kabellosen Tastaturen von RTINGS, aktualisiert im November 2026, nennt drei mechanische Modelle. Die Keychron Q6 Ultra 8K ist der Gesamtsieger, wegen ihrer Verarbeitung, der Verbindungen über 2,4 GHz und Bluetooth, der Hot-Swap-Platine und einer außergewöhnlich niedrigen Latenz, die laut RTINGS für kompetitives Spielen reicht. RTINGS warnt, dass die Q-Serie schwer und hoch ist. Die Keychron K2 Ultra 8K ist die Wahl in der Mittelklasse, mit 8.000 Hz über Kabel und Empfänger und drei Bluetooth-Geräten. Zum Spielen nennt RTINGS die NuPhy WH80, die magnetische Switches mit einstellbarem Auslösepunkt und Rapid Trigger nutzt und über ihren Empfänger mit 8.000 Hz abfragt. Wie diese Switches funktionieren, erklärt der Ratgeber zu <a href="guide:hall-effect-switches">Hall-Effect-Switches</a>, und 72 kabellose Tastaturen der Datenbank haben einen einstellbaren Auslösepunkt.</p>
+<p>Die Budget- und Spartipps derselben Liste nutzen andere Switch-Arten: Die Logitech Signature K650 hat Gummidome, die Keychron B33 und B36 haben Scherenmechanik, die RTINGS als weniger schwammig als Gummidome und weniger präzise als mechanische Switches beschreibt.</p>
+<p>Die Datenbank führt 80 kabellose Tastaturen in voller Größe, mindestens 12 davon mit Scheren- oder Gummidomtasten, und 30 kabellose 60-%-Tastaturen, die der Ratgeber zur <a href="guide:60-percent-keyboard">60-%-Tastatur</a> behandelt. 120 der kabellosen Tastaturen sind Low-Profile-Modelle; ihre Switches vergleicht der Ratgeber zu <a href="guide:low-profile-switches">Low-Profile-Switches</a>.</p>

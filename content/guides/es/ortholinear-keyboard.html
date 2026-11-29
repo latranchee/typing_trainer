@@ -1,0 +1,78 @@
+<!--meta
+{
+  "id": "ortholinear-keyboard",
+  "lang": "es",
+  "slug": "teclado-ortolineal",
+  "title": "Teclado ortolineal: Planck, capas, keycaps y firmware",
+  "description": "Qué es un teclado ortolineal, qué modelos usan la cuadrícula (Planck, Preonic, Equals 48, Keychron Q15 Max) y cómo van las capas, los keycaps, QMK, VIA y ZMK.",
+  "h1": "Teclado ortolineal: la cuadrícula, los modelos que la usan y qué revisar",
+  "keyword": "teclado ortolineal",
+  "keywords_secondary": ["teclado ortholinear", "teclado matricial", "teclado Planck", "teclado ortolineal split", "teclado ortolineal 40 %"],
+  "summary": "Un teclado ortolineal coloca sus teclas en una cuadrícula recta, sin desplazamiento entre filas: cada tecla queda justo encima y debajo de sus vecinas. El modelo más conocido es el OLKB Planck, una cuadrícula del 40 % de 12 columnas por 4 filas con 47 o 48 teclas, donde Lower y Raise dan acceso a capas de números y símbolos. Las cuadrículas necesitan keycaps de forma uniforme. Casi todas usan el firmware QMK, a menudo con VIA o ZMK.",
+  "faq": [
+    {"q": "¿Qué es un teclado ortolineal?", "a": "Es un teclado con las teclas en una cuadrícula rígida de filas y columnas rectas, sin desplazamiento lateral entre filas. Switch and Click describe filas y columnas perfectamente alineadas, con casi todas las teclas del mismo tamaño. Deskthority llama a esa disposición sin escalonado una matriz, de ahí el nombre de teclado matricial, y cuenta que el término ortho-linear surgió en una evaluación del TypeMatrix."},
+    {"q": "¿El Planck es un teclado ortolineal?", "a": "Sí. QMK presenta el OLKB Planck como un kit de teclado ortolineal compacto del 40 % (12x4) fabricado y vendido por OLKB y Massdrop. Switch and Click cita una distribución Grid de 48 teclas en 4x12 y una MIT de 47 teclas, con 3x12 más una fila inferior de 11 teclas. ZSA vendió una versión montada, el Planck EZ, hasta 2023."},
+    {"q": "¿Sirven los keycaps normales en un teclado ortolineal?", "a": "Muchos juegos sirven, siempre que el perfil encaje. Según Switch and Click, los keycaps de una cuadrícula necesitan una forma concreta y la misma altura en todas las filas, porque una cuadrícula no tiene filas esculpidas. La distribución MIT de 47 teclas pide además una barra espaciadora de 2u. Revisa la lista de keycaps del kit antes de hacer el pedido."},
+    {"q": "¿Los teclados ortolineales tienen fila de números?", "a": "Los compactos, como el Planck de 4 filas, no la tienen: los números están en una capa a la que llegas manteniendo pulsada Lower o Raise. Las cuadrículas más grandes añaden una fila de números. splitkb anuncia para su Aurora Helix ortolineal una fila de números y hasta 64 teclas."},
+    {"q": "¿Qué firmware usan los teclados ortolineales?", "a": "Casi todos usan QMK, que Switch and Click presenta como gratuito. La base de datos de teclados de petitdoigt registra QMK y KMK en el Boardsource Equals 48, QMK y VIA en el Keychron Q15 Max, QMK y ZMK en el splitkb Aurora Helix, y ZMK en el beekeeb FelixKeeb inalámbrico."}
+  ],
+  "sources": [
+    {"title": "Deskthority wiki: Ortholinear", "url": "https://deskthority.net/wiki/Ortholinear"},
+    {"title": "Deskthority wiki: Matrix layout", "url": "https://deskthority.net/wiki/Matrix_layout"},
+    {"title": "Switch and Click: Best ortholinear keyboards", "url": "https://switchandclick.com/best-ortholinear-keyboards/"},
+    {"title": "The Sweet Setup: A first impressions review of the Planck EZ 40 keyboard", "url": "https://thesweetsetup.com/a-first-impressions-review-of-the-planck-ez-40-keyboard/"},
+    {"title": "QMK firmware: Planck readme", "url": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/planck/readme.md"},
+    {"title": "QMK firmware: Planck default keymap", "url": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/planck/keymaps/default/keymap.c"},
+    {"title": "ZSA blog: Goodbye Planck EZ", "url": "https://blog.zsa.io/2307-goodbye-planck-ez/"},
+    {"title": "Keychron: Q15 Max", "url": "https://www.keychron.com/products/keychron-q15-max-qmk-wireless-custom-mechanical-keyboard"},
+    {"title": "Boardsource", "url": "https://boardsource.xyz/"},
+    {"title": "splitkb Aurora (GitHub)", "url": "https://github.com/splitkb/aurora"},
+    {"title": "Wikipedia: Ergonomic keyboard", "url": "https://en.wikipedia.org/wiki/Ergonomic_keyboard"},
+    {"title": "ZSA: Moonlander", "url": "https://www.zsa.io/moonlander"}
+  ],
+  "updated": "2026-11-28",
+  "try": {"label": "Entrena cada dedo desde su tecla guía", "drill": "anchors"}
+}
+-->
+<p>Un teclado ortolineal coloca sus teclas en una cuadrícula recta: las filas van de izquierda a derecha, las columnas de arriba abajo y ninguna fila está desplazada respecto a la siguiente. El OLKB Planck popularizó esta forma entre los aficionados a los teclados, y hoy un puñado de fabricantes vende cuadrículas, tanto de una sola pieza como split. La comparación con los teclados escalonados y los columnares está en la guía <a href="guide:staggered-vs-ortholinear-vs-columnar">teclado ortolineal, escalonado o columnar</a>.</p>
+
+<h2>¿Qué es un teclado ortolineal?</h2>
+<p>Un teclado ortolineal es un teclado sin escalonado: sus teclas forman una cuadrícula de filas y columnas perfectamente rectas. Deskthority lo define como una disposición sin escalonado y le da otros nombres: matriz (de ahí «teclado matricial»), ortho-linear y ortogonal. Un teclado escalonado desplaza sus filas 1/2, 1/4 y 1/2 de tecla según el patrón de la máquina de escribir, y la cuadrícula pone a cero todos esos desplazamientos.</p>
+<p>Casi todas las teclas de un teclado así tienen el mismo tamaño, con la barra espaciadora como excepción en algunos modelos. Los teclados escalonados siguen siendo la norma, y Switch and Click considera los ortolineales una opción de nicho. Una cuadrícula puede ser grande: el <a href="db:keyboard/keychron-q15-max">Keychron Q15 Max</a> es un teclado ortolineal todo de metal con dos ruedas, y el <a href="db:keyboard/splitkb-aurora-helix">splitkb Aurora Helix</a> es un split ortolineal con hasta 64 teclas, fila de números y hasta dos codificadores giratorios.</p>
+<p>Hay quien cree que las disposiciones en matriz alivian los síntomas de las lesiones por esfuerzo repetitivo, y Deskthority no encontró investigaciones al respecto. Ninguna de las fuentes consultadas aquí demuestra que la cuadrícula prevenga o trate lesiones.</p>
+
+<h2>¿Qué es el Planck y cómo funciona un teclado ortolineal del 40 %?</h2>
+<p>El Planck es un kit ortolineal de 12x4 con 47 o 48 teclas, fabricado y vendido por OLKB y Massdrop según el readme de QMK, y es el teclado en el que piensan casi todas las guías cuando hablan de «teclado ortolineal». Tiene doce columnas y cuatro filas. Switch and Click cita dos distribuciones: una Grid de 48 teclas en 4x12 y una MIT de 47 teclas, con 3x12 más una fila inferior de 11 teclas.</p>
+<p>El keymap de QMK por defecto pone un mapa QWERTY en la capa base: arriba, <kbd>Tab</kbd>, de la <kbd>Q</kbd> a la <kbd>P</kbd> y <kbd>Bksp</kbd>; en la fila guía, <kbd>Esc</kbd> y de la <kbd>A</kbd> al <kbd>'</kbd>; debajo, <kbd>Mayús</kbd>, de la <kbd>Z</kbd> a la <kbd>/</kbd> e <kbd>Intro</kbd>; y una fila inferior con <kbd>Ctrl</kbd>, <kbd>Alt</kbd>, <kbd>GUI</kbd>, <kbd>Lower</kbd>, <kbd>Espacio</kbd>, <kbd>Raise</kbd> y las flechas. No hay fila de números. En ese keymap, la capa Raise lleva los números del <kbd>1</kbd> al <kbd>0</kbd>, el guion, el igual, los corchetes, la barra invertida y las teclas de función; la capa Lower lleva los símbolos con Mayús y las mismas teclas de función. El analista del Planck EZ en The Sweet Setup escribe que el teclado admite más de 30 capas programables, y que Raise y Lower, junto a la barra espaciadora, dan acceso a las dos que vienen por defecto.</p>
+<p>Si activas la distribución española en el sistema, la tecla a la derecha de la <kbd>L</kbd> escribe la <kbd>Ñ</kbd> y la siguiente el acento, como en un teclado mecánico español ISO. La tecla extra de ISO, la de <kbd>&lt;</kbd> y <kbd>&gt;</kbd> en el teclado español, no está en la capa base: el keymap por defecto la pone en las capas Raise y Lower.</p>
+<p>Las capas cambian el trabajo de los dedos: para escribir un número, mantienes <kbd>Raise</kbd> con un pulgar y pulsas el número con otro dedo. El analista de The Sweet Setup recuperó su velocidad normal en menos de un día y tardó unas dos semanas en automatizar las capas. Switch and Click da un plazo más largo para la forma en sí: semanas o meses para acostumbrarse a un teclado ortolineal, con una escritura más lenta y con más errores al principio. Las cuadrículas más grandes conservan la fila de números y se ahorran el paso por las capas.</p>
+<p>El <a href="db:keyboard/zsa-planck-ez">Planck EZ</a> de ZSA, una versión montada de 47 teclas hecha con Jack Humbert, se retiró en agosto de 2023. La entrada de despedida de ZSA dice que el teclado nunca se vendió muy bien y que no consiguió despegar comercialmente pese a años de esfuerzo.</p>
+
+<h2>¿Qué teclados son ortolineales?</h2>
+<p>Cinco teclados de la <a href="db:keyboards">base de datos de teclados de petitdoigt</a> son ortolineales: tres de una pieza y dos split. Switch and Click cita además el OLKB Planck y el Preonic, que QMK y esa web describen y que la base de datos no recoge.</p>
+<table>
+<caption>Teclados ortolineales, según los describen fabricantes y analistas (datos comprobados el 2026-11-23)</caption>
+<thead><tr><th scope="col">Teclado</th><th scope="col">Forma</th><th scope="col">Teclas</th><th scope="col">Firmware</th><th scope="col">Notas</th></tr></thead>
+<tbody>
+<tr><th scope="row">OLKB Planck</th><td>Una pieza, 40 %</td><td>47 o 48</td><td>QMK</td><td>Kit de 12x4 vendido por OLKB y Massdrop; para Switch and Click, kit DIY con PCB hot swap</td></tr>
+<tr><th scope="row">OLKB Preonic</th><td>Una pieza, 60 %</td><td>No indicado</td><td>QMK</td><td>Kit DIY con switches hot swap, RGB y huellas adicionales, según Switch and Click</td></tr>
+<tr><th scope="row">ZSA Planck EZ</th><td>Una pieza, 40 %</td><td>47</td><td>QMK (Oryx)</td><td>Descatalogado en agosto de 2023</td></tr>
+<tr><th scope="row"><a href="db:keyboard/boardsource-equals-48">Boardsource Equals 48</a></th><td>Una pieza, 40 %</td><td>48</td><td>QMK, KMK</td><td>Cuadrícula de 4x12, carcasa de aluminio CNC, RP2040, hot swap MX sin número de pines indicado; agotado al comprobarlo</td></tr>
+<tr><th scope="row">Keychron Q15 Max</th><td>Una pieza</td><td>No indicado</td><td>QMK, VIA</td><td>Todo de metal, dos ruedas; USB, Bluetooth y 2,4 GHz; hot swap MX (5 pines); 229,99 US$ en la tienda de Keychron</td></tr>
+<tr><th scope="row">splitkb Aurora Helix</th><td>Split</td><td>Hasta 64</td><td>QMK, ZMK</td><td>Fila de números, hasta dos codificadores; kit con hot swap MX o Choc</td></tr>
+<tr><th scope="row"><a href="db:keyboard/beekeeb-felixkeeb-choc">beekeeb FelixKeeb</a></th><td>Split, inalámbrico</td><td>64</td><td>ZMK</td><td>Distribución Helix de 5x12+4, hot swap Choc v1; agotado al comprobarlo</td></tr>
+</tbody>
+</table>
+<p>Las dos primeras filas salen de QMK y de Switch and Click; las demás, de las fichas de los fabricantes tal como las registra la base de datos de teclados de petitdoigt. Switch and Click clasifica el ZSA Moonlander y el ErgoDox EZ como teclados split ortolineales, mientras que ZSA dice que el Moonlander es columnar. La guía del <a href="guide:columnar-keyboard">teclado escalonado por columnas</a> trata esa familia. Partir el teclado cambia la posición de las manos y deja la cuadrícula intacta, por eso los teclados split de la tabla siguen siendo ortolineales. La guía del <a href="guide:split-keyboard">teclado split</a> explica la parte de la división.</p>
+
+<h2>¿Sirven los keycaps normales en un teclado ortolineal?</h2>
+<p>Casi siempre, si el perfil encaja. Switch and Click dice que los keycaps ortolineales (las teclas o capuchones) necesitan una forma concreta para funcionar bien y destaca que su altura es la misma en todas las filas. Los keycaps del Planck EZ comparten un perfil uniforme (OEM Row 3), así que cualquier tecla puede ir en cualquier posición sin problemas de forma, como señala The Sweet Setup.</p>
+<p>El ancho también cuenta: la distribución Grid de 48 teclas es de 4x12, y la MIT de 47 teclas tiene una fila inferior de 11 teclas, que solo cabe en un teclado de 12 unidades de ancho con una tecla más ancha. Compara la lista de teclas que pide el kit con el juego de keycaps antes de hacer el pedido.</p>
+<p>Un teclado con capas pone varios caracteres en una misma tecla, así que las leyendas impresas solo muestran una parte de lo que escribe. petitdoigt dibuja en pantalla un teclado con cada tecla del color de su dedo, y el ejercicio <a href="app:anchors">anclas</a> muestra qué dedo pulsa cada tecla. Registra las teclas que pulsas, pero no puede ver con qué dedo.</p>
+
+<h2>¿Qué firmware usan los teclados ortolineales?</h2>
+<p>QMK en la mayoría, con VIA, KMK o ZMK en algunos. QMK es un firmware de código abierto y, según Switch and Click, gratuito; la página del Planck está en el propio repositorio de QMK, con los comandos de compilación de cada revisión. La base de datos de teclados de petitdoigt registra QMK y VIA en el Keychron Q15 Max, QMK y KMK en el Equals 48, QMK y ZMK en el Aurora Helix, y ZMK en el FelixKeeb inalámbrico. El Keychron Q15 Max se configura en la aplicación web de Keychron, el Keychron Launcher. Los teclados de ZSA usan su editor Oryx en el navegador, y la página del Moonlander anuncia hasta 32 capas.</p>
+<p>ZMK aparece en el FelixKeeb inalámbrico y en el Aurora Helix con Bluetooth, y QMK, en el Equals 48 con cable y en el Planck. El kit del Aurora Helix admite cualquiera de los dos firmwares.</p>
+
+<h2>¿Te conviene un teclado ortolineal?</h2>
+<p>Un teclado ortolineal te conviene si quieres alcances verticales rectos y estás dispuesto a rehacer algunas costumbres. Los analistas describen una adaptación de un día a varias semanas, y las letras conservan casi siempre su dedo: la <kbd>B</kbd> queda justo debajo de la <kbd>G</kbd>, con el índice izquierdo, y la <kbd>Y</kbd> encima de la <kbd>H</kbd>, con el índice derecho. La guía de <a href="guide:finger-placement">posición de los dedos</a> tiene el mapa completo, y la de <a href="guide:touch-typing">mecanografía al tacto</a> explica cómo reconstruir el hábito. La guía de <a href="guide:keyboard-sizes">tamaños de teclado</a> sitúa los teclados del 40 % y del 60 % entre los demás tamaños, y la del <a href="guide:ergonomic-keyboard">teclado ergonómico</a> sopesa las promesas de comodidad. El <a href="db:finder">buscador de teclados</a> te enseña las cuadrículas de la base de datos de teclados de petitdoigt cuando describes una, por ejemplo «teclado ortolineal hot swap».</p>

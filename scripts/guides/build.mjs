@@ -10,8 +10,9 @@ import { checkGuide, measure, parseGuide } from './content.mjs';
 import { STAGGER_NAMES, boardShapes, fingerChart, staggerShapes } from './figures.mjs';
 import { dbPath, finderPath, hubPath } from '../data-pages/db.mjs';
 import { DB_LANGS } from '../data-pages/i18n.mjs';
+import { APP_PAGES, appAlternates, appPath, trainerHref } from '../app-pages/pages.mjs';
 import { GUIDE_LANGS, PAGE_IDS } from './pages.mjs';
-import { APP_LANGS, GROUPS, STRINGS } from './strings.mjs';
+import { GROUPS, STRINGS } from './strings.mjs';
 
 const SITE = 'https://petitdoigt.ca';
 const BRAND = 'petitdoigt';
@@ -66,11 +67,7 @@ const abs = (path) => `${SITE}${path}`;
 const up = (depth) => '../'.repeat(depth);
 
 function appHref(lang, drill, layout, depth) {
-  const params = new URLSearchParams();
-  if (APP_LANGS.includes(lang)) params.set('lang', lang);
-  if (layout) params.set('layout', layout);
-  const query = params.toString();
-  return `${up(depth)}${query ? `?${query}` : ''}#${drill}`;
+  return trainerHref(lang, up(depth), drill, layout);
 }
 
 /** A guide's address in this language, or the English one when it was not translated. */
@@ -154,7 +151,7 @@ function header(lang, depth, alternates, current) {
     .join('');
   return `<a class="skip" href="#content">${esc(s.skip)}</a>
 <header class="site-head">
-  <a class="brand" href="${up(depth)}">${MARK}<span>${BRAND}</span></a>
+  <a class="brand" href="${up(depth)}${appPath(lang)}">${MARK}<span>${BRAND}</span></a>
   <nav class="site-nav" aria-label="${esc(BRAND)}">
     <a class="nav-link" href="${up(depth)}${lang}/"${current === 'index' ? ' aria-current="page"' : ''}>${esc(s.guides)}</a>
     ${DB_LANGS.includes(lang) ? `<a class="nav-link" href="${up(depth)}${hubPath('keyboards', lang)}">${esc(DB_INDEX[lang].nav[0])}</a>
@@ -412,7 +409,8 @@ copyFileSync(join(repo, 'node_modules', 'allo-font', 'fonts', 'webfonts', 'AlloV
 // Sitemap: the trainer, each index, each guide with its translations.
 const urlEntry = (loc, alternates, lastmod) =>
   `  <url>\n    <loc>${esc(loc)}</loc>${lastmod ? `\n    <lastmod>${lastmod}</lastmod>` : ''}\n${alternates.map((a) => `    <xhtml:link rel="alternate" hreflang="${a.hreflang}" href="${esc(a.url)}"/>`).join('\n')}\n  </url>`;
-const entries = [urlEntry(`${SITE}/`, [], null)];
+const appAlts = appAlternates(SITE);
+const entries = [`${SITE}/`, ...Object.keys(APP_PAGES).map((l) => `${SITE}/${appPath(l)}`)].map((loc) => urlEntry(loc, appAlts, null));
 const indexAlts = langsWithAny.map((l) => ({ hreflang: GUIDE_LANGS[l].hreflang, url: abs(indexPath(l)) }));
 for (const lang of langsWithAny) entries.push(urlEntry(abs(indexPath(lang)), indexAlts, null));
 for (const id of PAGE_IDS) {

@@ -1,0 +1,122 @@
+<!--meta
+{
+  "id": "hall-effect-switches",
+  "lang": "es",
+  "slug": "teclado-hall-effect",
+  "title": "Teclado hall effect: cómo funcionan los switches magnéticos",
+  "description": "Un teclado hall effect lee la posición de un imán, sin contacto metálico. Cómo funciona, qué es el rapid trigger y qué publican Wooting, Gateron y otros.",
+  "h1": "Teclado hall effect: cómo funcionan los switches magnéticos y el rapid trigger",
+  "keyword": "teclado hall effect",
+  "keywords_secondary": ["switches hall effect", "switches magnéticos", "teclado hall effect vs mecánico", "mejores teclados hall effect", "teclado hall effect español", "teclado rapid trigger"],
+  "summary": "Un teclado hall effect lleva switches con un pequeño imán, y un sensor de la placa mide a qué distancia está mientras la tecla baja. Como el teclado conoce la posición de la tecla en cada momento, puedes fijar el punto de actuación de cada tecla y usar el rapid trigger, que suelta y vuelve a activar una tecla en cuanto se mueve. Casi todos estos switches son lineales y necesitan un teclado hecho para ellos.",
+  "faq": [
+    {"q": "¿Qué es un teclado hall effect?", "a": "Un teclado cuyos switches llevan un imán mientras un sensor Hall de la placa mide el campo magnético. El sensor indica cuánto está pulsada cada tecla, así que ningún contacto metálico se cierra. Wooting, SteelSeries, Corsair y Keychron venden teclados construidos así."},
+    {"q": "¿Qué es el rapid trigger?", "a": "Una función del firmware que suelta la tecla en cuanto empieza a subir y la vuelve a pulsar en cuanto baja, desde cualquier punto del recorrido. Wooting lo describe como reiniciar y activar las teclas en el instante en que te mueves, con la sensibilidad de pulsación y de liberación ajustables por separado."},
+    {"q": "¿Teclado hall effect o mecánico?", "a": "Un switch mecánico cierra un contacto metálico en un punto fijo, y un switch hall effect deja que el software decida ese punto y añade el rapid trigger. Los reseñadores elogian la latencia y los ajustes de los teclados magnéticos y les critican la falta de respuesta táctil, porque casi todos sus switches son lineales. Si escribes muchas horas, prueba un switch magnético antes de comprar."},
+    {"q": "¿Los switches hall effect y los TMR son lo mismo?", "a": "Comparten el imán en el switch y difieren en el sensor. Un sensor Hall produce una tensión proporcional al campo magnético. Un sensor de magnetorresistencia túnel (TMR) cambia su resistencia eléctrica con el campo. Logitech, Cherry y Akko venden teclados TMR con la misma actuación ajustable."},
+    {"q": "¿Puedo poner switches hall effect en cualquier teclado hot-swap?", "a": "Solo en un teclado hecho para ellos. El sensor está en la placa, debajo de cada zócalo, así que una placa de contactos normal no puede leer un imán. La página de Wooting dice que no detecta los switches sin imán, y la marca recomienda sus propios switches Lekker."},
+    {"q": "¿Los teclados hall effect sirven para escribir?", "a": "Los reseñadores no se ponen de acuerdo. PC Gamer consideró el Wooting 60HE v2 bueno para jugar y para escribir, mientras que TechRadar echó en falta respuesta táctil en los switches analógicos del Logitech PRO X TKL Rapid. Casi todos los switches magnéticos son lineales, así que se sienten como un switch lineal."}
+  ],
+  "sources": [
+    {"title": "Wikipedia: Hall effect sensor", "url": "https://en.wikipedia.org/wiki/Hall_effect_sensor"},
+    {"title": "Wikipedia: Tunnel magnetoresistance", "url": "https://en.wikipedia.org/wiki/Tunnel_magnetoresistance"},
+    {"title": "Wooting: Wooting 60HE v2", "url": "https://wooting.io/wooting-60he-v2"},
+    {"title": "Wooting: Lekker switch Linear60 (L60) V2", "url": "https://wooting.io/product/lekker-switch-l60-v2"},
+    {"title": "Wooting: Lekker switch Linear45 (L45) V2", "url": "https://wooting.io/product/lekker-switch-l45-v2"},
+    {"title": "Wooting: Lekker Tikken Medium switch", "url": "https://wooting.io/product/wooting-lekker-tikken-medium-switch"},
+    {"title": "Gateron: KS-20 Magnetic Orange", "url": "https://www.gateron.com/products/gateron-ks-20-magnetic-orange-hall-sensor-switch-set"},
+    {"title": "Gateron: Magnetic Jade Pro", "url": "https://www.gateron.com/products/gateron-magnetic-jade-pro-switch-set"},
+    {"title": "SteelSeries: Apex Pro Gen 3", "url": "https://steelseries.com/gaming-keyboards/apex-pro-gen-3"},
+    {"title": "SteelSeries: keyboard gaming switches", "url": "https://steelseries.com/innovation/keyboard-gaming-switches"},
+    {"title": "Corsair: MGX magnetic key switches explained", "url": "https://www.corsair.com/us/en/explorer/gamer/keyboards/corsair-mgx-magnetic-key-switches-explained/"},
+    {"title": "Corsair: key switches compared", "url": "https://www.corsair.com/us/en/explorer/gamer/keyboards/corsair-key-switches-compared/"},
+    {"title": "Razer: Razer Analog Optical Switch", "url": "https://www.razer.com/technology/razer-analog-optical-switch"},
+    {"title": "Logitech G: G512 X 75 gaming keyboard", "url": "https://www.logitechg.com/en-us/shop/p/g512-x-75-gaming-keyboard"},
+    {"title": "PC Gamer: Wooting 60HE v2 review", "url": "https://www.pcgamer.com/hardware/gaming-keyboards/wooting-60he-v2-review/"},
+    {"title": "RTINGS: Wooting 60HE v2 review", "url": "https://www.rtings.com/keyboard/reviews/wooting/60he-v2-magnetic"},
+    {"title": "PC Gamer: Wooting 80HE review", "url": "https://www.pcgamer.com/hardware/gaming-keyboards/wooting-80he-review/"},
+    {"title": "Tom's Hardware: Wooting Two HE review", "url": "https://www.tomshardware.com/reviews/wooting-two-he"},
+    {"title": "TechRadar: Logitech PRO X TKL Rapid review", "url": "https://www.techradar.com/computing/keyboards/logitech-pro-x-tkl-rapid-gaming-keyboard-review"},
+    {"title": "PC Gamer: Logitech G Pro X TKL Rapid review", "url": "https://www.pcgamer.com/hardware/gaming-keyboards/logitech-g-pro-x-tkl-rapid-review/"},
+    {"title": "PC Gamer: Logitech G515 Rapid TKL review", "url": "https://www.pcgamer.com/hardware/gaming-keyboards/logitech-g515-rapid-tkl-review/"},
+    {"title": "TechRadar: Corsair K70 Pro TKL review", "url": "https://www.techradar.com/computing/keyboards/corsair-k70-pro-tkl-review"},
+    {"title": "TechRadar: Razer Huntsman V3 Tenkeyless 8KHz review", "url": "https://www.techradar.com/computing/keyboards/razer-huntsman-v3-tenkeyless-8khz-review"},
+    {"title": "RTINGS: Ducky One X review", "url": "https://www.rtings.com/keyboard/reviews/ducky/one-x"},
+    {"title": "PC Gamer: Cherry Xtrfy K5 Pro TMR Compact review", "url": "https://www.pcgamer.com/hardware/gaming-keyboards/cherry-k5-pro-tmr-compact-review/"}
+  ],
+  "updated": "2026-11-28",
+  "try": {"label": "Practica en el navegador con palabras coloreadas por dedo", "drill": "words"}
+}
+-->
+<p>Un switch de teclado hall effect mide dónde está la tecla. Un pequeño imán baja con el vástago (el stem) y un sensor de la placa lee la intensidad del campo magnético en cada momento. El teclado sigue así la pulsación entera, de arriba abajo, y eso hace posibles un punto de actuación ajustable y el rapid trigger. La <a href="guide:keyboard-switches">guía general de switches de teclado</a> repasa los demás métodos de detección.</p>
+
+<h2>¿Cómo funcionan los switches hall effect?</h2>
+<p>Al pulsar, el imán se acerca a un sensor Hall, y el sensor emite una señal que sigue al campo magnético. El efecto Hall aparece en una tira fina de metal recorrida por una corriente constante: unos electrodos a sus lados captan una tensión proporcional a la componente del campo magnético perpendicular a esa corriente. Un sensor Hall lineal transmite ese valor de forma continua, y el firmware del teclado lo convierte en una posición de la tecla.</p>
+<p>Un switch mecánico convencional cierra un contacto metálico en un punto fijo de la pulsación. Un switch Hall no tiene contacto que cerrar. El firmware compara la lectura del sensor con un umbral que eliges tú, y la tecla se registra cuando la lectura lo cruza. En el <a href="db:keyboard/wooting-60he-v2">Wooting 60HE v2</a>, unos sensores de efecto Hall montados en la PCBA detectan el imán de cada switch Lekker.</p>
+<p>La idea es anterior a los teclados gaming. Los ingenieros de Honeywell desarrollaron switches de teclado de efecto Hall a finales de los años sesenta, cuando eran caros y se usaban sobre todo en sistemas aeroespaciales y militares.</p>
+<p>Como el sensor vive en la placa, el switch solo lleva un imán y ninguna otra pieza electrónica. La <a href="db:switches">base de datos de switches de petitdoigt</a> recoge 129 switches magnéticos de Gateron, Kailh, TTC, Wooting, SteelSeries, Corsair y muchas marcas más, y 119 de ellos son lineales. Unos pocos son táctiles o clicky, y algunos son silenciosos.</p>
+
+<h2>¿Qué es la actuación ajustable?</h2>
+<p>La actuación ajustable te deja elegir la profundidad a la que se activa cada tecla. En un switch de contacto esa profundidad viene fijada en el metal; en un switch Hall es un número en el software.</p>
+<p>Según la página de Wooting para el 60HE v2, su software, Wootility, fija el punto de actuación de cada tecla entre 0,1 mm y 4,0 mm en pasos de 0,1 mm. Otros fabricantes publican sus propios rangos:</p>
+<table>
+<caption>Rangos de actuación publicados de switches hall effect, tal como los indica cada fabricante</caption>
+<thead><tr><th scope="col">Switch</th><th scope="col">Rango</th><th scope="col">Recorrido total</th><th scope="col">Fuerza que indica el fabricante</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="db:switch/wooting-lekker-l60-v2">Wooting Lekker L60 V2</a></th><td>De 0,1 a 4,0 mm en teclados Wooting</td><td>4,0 mm</td><td>40 gf al inicio de la pulsación, 60 gf al final</td></tr>
+<tr><th scope="row"><a href="db:switch/wooting-lekker-l45-v2">Wooting Lekker L45 V2</a></th><td>De 0,1 a 4,0 mm en teclados Wooting</td><td>4,0 mm</td><td>30 gf al inicio, 45 gf al final</td></tr>
+<tr><th scope="row"><a href="db:switch/steelseries-omnipoint-3-0">SteelSeries OmniPoint 3.0</a></th><td>De 0,1 a 4,0 mm, 40 niveles</td><td>4,0 mm</td><td>No figura en las páginas consultadas</td></tr>
+<tr><th scope="row"><a href="db:switch/corsair-mgx-hyperdrive">Corsair MGX Hyperdrive</a></th><td>De 0,1 a 3,8 mm en la tabla de Corsair (su texto dice 4,0 mm)</td><td>4,0 mm</td><td>De 30 a 55 g, según la profundidad elegida</td></tr>
+<tr><th scope="row"><a href="db:switch/corsair-mgx-hyperdrive-core">Corsair MGX Hyperdrive Core</a></th><td>De 0,2 a 3,8 mm</td><td>4,0 mm</td><td>De 27 a 40 g</td></tr>
+<tr><th scope="row"><a href="db:switch/gateron-ks-20-magnetic-orange">Gateron KS-20 Magnetic Orange</a></th><td>De 0,4 a 3,6 mm</td><td>4,1 mm</td><td>38 gf inicial y de actuación</td></tr>
+</tbody>
+</table>
+<p>Corsair indica que la fuerza cambia con la profundidad de actuación que fijas, así que una cifra de fuerza va unida a un rango. Wooting da la fuerza al inicio y al final de la pulsación porque la fuerza del muelle (el resorte) aumenta a lo largo del recorrido, y sus páginas de switches aclaran que el punto de actuación solo se ajusta por software en teclados hall effect. La guía de <a href="guide:switch-specs">especificaciones de los switches</a> explica cómo miden y expresan la fuerza los fabricantes.</p>
+<p>Un ajuste poco profundo se activa con un toque más ligero, así que una tecla fijada a 0,5 mm reacciona antes a un dedo apoyado que una fijada a 2 mm. La <a href="guide:typing-accuracy">guía de precisión al escribir</a> repasa los hábitos que evitan las pulsaciones perdidas.</p>
+
+<h2>¿Qué es el rapid trigger?</h2>
+<p>El rapid trigger hace que la tecla siga la dirección del movimiento. En cuanto la tecla sube una distancia pequeña, se suelta; en cuanto vuelve a bajar, se pulsa, esté donde esté en el recorrido. Un switch normal tiene que subir por encima de su punto de reinicio fijo antes de poder activarse de nuevo.</p>
+<p>Wooting explica que su Rapid Trigger reinicia y activa las teclas en el instante en que te mueves, que la sensibilidad de pulsación y la de liberación se ajustan por separado y que incluye un modo Continuous Rapid Trigger, sin dar cifras de distancia. La página de Razer sobre su switch óptico analógico describe el mismo comportamiento: las teclas se reinician al levantar el dedo lo más mínimo, algo que Razer presenta como útil en shooters y juegos de ritmo.</p>
+<p>En la <a href="db:keyboards">base de datos de teclados de petitdoigt</a>, 185 teclados indican rapid trigger, y 206 de 989 fichas tienen actuación ajustable. La función depende a la vez del firmware y del sensor, y también aparece en teclados ópticos analógicos como el <a href="db:keyboard/razer-huntsman-v3-pro">Razer Huntsman V3 Pro</a> (consulta la guía de <a href="guide:optical-switches">switches ópticos</a>). Para ver los teclados que tienen las dos cosas, describe uno al <a href="db:finder">buscador de teclados</a>, por ejemplo «teclado hall effect 65 % con rapid trigger», y filtrará la base de datos.</p>
+
+<h2>¿Qué es la entrada analógica?</h2>
+<p>La entrada analógica significa que el teclado informa de cuánto está pulsada una tecla, además de si está abajo. Wooting dice que sus teclados siguen todo el movimiento de cada pulsación. Los juegos que leen ese valor pueden convertir la profundidad en velocidad o en giro, de modo que media pulsación mueve un personaje o un vehículo a medias.</p>
+<p>Solo los juegos y programas preparados para ello usan ese valor. El análisis de Tom's Hardware del Wooting Two HE lo resume así: muy configurable y divertido de ajustar, pero la entrada analógica necesita juegos compatibles. Al escribir, esos datos extra no se usan, y la tecla se comporta como cualquier otra una vez fijado su punto de actuación.</p>
+
+<h2>¿En qué se diferencian los switches hall effect y los TMR?</h2>
+<p>Los switches TMR usan el mismo diseño, con el imán en el vástago, y lo leen con otro sensor. La magnetorresistencia túnel es un efecto de las uniones túnel magnéticas, dos ferroimanes separados por un aislante fino, cuya resistencia eléctrica depende de la alineación de las capas magnéticas. Un campo magnético externo cambia esa alineación, así que la resistencia informa al sensor del campo. Según Wikipedia, estas uniones están sustituyendo a los sensores Hall en muchos usos de detección de posición.</p>
+<p>Los teclados que se venden como TMR ofrecen las mismas funciones. El Logitech G512 X tiene zócalos que aceptan sus switches analógicos lineales TMR o switches mecánicos normales de 3 y 5 pines. Akko, Epomaker, Cherry Xtrfy y Monsgeek también venden teclados TMR. El K5 Pro TMR Compact de Cherry Xtrfy obtuvo 76/100 en PC Gamer, que lo describe como un teclado 65 % cómodo y con abundantes funciones para la competición.</p>
+<p>Un tercer método, la detección inductiva, aparece en el Ducky One X. Según RTINGS, sus switches inductivos fijan la actuación con tanta precisión como los mejores teclados hall effect, aunque quedan algo sueltos en la placa.</p>
+
+<h2>¿Qué teclados y switches usan sensores hall effect?</h2>
+<p>Todas las grandes marcas gaming venden al menos uno.</p>
+<ul>
+<li><strong>Wooting</strong> fabrica el switch Lekker, y el <a href="https://wooting.io/wooting-60he-v2">60HE v2</a> lleva el <a href="db:switch/wooting-lekker-tikken-medium">Lekker Tikken Medium</a>, que figura con 42 gf al inicio, 54 gf al final y 4,0 mm de recorrido.</li>
+<li><strong>SteelSeries</strong> lanzó OmniPoint con el primer Apex Pro en 2019. El <a href="https://steelseries.com/gaming-keyboards/apex-pro-gen-3">Apex Pro Gen 3</a> usa OmniPoint 3.0, con Rapid Trigger, Rapid Tap y Protection Mode.</li>
+<li><strong>Corsair</strong> presentó MGX Hyperdrive con el K70 MAX. El <a href="db:keyboard/corsair-k70-pro-tkl">K70 Pro TKL</a>, el <a href="db:keyboard/corsair-makr-pro-75">MAKR PRO 75</a> y el <a href="db:keyboard/corsair-vanguard-pro-96">Vanguard PRO 96</a> usan switches MGX.</li>
+<li><strong>Razer</strong> tiene una línea hall effect: el Huntsman V3 HE Magnetic y el <a href="db:keyboard/razer-reclusa-mini-65">Reclusa Mini 65</a>, con hot-swap.</li>
+<li><strong>Gateron</strong> vende switches magnéticos que otras marcas montan en sus teclados: la línea KS-20, el <a href="db:switch/gateron-magnetic-jade-pro">Magnetic Jade Pro</a>, con 36 gf de fuerza inicial, y decenas de variantes más en la base de datos de switches de petitdoigt.</li>
+<li><strong>Keychron y Lemokey</strong> tienen decenas de teclados «HE», del <a href="db:keyboard/keychron-q1-he">Q1 HE</a> al <a href="db:keyboard/keychron-k2-he">K2 HE</a>.</li>
+<li><strong>Logitech G</strong> usa switches analógicos magnéticos en el PRO X TKL Rapid y el G515 Rapid TKL, y TMR en el G512 X.</li>
+</ul>
+<p>Existen zócalos hot-swap para switches magnéticos, y 113 teclados de la base de datos de petitdoigt los indican. Solo aceptan switches magnéticos hechos para ese teclado: Wooting dice que el 60HE v2 no detecta los switches sin imán. Un <a href="guide:hot-swappable-keyboard">teclado hot-swap</a> (con switches intercambiables sin soldar) de zócalos de contacto normales no puede leer un imán, así que las dos familias de switches no son intercambiables. Si escribes en español, comprueba en la ficha del modelo que exista en formato ISO-ES; la guía de <a href="guide:iso-vs-ansi">teclados ISO y ANSI</a> explica qué cambia.</p>
+
+<h2>¿Qué encontraron los reseñadores?</h2>
+<p>Los reseñadores elogian la latencia y los ajustes, y algunos critican el tacto.</p>
+<table>
+<caption>Una selección de análisis de teclados hall effect, TMR y analógicos</caption>
+<thead><tr><th scope="col">Teclado</th><th scope="col">Medio y nota</th><th scope="col">Lo que dijo</th></tr></thead>
+<tbody>
+<tr><th scope="row">Wooting 60HE v2</th><td>PC Gamer, 93/100</td><td>El mejor teclado de Wooting hasta la fecha, bueno para jugar y para escribir; cuesta más que el 60HE y algunas teclas tintinean un poco</td></tr>
+<tr><th scope="row">Wooting 60HE v2</th><td>RTINGS</td><td>Un teclado gaming excelente, con una latencia muy baja y constante, Rapid Trigger y opciones SOCD</td></tr>
+<tr><th scope="row"><a href="db:keyboard/wooting-80he">Wooting 80HE</a></th><td>PC Gamer, 78/100</td><td>Switches hall effect potentes y un software web ligero, pero el chasis se flexiona</td></tr>
+<tr><th scope="row">Logitech PRO X TKL Rapid</th><td>TechRadar, 3,5/5</td><td>Muy bien construido y con funciones analógicas, pero a sus switches analógicos les falta respuesta táctil</td></tr>
+<tr><th scope="row">Logitech G515 Rapid TKL</th><td>PC Gamer, 72/100</td><td>Buen software y rapid trigger, pero solo con cable, y los switches suenan huecos en sesiones largas de escritura</td></tr>
+<tr><th scope="row">Corsair K70 Pro TKL</th><td>TechRadar, 4/5</td><td>Gran rendimiento de serie gracias a sus switches hall effect, con un inconveniente importante</td></tr>
+<tr><th scope="row"><a href="db:keyboard/razer-huntsman-v3-tenkeyless-8khz">Razer Huntsman V3 TKL 8KHz</a></th><td>TechRadar, 3,5/5</td><td>Un teclado analógico muy ajustable cuyos switches dan poca respuesta</td></tr>
+</tbody>
+</table>
+<p>La latencia y la configuración reciben notas altas, y las quejas apuntan a la respuesta táctil, el sonido al llegar al fondo, el precio y el software. Si escribes durante horas, lee un análisis del modelo exacto y, si puedes, prueba el switch, porque un switch magnético lineal no tiene bache táctil. La guía de <a href="guide:linear-vs-tactile-vs-clicky">switches lineales, táctiles y clicky</a> explica qué supone eso en la práctica, y la de <a href="guide:keyboard-sizes">tamaños de teclado</a> te ayuda con el formato, ya que muchos teclados hall effect salen en 60 %, 65 %, 75 % o TKL.</p>
+
+<h2>¿Los switches hall effect hacen escribir más rápido?</h2>
+<p>Ninguna fuente mide la velocidad de escritura en teclados hall effect. Las ventajas publicadas tienen que ver con el tiempo de respuesta, la actuación ajustable y los juegos que leen la entrada analógica. El entrenador ofrece ejercicios en el navegador con las teclas coloreadas por dedo y sonidos de teclas grabados en 13 switches reales, que eliges en un menú desplegable de los ajustes, y no promete ganar velocidad. Empieza por la <a href="guide:touch-typing">guía de mecanografía al tacto</a> y elige el switch que te deje pulsar cada tecla sin rozar las de al lado. Si buscas un tacto más discreto, la guía de <a href="guide:quiet-switches">switches silenciosos</a> repasa las variantes silenciosas; Gateron vende switches magnéticos silenciosos como el Magnetic Jade Silent.</p>

@@ -1,4 +1,5 @@
 import type { KeySound, SwitchId } from '../core/switches';
+import { atRoot } from '../core/root';
 import { pressSample, releaseSample, samplesOf } from '../core/switches';
 
 /**
@@ -191,7 +192,7 @@ export class Sound {
     if (!pending) {
       pending = Promise.all(
         samplesOf(id).map(async (name): Promise<[string, ArrayBuffer]> => {
-          const response = await fetch(`${import.meta.env.BASE_URL}switches/${id}/${name}.mp3`);
+          const response = await fetch(atRoot(`switches/${id}/${name}.mp3`));
           if (!response.ok) throw new Error(`switch sound ${id}/${name}: ${response.status}`);
           return [name, await response.arrayBuffer()];
         }),

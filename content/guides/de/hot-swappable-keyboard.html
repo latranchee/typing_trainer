@@ -1,0 +1,109 @@
+<!--meta
+{
+  "id": "hot-swappable-keyboard",
+  "lang": "de",
+  "slug": "hot-swap-tastatur",
+  "title": "Hot-Swap-Tastatur: Sockel, 3-Pin oder 5-Pin, passende Switches",
+  "description": "Was eine Hot-Swap-Tastatur ist: die Sockel (Kailh, Gateron, Mill-Max), 3-Pin oder 5-Pin, MX, Choc und magnetisch, und wie du Switches ohne Löten tauschst.",
+  "h1": "Hot-Swap-Tastatur: Sockel, 3-Pin oder 5-Pin und welche Switches passen",
+  "keyword": "Hot Swap Tastatur",
+  "keywords_secondary": ["Hotswap Tastatur", "mechanische Tastatur Hot Swap", "Hot-Swap-Switches", "Hot-Swap-Platine", "Hot-Swap-Sockel"],
+  "summary": "Eine Hot-Swap-Tastatur hält jeden Switch in einem Sockel auf der Platine: Du ziehst einen Switch heraus und steckst einen anderen ein, ohne zu löten. Die üblichen Sockel baut Kailh, für MX und für Choc. MX-Sockel nehmen 3-Pin- und 5-Pin-Switches; eine 3-Pin-Platine nimmt einen 5-Pin-Switch erst, wenn du zwei Kunststoffstifte abknipst. Flache und manche magnetischen Tastaturen haben eigene Sockel. In der Tastatur-Datenbank von petitdoigt sind 593 von 989 Tastaturen Hot-Swap.",
+  "faq": [
+    {"q": "Was bedeutet Hot-Swap bei einer Tastatur?", "a": "Jeder Switch steckt in einem Sockel auf der Platine, ohne Lötstelle. Ein Switch-Zieher hebt den Switch heraus, und der nächste wird eingedrückt, während die Tastatur vom Strom getrennt ist."},
+    {"q": "Kann ich 5-Pin-Switches auf einer 3-Pin-Hot-Swap-Platine nutzen?", "a": "Ja, wenn du die beiden kleinen Kunststoffstifte mit einem Seitenschneider bündig abknipst. Glorious rät, nur diese Kunststoffstifte abzuschneiden und nie die beiden Metallstifte. Das lässt sich nicht rückgängig machen. Umgekehrt braucht es keine Änderung: Ein 3-Pin-Switch passt in einen 5-Pin-Sockel, kann aber mit der Keycap herauskommen."},
+    {"q": "Kann ich eine Tastatur zur Hot-Swap-Tastatur umbauen?", "a": "Manchmal. Laut Deskthority-Wiki lassen sich Mill-Max- oder Holtite-Sockel in eine Platine für gelötete Switches einlöten, Kailh-Sockel lassen sich so nicht nachrüsten. Die Anleitung von Keebio nutzt Mill-Max-Sockel und warnt, dass die Löcher der meisten Choc-Platinen dafür zu klein sind."},
+    {"q": "Gibt es Hot-Swap bei flachen und magnetischen Tastaturen?", "a": "Bei vielen, mit Sockeln für ihre Switches. Kailh-Choc-Sockel nehmen Choc-Switches, und flache Gateron-Tastaturen nehmen flache Gateron-Switches. Magnetische Tastaturen wie die Glorious GMMK 3 HE und die Cherry Xtrfy MX 8.2 Pro TMR geben an, dass ihre Sockel auch MX-Switches nehmen."},
+    {"q": "Kann ich Switches tauschen, während die Tastatur angeschlossen ist?", "a": "Glorious rät, die Tastatur auszuschalten und das Kabel abzuziehen, bevor du Switches ziehst. Dann prüfst du in Ruhe jeden neuen Switch vor dem Einsetzen auf verbogene Stifte und testest danach die Taste."}
+  ],
+  "sources": [
+    {"title": "Deskthority wiki: Hot-swap", "url": "https://deskthority.net/wiki/Hot-swap"},
+    {"title": "Glorious: Hot-Swap Keyboard Explained", "url": "https://www.gloriousgaming.com/blogs/guides-resources/hot-swap-keyboard-explained"},
+    {"title": "Glorious: Mistakes to Avoid When Installing Switches Into a Hotswap Mechanical Keyboard", "url": "https://www.gloriousgaming.com/blogs/guides-resources/mistakes-to-avoid-when-installing-switches-into-a-hotswap-mechanical-keyboard"},
+    {"title": "splitkb.com docs: Switch sockets (Aurora build guide)", "url": "https://docs.splitkb.com/product-guides/aurora-series/build-guide/switch-sockets"},
+    {"title": "Keebio blog: How to make your keyboard hotswappable with Mill-Max sockets", "url": "https://blog.keeb.io/how-to-make-your-keyboard-hotswappable-with-mill-max-sockets/"},
+    {"title": "Glorious: GMMK 3 HE prebuilt keyboard", "url": "https://www.gloriousgaming.com/products/gmmk-3-he-prebuilt-keyboard"},
+    {"title": "Cherry Xtrfy: MX 8.2 Pro TMR Wireless", "url": "https://cherryxtrfy.com/keyboards/mx-8-2-pro-tmr-wireless/"},
+    {"title": "Ducky: Origin", "url": "https://ducky.global/products/ducky-origin-phantom-black"},
+    {"title": "Gateron: G Pro 2.0 5-pin switch set", "url": "https://www.gateron.com/products/gateron-g-pro-20-5-pin-switch-set"},
+    {"title": "Kailh", "url": "https://www.kailhswitch.com/"},
+    {"title": "Cherry: MX Multipoint Silver", "url": "https://www.cherry.de/en-gb/product/mx-multipoint-silver"},
+    {"title": "Gateron: KS-33 Low Profile 3.0", "url": "https://www.gateron.com/products/gateron-ks-33-low-profile-30-mechanical-switch"},
+    {"title": "Boardsource", "url": "https://boardsource.xyz/"},
+    {"title": "GitHub: foostan/crkbd (Corne)", "url": "https://github.com/foostan/crkbd"},
+    {"title": "GitHub: splitkb/aurora", "url": "https://github.com/splitkb/aurora"}
+  ],
+  "updated": "2026-11-28",
+  "try": {"label": "Tippe Finger für Finger auf deiner eigenen Tastatur", "drill": "words"}
+}
+-->
+<p>Auf einer Hot-Swap-Tastatur sind die Switches ohne Löten tauschbar. Jeder Switch steckt in einem Sockel auf der Platine (englisch PCB), also hebt ein Switch-Zieher einen heraus und ein neuer wird eingedrückt. Hot-Swap passt zu allen, die ein anderes Tippgefühl ausprobieren, eine defekte Taste ersetzen oder die Switch-Typen aus dem Ratgeber zu <a href="guide:keyboard-switches">Tastatur-Switches</a> einbauen wollen, ohne eine zweite Tastatur zu kaufen.</p>
+
+<h2>Wie funktioniert ein Hot-Swap-Sockel?</h2>
+<p>Ein Hot-Swap-Sockel ist ein kleines Gehäuse mit Metallklemmen, das auf die Unterseite der Platine gelötet ist. Die beiden Metallbeine eines Switches gleiten hinein und stellen Kontakt her, und wenn du den Switch gerade nach oben ziehst, lösen sie sich wieder. Der Switch berührt nie Lötzinn, deshalb überstehen Platine und Switch viele Wechsel.</p>
+<p>Die üblichen Sockelhersteller unterscheiden sich in einigen Punkten:</p>
+<ul>
+<li><strong>Kailh</strong> baut oberflächenmontierte Sockel für die Unterseite der Platine, in Versionen für Cherry-MX-Switches und für flache Kailh-Choc-Switches. Der Choc-Sockel passt auch für Choc V2.</li>
+<li><strong>Mill-Max</strong>-Sockel (die Modelle 0305 und 7305) sind einzelne Sockel mit Kragen für MX-Switches. Der 0305 hebt den Switch 0,64 mm über die Platine, der 7305 hat einen dünneren Kragen.</li>
+<li><strong>Holtite</strong>-Sockel sind kleine Hülsen, die in vorhandene Lötlöcher passen. Sie halten weniger lange als Kailh-Sockel.</li>
+</ul>
+<p>Sockel im Kailh-Stil sind ab Werk auf die Platine gelötet. Wer sie selbst einlötet, setzt jeden Sockel mit der flachen Seite nach außen an die Stelle, die für diesen Switch markiert ist, wie es die Bauanleitung von splitkb.com zeigt, lötet beide Pads und prüft, ob der Sockel plan auf der Platine sitzt.</p>
+
+<h2>Was ist der Unterschied zwischen 3-Pin und 5-Pin?</h2>
+<p>Die Zahl der Pins beschreibt die Beine des Switches: Ein 3-Pin-Switch hat zwei metallene Kontaktbeine und einen Kunststoffstift in der Mitte, ein 5-Pin-Switch hat zwei weitere Kunststoffstifte für mehr Halt. Auf die Funktion haben die zusätzlichen Stifte keinen Einfluss; sie halten den Switch nur fester in Platte und Platine.</p>
+<p>Ein 5-Pin-Sockel hat Löcher für alle fünf Stifte. Eine 3-Pin-Platine hat nur das Loch in der Mitte, also sitzt ein 5-Pin-Switch erst, wenn du die beiden äußeren Kunststoffstifte abknipst. Glorious rät, mit einem Seitenschneider nur diese beiden Kunststoffstifte abzuschneiden und die Metallstifte in Ruhe zu lassen. Der Schnitt lässt sich nicht rückgängig machen, und der 5-Pin-Switch bleibt danach für immer ein 3-Pin-Switch. Ein 3-Pin-Switch braucht in einem 5-Pin-Sockel keine Änderung, kann laut Glorious aber leicht mit herauskommen, wenn du die Keycap abziehst, also die Tastenkappe.</p>
+<p>Hersteller verkaufen einen Switch oft in beiden Formen. Gaterons <a href="db:switch/gateron-g-pro-2-0-white">G Pro 2.0 White</a> gibt es laut Produktseite zum Beispiel mit 3 und mit 5 Pins. In der <a href="db:switches">Switch-Datenbank von petitdoigt</a> nutzen 976 der 1.162 Switches den MX-Grundriss; 466 davon sind als 5-Pin erfasst, 62 als 3-Pin, und bei 448 fehlt die Pin-Zahl.</p>
+<p>Viele Tastaturmarken schreiben Hot-Swap und nennen keine Pin-Zahl: Die <a href="db:keyboards">Tastatur-Datenbank von petitdoigt</a> führt 111 solcher Tastaturen von 35 Marken. Wenn die Seite keine nennt, kauf einen 3-Pin-Switch oder such dir eine 5-Pin-Tastatur.</p>
+
+<h2>Welche Switches passen in eine Hot-Swap-Tastatur?</h2>
+<p>Ein Switch passt, wenn sein Grundriss zum Sockel passt. Die meisten Tastaturen sind für Switches im MX-Stil gebaut, die Form, die Cherry eingeführt hat und die Gateron, Kailh und viele andere übernehmen. Flache Tastaturen nutzen andere Grundrisse, und jeder braucht seinen eigenen Sockel.</p>
+<table>
+<caption>Sockeltypen und die Switches, die sie aufnehmen</caption>
+<thead><tr><th scope="col">Sockel</th><th scope="col">Nimmt auf</th><th scope="col">Hinweise</th></tr></thead>
+<tbody>
+<tr><th scope="row">MX (Kailh, Gateron, Glorious)</th><td>Cherry-MX- und MX-artige Switches, 3-Pin und 5-Pin</td><td>Der häufigste Sockel; 5-Pin-Sockel nehmen beide Arten</td></tr>
+<tr><th scope="row">Choc (Kailh)</th><td>Flache Kailh-Choc-Switches, v1 und v2</td><td>Braucht Choc-Keycaps; siehe <a href="guide:low-profile-switches">Low-Profile-Switches</a></td></tr>
+<tr><th scope="row">Gateron Low Profile</th><td>Flache Gateron-Switches</td><td>Laut Gateron passt der KS-33 3.0 nur in NuPhys Nos75, Kick75, Air75 V3 und Node75</td></tr>
+<tr><th scope="row">Mill-Max</th><td>MX-Switches</td><td>Rüstet gelötete Platinen nach; die Sockel passen für Choc, aber die meisten Choc-Platinen haben zu kleine Löcher</td></tr>
+<tr><th scope="row">Magnetische Tastaturen</th><td>Ihre eigenen magnetischen Switches, auf manchen auch MX</td><td>Glorious und Cherry Xtrfy geben an, dass ihre Sockel auch MX-Switches nehmen</td></tr>
+</tbody>
+</table>
+<p>Switches, die einen Tastendruck ohne Metallkontakte erkennen, brauchen keinen besonderen Sockel, weil die Erkennung auf der Platine sitzt; Beispiele sind der <a href="db:maker/adomax">Adomax Flaretech</a> und der Input Club Silo. Manche magnetischen Tastaturen nutzen trotzdem Hot-Swap-Sockel in MX-Form. Die Glorious GMMK 3 HE nimmt in denselben Sockeln die magnetischen Switches von Glorious und MX-Switches mit 3 oder 5 Pins, und die <a href="db:keyboard/cherry-xtrfy-mx-8-2-pro-tmr-wireless">Cherry Xtrfy MX 8.2 Pro TMR</a> nimmt magnetische Cherry-MK-Switches ebenso wie mechanische MX-Switches. Eine Tastatur, die um eine einzige Switch-Familie gebaut ist, bildet die Ausnahme: Cherrys <a href="db:switch/cherry-mx-multipoint-silver">Multipoint Silver</a> läuft nur auf eigenen Multipoint-Platinen.</p>
+<p>Manche Switches sträuben sich gegen Sockel. Switches mit einem Bein, das viel breiter ist als das andere, etwa Kailh Pro, passen laut Keebio schlecht in Mill-Max-Sockel. Outemu-ICE-Switches tragen an jedem Bein einen eigenen Sockel und passen nur in Platinen für diese Bauweise.</p>
+<p>In der Tastatur-Datenbank von petitdoigt ist jede Tastatur mit Alps-, Topre- oder Buckling-Spring-Switches ohne Hot-Swap erfasst.</p>
+<p>Split-Tastaturen lassen meist die Wahl. Die <a href="db:keyboard/open-source-corne">Corne</a> gibt es als Cherry-Version (MX) und als Chocolate-Version (Choc), in der aktuellen v4 des Projekts auf GitHub beide mit Hot-Swap, und die Aurora-Bausätze von <a href="db:brand/splitkb">splitkb.com</a> gibt es mit MX-Hot-Swap, Choc-Hot-Swap oder zum Selbstlöten. Boardsources <a href="db:keyboard/boardsource-corne-wireless-smt-pcb">kabellose Corne-Platine</a> nimmt MX-, Choc-v1- und Choc-v2-Switches im selben Sockel. Mehr zu diesen Tastaturen steht in den Ratgebern zur <a href="guide:split-keyboard">Split-Tastatur</a> und zur <a href="guide:ortholinear-keyboard">ortholinearen Tastatur</a>.</p>
+
+<h2>Wie verbreitet sind Hot-Swap-Tastaturen?</h2>
+<p>In der Tastatur-Datenbank von petitdoigt ist Hot-Swap die Mehrheit. Die Zahlen gelten für ihre 989 Tastaturen am 25. November 2026 und stammen von den Produktseiten der Marken:</p>
+<table>
+<caption>Tastaturen nach Hot-Swap-Angabe, die 989 Tastaturen der Tastatur-Datenbank von petitdoigt, 25. November 2026</caption>
+<thead><tr><th scope="col">Hot-Swap-Angabe</th><th scope="col">Tastaturen</th><th scope="col">Was die Angabe bedeutet</th></tr></thead>
+<tbody>
+<tr><th scope="row">Keine</th><td>314</td><td>Die Switches sind gelötet</td></tr>
+<tr><th scope="row">5-Pin</th><td>232</td><td>Die Sockel nehmen 3-Pin- und 5-Pin-Switches</td></tr>
+<tr><th scope="row">Magnetisch</th><td>113</td><td>Sockel für magnetische Switches</td></tr>
+<tr><th scope="row">Ja, Sockel nicht angegeben</th><td>111</td><td>Hot-Swap angegeben, ohne Sockeltyp oder Pin-Zahl; alles MX-Tastaturen</td></tr>
+<tr><th scope="row">Andere</th><td>85</td><td>Ein Sockel außerhalb der übrigen Gruppen, meist Gateron Low Profile (38 Tastaturen)</td></tr>
+<tr><th scope="row">Nicht angegeben</th><td>82</td><td>Die Seiten der Marke sagen nicht, ob die Tastatur Hot-Swap hat</td></tr>
+<tr><th scope="row">3-Pin</th><td>30</td><td>Nur 3-Pin-Switches erfasst</td></tr>
+<tr><th scope="row">Choc</th><td>18</td><td>Kailh-Choc-Sockel</td></tr>
+<tr><th scope="row">Optisch</th><td>4</td><td>Optische Switches, die sich ohne Löten tauschen lassen</td></tr>
+</tbody>
+</table>
+<p>Zusammen sind das 593 Hot-Swap-Tastaturen von 989, 60 % der Datenbank und 65 % der 907 Tastaturen, deren Marke sich dazu äußert. Der Anteil hängt von der Größe der Tastatur ab und davon, wie sie verkauft wird. Von den 207 Tastaturen im 75-%-Format sind 158 Hot-Swap, von den 190 Tastaturen in voller Größe 72. Bausätze sind fast immer Hot-Swap (45 von 47), Barebones meistens (35 von 45), fertig aufgebaute Tastaturen in 510 von 888 Fällen. Tastaturen mit Topre-, Alps-, Buckling-Spring- oder flachen Cherry-Switches stehen alle in der Gruppe ohne Hot-Swap. Die Größen selbst erklärt der Ratgeber zu <a href="guide:keyboard-sizes">Tastaturgrößen</a>.</p>
+<p>Manche Tastaturen sind nur teilweise Hot-Swap. Bei der <a href="db:keyboard/ducky-origin">Ducky Origin</a> lassen sich laut Shopseite nur die großen Tasten tauschen (Esc, Rücktaste, Enter, beide Umschalttasten, Leertaste sowie 0, + und Enter des Nummernblocks); der Rest ist gelötet.</p>
+<p>Wenn du nur die Hot-Swap-Tastaturen einer Größe oder Preisklasse sehen willst, beschreib dem <a href="db:finder">Tastatur-Finder</a> die Tastatur, die du suchst, etwa „Hot-Swap-Tastatur mit 75 % unter 150 US-$“, und er filtert die Tastatur-Datenbank von petitdoigt.</p>
+
+<h2>Wie tauschst du Switches sicher?</h2>
+<p>Zieh den Stecker, nimm die Keycap ab, zieh den Switch gerade heraus und drück den neuen ein, bis er sitzt. Glorious gibt diese Reihenfolge vor:</p>
+<ol>
+<li>Schalte die Tastatur aus und zieh das Kabel ab.</li>
+<li>Heb die Keycap mit einem Keycap-Zieher gerade und gleichmäßig nach oben ab.</li>
+<li>Setz die Zinken des Switch-Ziehers in die Kerben an zwei gegenüberliegenden Seiten des Switch-Gehäuses und zieh gerade nach oben.</li>
+<li>Prüf die Pins des neuen Switches. Knips die beiden Kunststoffstifte nur ab, wenn die Platine 3-Pin-Switches nimmt.</li>
+<li>Dreh den Switch so, dass die Seite für die LED zu dir zeigt, und drück ihn gleichmäßig nach unten, bis beide Metallstifte im Sockel sitzen.</li>
+<li>Steck die Keycap wieder auf, schließ die Tastatur an und teste die Taste.</li>
+</ol>
+<p>Zwei Gewohnheiten schonen die Sockel. Prüf erstens vor jedem Einsetzen die Metallstifte: Laut Deskthority kann ein schief eingesetzter Switch seine Stifte verbiegen und beschädigen, und laut Glorious lässt sich ein verbogener Stift mit einer Pinzette gerade biegen, bleibt danach aber schwächer. Vermeide zweitens Gewalt. Laut Glorious sollte ein Switch ohne großen Druck hineingehen; wenn er sich sperrt, zieh ihn heraus und schau dir die Stifte an. Druck von oben kann die Pads eines oberflächenmontierten Sockels im Kailh-Stil von der Platine reißen. Deshalb setzen manche Tastaturen eine Kunststoffstütze unter den Sockel, und Keebio empfiehlt bei Tastaturen, die kräftige Anschläge abbekommen, Silikonpuffer unter der Platine, etwa einen pro vier oder fünf Switches.</p>
+<p>Jeder Wechsel bedeutet etwas Verschleiß, also halte einen Ersatz-Switch desselben Typs bereit.</p>
+<p>Neue Switches ändern, wie sich eine Taste anfühlt und wo deine Finger landen, also gib einem neuen Satz ein paar Minuten, bevor du urteilst. <a href="app:words">Tippe ein paar Runden Wörter</a> in petitdoigt mit den neuen Switches und achte darauf, welche Tasten deine Finger jetzt verfehlen. Der Trainer spielt Tastenklänge, die von 13 echten Switches aufgenommen wurden und die du in den Einstellungen aus einer Liste wählst. Der Ratgeber zu <a href="guide:switch-specs">Auslösekraft und Auslösepunkt</a> erklärt die Kraft- und Wegangaben auf der Switch-Packung, und der Ratgeber zum <a href="guide:touch-typing">Zehnfingersystem</a> zeigt die Fingerhaltung, die gleich bleibt, egal welcher Switch unter der Taste sitzt.</p>

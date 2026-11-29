@@ -1,0 +1,10 @@
+# Permanent moves. Workers static assets read this file; it is not served.
+# German and Spanish list pages renamed 2026-11-28 to the words people search.
+/de/tastaturen/hall-effekt-tastaturen/ /de/tastaturen/hall-effect-tastaturen/ 301
+/de/tastaturen/hall-effekt-tastaturen /de/tastaturen/hall-effect-tastaturen/ 301
+/de/tastaturen/full-size-tastaturen/ /de/tastaturen/tastaturen-mit-nummernblock/ 301
+/de/tastaturen/full-size-tastaturen /de/tastaturen/tastaturen-mit-nummernblock/ 301
+/es/teclados/teclados-efecto-hall/ /es/teclados/teclados-magneticos/ 301
+/es/teclados/teclados-efecto-hall /es/teclados/teclados-magneticos/ 301
+/es/teclados/teclados-perfil-bajo/ /es/teclados/teclados-low-profile/ 301
+/es/teclados/teclados-perfil-bajo /es/teclados/teclados-low-profile/ 301

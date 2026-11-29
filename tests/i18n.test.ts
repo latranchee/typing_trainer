@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import { FINGERS } from '../src/core/fingers';
 import { fingerName, fingerShort, preferredLang, preferredLayout, setUiLang, stringsOf, t } from '../src/core/i18n';
-import { readLaunch, withoutLaunch } from '../src/core/launch';
+import { leadWith, pageLang, readLaunch, withoutLaunch } from '../src/core/launch';
 import { ROW_IDS } from '../src/core/physical';
 import { LANGS } from '../src/core/store';
 
@@ -120,4 +120,16 @@ describe('links into the trainer', () => {
     expect(withoutLaunch('?demo=comp&layout=dvorak', '#pairs')).toBe('?demo=comp#pairs');
     expect(withoutLaunch('', '')).toBe('');
   });
+
+  it('puts the page language first and keeps the browser region in that language', () => {
+    expect(pageLang({ dataset: { ui: 'de' } })).toBe('de');
+    expect(pageLang({ dataset: {} })).toBeUndefined();
+    expect(pageLang({ dataset: { ui: 'ja' } })).toBeUndefined();
+    expect(leadWith('es', ['en-US', 'es-ES'])).toEqual(['es-ES', 'en-US']);
+    expect(leadWith('de', ['en-US', 'fr-CA'])).toEqual(['de', 'en-US', 'fr-CA']);
+    expect(preferredLang(leadWith('de', ['fr-CA']))).toBe('de');
+    expect(preferredLayout(leadWith('es', ['en-US', 'es-ES']))).toBe('es');
+    expect(preferredLayout(leadWith('es', ['en-US']))).toBe('latam');
+  });
 });
+

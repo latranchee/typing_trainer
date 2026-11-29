@@ -1,0 +1,121 @@
+<!--meta
+{
+  "id": "hall-effect-switches",
+  "lang": "de",
+  "slug": "hall-effect-switches",
+  "title": "Hall Effect Switches: Funktion, Rapid Trigger und Tastaturen",
+  "description": "Hall Effect Switches lesen die Position eines Magneten in der Taste: wie sie funktionieren, was Rapid Trigger ist und was Wooting, Gateron und andere angeben.",
+  "h1": "Hall Effect Switches: wie eine magnetische Tastatur funktioniert",
+  "keyword": "Hall Effect Switches",
+  "keywords_secondary": ["Hall Effect Tastatur", "magnetische Switches", "Rapid Trigger Tastatur", "magnetic switches keyboard", "TMR Switches"],
+  "summary": "Hall Effect Switches tragen einen kleinen Magneten, und ein Sensor auf der Platine misst, wie nah er ist, während die Taste nach unten wandert. Weil die Tastatur die Position jeder Taste in jedem Moment kennt, stellst du den Auslösepunkt pro Taste ein und nutzt Rapid Trigger, das eine Taste zurücksetzt und auslöst, sobald sie sich bewegt. Fast alle diese Switches sind linear und brauchen eine Tastatur, die für sie gebaut ist.",
+  "faq": [
+    {"q": "Was ist eine Hall Effect Tastatur?", "a": "Eine Tastatur, deren Switches einen Magneten tragen, während ein Hall-Sensor auf der Platine das Magnetfeld misst. Der Sensor meldet, wie tief jede Taste gedrückt ist, und kein Metallkontakt schließt sich. Wooting, SteelSeries, Corsair und Keychron verkaufen Tastaturen dieser Bauart."},
+    {"q": "Was ist Rapid Trigger?", "a": "Eine Firmware-Funktion, die eine Taste loslässt, sobald sie sich nach oben bewegt, und wieder auslöst, sobald sie nach unten geht, an jeder Stelle des Wegs. Laut Wooting setzt Rapid Trigger die Tasten in dem Moment zurück und aktiviert sie, in dem du dich bewegst, und die Empfindlichkeit für Drücken und Loslassen lässt sich getrennt einstellen."},
+    {"q": "Sind Hall-Effect- und TMR-Switches dasselbe?", "a": "Sie teilen den Magneten im Switch und unterscheiden sich im Sensor. Ein Hall-Sensor erzeugt eine Spannung, die proportional zum Magnetfeld ist. Ein TMR-Sensor (Tunnel-Magnetowiderstand) ändert mit dem Feld seinen elektrischen Widerstand. Logitech, Cherry und Akko verkaufen TMR-Tastaturen mit derselben einstellbaren Auslösung."},
+    {"q": "Passen magnetische Switches in jede Hot-Swap-Tastatur?", "a": "Nur in eine Tastatur, die für sie gebaut ist. Der Sensor sitzt unter jedem Sockel auf der Platine, und eine normale Platine mit Kontakt-Sockeln kann keinen Magneten lesen. Laut Wooting werden Switches ohne Magnet nicht erkannt, und Wooting empfiehlt seine eigenen Lekker-Switches."},
+    {"q": "Taugen Hall-Effect-Tastaturen zum Tippen?", "a": "Die Tester sind uneins. PC Gamer hielt die Wooting 60HE v2 für gut zum Spielen und zum Tippen, TechRadar vermisste bei den analogen Switches der Logitech PRO X TKL Rapid die taktile Rückmeldung. Fast alle magnetischen Switches sind linear, also fühlen sie sich wie ein linearer Switch an."}
+  ],
+  "sources": [
+    {"title": "Wikipedia: Hall effect sensor", "url": "https://en.wikipedia.org/wiki/Hall_effect_sensor"},
+    {"title": "Wikipedia: Tunnel magnetoresistance", "url": "https://en.wikipedia.org/wiki/Tunnel_magnetoresistance"},
+    {"title": "Wooting: Wooting 60HE v2", "url": "https://wooting.io/wooting-60he-v2"},
+    {"title": "Wooting: Lekker switch Linear60 (L60) V2", "url": "https://wooting.io/product/lekker-switch-l60-v2"},
+    {"title": "Wooting: Lekker switch Linear45 (L45) V2", "url": "https://wooting.io/product/lekker-switch-l45-v2"},
+    {"title": "Wooting: Lekker Tikken Medium switch", "url": "https://wooting.io/product/wooting-lekker-tikken-medium-switch"},
+    {"title": "Gateron: KS-20 Magnetic Orange", "url": "https://www.gateron.com/products/gateron-ks-20-magnetic-orange-hall-sensor-switch-set"},
+    {"title": "Gateron: Magnetic Jade Pro", "url": "https://www.gateron.com/products/gateron-magnetic-jade-pro-switch-set"},
+    {"title": "SteelSeries: Apex Pro Gen 3", "url": "https://steelseries.com/gaming-keyboards/apex-pro-gen-3"},
+    {"title": "SteelSeries: keyboard gaming switches", "url": "https://steelseries.com/innovation/keyboard-gaming-switches"},
+    {"title": "Corsair: MGX magnetic key switches explained", "url": "https://www.corsair.com/us/en/explorer/gamer/keyboards/corsair-mgx-magnetic-key-switches-explained/"},
+    {"title": "Corsair: key switches compared", "url": "https://www.corsair.com/us/en/explorer/gamer/keyboards/corsair-key-switches-compared/"},
+    {"title": "Razer: Razer Analog Optical Switch", "url": "https://www.razer.com/technology/razer-analog-optical-switch"},
+    {"title": "Logitech G: G512 X 75 gaming keyboard", "url": "https://www.logitechg.com/en-us/shop/p/g512-x-75-gaming-keyboard"},
+    {"title": "PC Gamer: Wooting 60HE v2 review", "url": "https://www.pcgamer.com/hardware/gaming-keyboards/wooting-60he-v2-review/"},
+    {"title": "RTINGS: Wooting 60HE v2 review", "url": "https://www.rtings.com/keyboard/reviews/wooting/60he-v2-magnetic"},
+    {"title": "PC Gamer: Wooting 80HE review", "url": "https://www.pcgamer.com/hardware/gaming-keyboards/wooting-80he-review/"},
+    {"title": "Tom's Hardware: Wooting Two HE review", "url": "https://www.tomshardware.com/reviews/wooting-two-he"},
+    {"title": "TechRadar: Logitech PRO X TKL Rapid review", "url": "https://www.techradar.com/computing/keyboards/logitech-pro-x-tkl-rapid-gaming-keyboard-review"},
+    {"title": "PC Gamer: Logitech G Pro X TKL Rapid review", "url": "https://www.pcgamer.com/hardware/gaming-keyboards/logitech-g-pro-x-tkl-rapid-review/"},
+    {"title": "PC Gamer: Logitech G515 Rapid TKL review", "url": "https://www.pcgamer.com/hardware/gaming-keyboards/logitech-g515-rapid-tkl-review/"},
+    {"title": "TechRadar: Corsair K70 Pro TKL review", "url": "https://www.techradar.com/computing/keyboards/corsair-k70-pro-tkl-review"},
+    {"title": "TechRadar: Razer Huntsman V3 Tenkeyless 8KHz review", "url": "https://www.techradar.com/computing/keyboards/razer-huntsman-v3-tenkeyless-8khz-review"},
+    {"title": "RTINGS: Ducky One X review", "url": "https://www.rtings.com/keyboard/reviews/ducky/one-x"},
+    {"title": "PC Gamer: Cherry Xtrfy K5 Pro TMR Compact review", "url": "https://www.pcgamer.com/hardware/gaming-keyboards/cherry-k5-pro-tmr-compact-review/"}
+  ],
+  "updated": "2026-11-28",
+  "try": {"label": "Übe im Browser mit Wörtern, jede Taste in der Farbe ihres Fingers", "drill": "words"}
+}
+-->
+<p>Ein Hall-Effect-Switch misst, wo die Taste gerade ist. Ein kleiner Magnet bewegt sich mit dem Stem, und ein Sensor auf der Platine liest in jedem Moment ab, wie stark das Magnetfeld ist. So verfolgt die Tastatur den ganzen Weg der Taste von oben bis zum Anschlag, und das macht einen einstellbaren Auslösepunkt und Rapid Trigger möglich. Die <a href="guide:keyboard-switches">Übersicht der Tastatur-Switches</a> stellt die anderen Verfahren vor, mit denen eine Tastatur einen Tastendruck erkennt.</p>
+
+<h2>Wie funktionieren Hall Effect Switches?</h2>
+<p>Der Tastendruck bringt einen Magneten näher an einen Hall-Sensor, und der Sensor gibt ein Signal aus, das dem Magnetfeld folgt. Ein Hall-Element ist ein dünner Metallstreifen, durch den ein konstanter Strom fließt; Elektroden an seinen Seiten greifen eine Spannung ab, die proportional zu dem Anteil des Magnetfelds ist, der senkrecht zu diesem Strom steht. Das ist der Hall-Effekt. Ein linearer Hall-Sensor gibt diesen Wert laufend weiter, sodass die Firmware der Tastatur daraus eine Tastenposition berechnen kann.</p>
+<p>Ein herkömmlicher mechanischer Switch schließt an einem festen Punkt des Wegs einen Metallkontakt. Ein Hall-Effect-Switch hat keinen Kontakt, der sich schließen müsste. Die Firmware vergleicht den Messwert des Sensors mit einer Schwelle, die du wählst, und die Taste löst aus, wenn der Wert sie überschreitet. Auf der <a href="db:keyboard/wooting-60he-v2">Wooting 60HE v2</a> erkennen Hall-Sensoren auf der bestückten Platine den Magneten in jedem Lekker-Switch.</p>
+<p>Die Idee ist älter als Gaming-Tastaturen. Ingenieure von Honeywell entwickelten Ende der 1960er-Jahre Tastatur-Switches mit Hall-Effekt; sie waren teuer und kamen vor allem in der Luft- und Raumfahrt und in militärischen Systemen zum Einsatz.</p>
+<p>Weil der Sensor auf der Platine sitzt, enthält der Switch selbst außer dem Magneten keine Elektronik. Die <a href="db:switches">petitdoigt-Switch-Datenbank</a> führt 129 magnetische Switches, von Gateron, Kailh, TTC, Wooting, SteelSeries, Corsair und vielen weiteren, und 119 davon sind linear. Eine Handvoll ist taktil oder clicky, ein paar sind leise.</p>
+
+<h2>Was ist eine einstellbare Auslösung?</h2>
+<p>Bei einer einstellbaren Auslösung wählst du, in welcher Tiefe jede Taste auslöst. Bei einem Kontakt-Switch steckt diese Tiefe im Metall; bei einem Hall-Effect-Switch ist sie eine Zahl in der Software.</p>
+<p>Laut Wootings Seite zur 60HE v2 stellt die Software Wootility den Auslösepunkt jeder Taste zwischen 0,1 und 4,0 mm in Schritten von 0,1 mm ein. Andere Hersteller veröffentlichen eigene Bereiche:</p>
+<table>
+<caption>Veröffentlichte Auslösebereiche von Hall Effect Switches, so wie jeder Hersteller sie angibt</caption>
+<thead><tr><th scope="col">Switch</th><th scope="col">Bereich</th><th scope="col">Gesamtweg</th><th scope="col">Kraft laut Hersteller</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="db:switch/wooting-lekker-l60-v2">Wooting Lekker L60 V2</a></th><td>0,1 bis 4,0 mm auf Wooting-Tastaturen</td><td>4,0 mm</td><td>40 gf zu Beginn des Drucks, 60 gf am Ende</td></tr>
+<tr><th scope="row"><a href="db:switch/wooting-lekker-l45-v2">Wooting Lekker L45 V2</a></th><td>0,1 bis 4,0 mm auf Wooting-Tastaturen</td><td>4,0 mm</td><td>30 gf zu Beginn, 45 gf am Ende</td></tr>
+<tr><th scope="row"><a href="db:switch/steelseries-omnipoint-3-0">SteelSeries OmniPoint 3.0</a></th><td>0,1 bis 4,0 mm, 40 Stufen</td><td>4,0 mm</td><td>Auf den geöffneten Seiten nicht angegeben</td></tr>
+<tr><th scope="row"><a href="db:switch/corsair-mgx-hyperdrive">Corsair MGX Hyperdrive</a></th><td>0,1 bis 3,8 mm in Corsairs Tabelle (im Text 4,0 mm)</td><td>4,0 mm</td><td>30 bis 55 g, steigend mit der gewählten Tiefe</td></tr>
+<tr><th scope="row"><a href="db:switch/corsair-mgx-hyperdrive-core">Corsair MGX Hyperdrive Core</a></th><td>0,2 bis 3,8 mm</td><td>4,0 mm</td><td>27 bis 40 g</td></tr>
+<tr><th scope="row"><a href="db:switch/gateron-ks-20-magnetic-orange">Gateron KS-20 Magnetic Orange</a></th><td>0,4 bis 3,6 mm</td><td>4,1 mm</td><td>38 gf zu Beginn und beim Auslösen</td></tr>
+</tbody>
+</table>
+<p>Corsair gibt an, dass sich die Kraft mit der eingestellten Auslösetiefe ändert, also gehören eine Kraftangabe und ein Bereich zusammen. Wooting nennt die Kraft zu Beginn und am Ende des Wegs, weil die Federkraft unterwegs steigt, und laut seinen Switch-Seiten lässt sich der Auslösepunkt nur auf Hall-Effect-Tastaturen per Software einstellen. Wie Hersteller die Kraft messen und angeben, erklärt der Ratgeber zu den <a href="guide:switch-specs">Switch-Daten</a>.</p>
+<p>Eine flache Einstellung löst schon bei leichter Berührung aus: Eine Taste, die auf 0,5 mm steht, reagiert früher auf einen aufliegenden Finger als eine Taste auf 2 mm. Der Ratgeber zur <a href="guide:typing-accuracy">Tippgenauigkeit</a> zeigt die Gewohnheiten, mit denen du versehentliche Anschläge selten hältst.</p>
+
+<h2>Was ist Rapid Trigger?</h2>
+<p>Mit Rapid Trigger folgt eine Taste der Richtung ihrer Bewegung. Sobald sie sich ein kleines Stück nach oben bewegt, lässt sie los; sobald sie wieder nach unten geht, löst sie aus, egal wo im Weg sie gerade steht. Ein normaler Switch muss erst wieder über seinen festen Rücksetzpunkt steigen, bevor er erneut auslösen kann.</p>
+<p>Laut Wooting setzt sein Rapid Trigger die Tasten in dem Moment zurück und aktiviert sie, in dem du dich bewegst; die Empfindlichkeit für Drücken und Loslassen lässt sich getrennt einstellen, und es gibt einen Modus namens Continuous Rapid Trigger. Abstände nennt Wooting keine. Razers Seite zu seinem analogen optischen Switch beschreibt dasselbe Verhalten: Die Tasten setzen sich zurück, sobald du den Finger leicht anhebst, und Razer stellt das als Vorteil in Shootern und Rhythmusspielen dar.</p>
+<p>In der <a href="db:keyboards">petitdoigt-Tastaturdatenbank</a> nennen 185 Tastaturen Rapid Trigger, und 206 von 989 Einträgen haben eine einstellbare Auslösung. Die Funktion hängt an Firmware und Sensor gemeinsam und taucht auch auf analogen optischen Tastaturen auf, etwa der <a href="db:keyboard/razer-huntsman-v3-pro">Razer Huntsman V3 Pro</a> (siehe <a href="guide:optical-switches">optische Switches</a>). Um die Tastaturen mit beidem aufzulisten, beschreib dem <a href="db:finder">Tastatur-Finder</a> deine Wunschtastatur, zum Beispiel „Hall Effect 65 % mit Rapid Trigger“, und er filtert die Datenbank.</p>
+
+<h2>Was ist analoge Eingabe?</h2>
+<p>Bei analoger Eingabe meldet die Tastatur, ob eine Taste unten ist, und dazu, wie tief sie gedrückt ist. Laut Wooting verfolgen seine Tastaturen die ganze Bewegung jedes Tastendrucks. Spiele, die diesen Wert lesen, können die Drucktiefe auf Tempo oder Lenkung legen, sodass ein halber Druck eine Figur oder ein Auto nur zum Teil bewegt.</p>
+<p>Nur Spiele und Programme, die dafür geschrieben sind, nutzen den Wert. Tom's Hardware sagte das im Test der Wooting Two HE direkt: Die Tastatur lasse sich sehr weit konfigurieren und mache beim Tüfteln Spaß, für analoge Eingabe brauche es aber unterstützte Spiele. Beim normalen Tippen bleiben die zusätzlichen Daten ungenutzt, und die Taste verhält sich wie jede andere, sobald ihr Auslösepunkt eingestellt ist.</p>
+
+<h2>Was unterscheidet Hall-Effect- und TMR-Switches?</h2>
+<p>TMR-Switches nutzen denselben Aufbau mit dem Magneten im Stem und lesen ihn mit einem anderen Sensor. Tunnel-Magnetowiderstand ist ein Effekt in einem magnetischen Tunnelkontakt, zwei Ferromagneten, die eine dünne Isolierschicht trennt. Sein elektrischer Widerstand hängt davon ab, wie die magnetischen Schichten zueinander ausgerichtet sind. Ein äußeres Magnetfeld ändert diese Ausrichtung, also verrät der Widerstand dem Sensor das Feld. Laut Wikipedia ersetzen solche Tunnelkontakte die Hall-Sensoren in vielen Anwendungen, die eine Position erfassen.</p>
+<p>Tastaturen, die als TMR verkauft werden, bieten dieselben Funktionen. Die Logitech G512 X hat Sockel, die ihre linearen analogen TMR-Switches oder gewöhnliche mechanische Switches mit 3 oder 5 Pins aufnehmen. Auch Akko, Epomaker, Cherry Xtrfy und Monsgeek verkaufen TMR-Tastaturen. Die K5 Pro TMR Compact von Cherry Xtrfy bekam von PC Gamer 76/100 als bequeme 65-%-Tastatur mit vielen Funktionen für den Wettkampf.</p>
+<p>Ein drittes Verfahren, die induktive Erkennung, steckt in der Ducky One X. Laut RTINGS stellen ihre induktiven Switches die Auslösung so genau ein wie die besten Hall-Effect-Tastaturen, sitzen aber locker in der Platine.</p>
+
+<h2>Welche Tastaturen und Switches nutzen den Hall-Effekt?</h2>
+<p>Jede große Gaming-Marke verkauft mindestens eine.</p>
+<ul>
+<li><strong>Wooting</strong> baut den Lekker-Switch, und in der <a href="https://wooting.io/wooting-60he-v2">60HE v2</a> sitzt der <a href="db:switch/wooting-lekker-tikken-medium">Lekker Tikken Medium</a>, angegeben mit 42 gf zu Beginn und 54 gf am Ende bei 4,0 mm Weg.</li>
+<li><strong>SteelSeries</strong> brachte OmniPoint 2019 mit der ersten Apex Pro heraus. Die <a href="https://steelseries.com/gaming-keyboards/apex-pro-gen-3">Apex Pro Gen 3</a> nutzt OmniPoint 3.0, mit Rapid Trigger, Rapid Tap und Protection Mode.</li>
+<li><strong>Corsair</strong> stellte MGX Hyperdrive mit der K70 MAX vor. Die <a href="db:keyboard/corsair-k70-pro-tkl">K70 Pro TKL</a>, die <a href="db:keyboard/corsair-makr-pro-75">MAKR PRO 75</a> und die <a href="db:keyboard/corsair-vanguard-pro-96">Vanguard PRO 96</a> nutzen MGX-Switches.</li>
+<li><strong>Razer</strong> hat eine Hall-Effect-Reihe: die Huntsman V3 HE Magnetic und die <a href="db:keyboard/razer-reclusa-mini-65">Reclusa Mini 65</a> mit Hot-Swap.</li>
+<li><strong>Gateron</strong> verkauft magnetische Switches, die andere Marken in ihre Tastaturen einbauen: die KS-20-Reihe, den <a href="db:switch/gateron-magnetic-jade-pro">Magnetic Jade Pro</a> mit angegebenen 36 gf Anfangskraft und Dutzende weitere Varianten in der petitdoigt-Switch-Datenbank.</li>
+<li><strong>Keychron und Lemokey</strong> haben Dutzende „HE“-Tastaturen, von der <a href="db:keyboard/keychron-q1-he">Q1 HE</a> bis zur <a href="db:keyboard/keychron-k2-he">K2 HE</a>.</li>
+<li><strong>Logitech G</strong> setzt magnetische analoge Switches in der PRO X TKL Rapid und der G515 Rapid TKL ein und TMR in der G512 X.</li>
+</ul>
+<p>Hot-Swap-Sockel für Magnet-Switches gibt es, und 113 Tastaturen in der petitdoigt-Tastaturdatenbank haben sie. Sie nehmen nur magnetische Switches auf, die für diese Tastatur gebaut sind; laut Wooting erkennt die 60HE v2 keine Switches ohne Magnet. Eine gewöhnliche <a href="guide:hot-swappable-keyboard">Hot-Swap-Tastatur</a>, deren Kontakt-Sockel Switches ohne Löten tauschen lassen, kann überhaupt keinen Magneten lesen, und so lassen sich die beiden Switch-Familien nicht gegeneinander austauschen.</p>
+
+<h2>Was haben Tester herausgefunden?</h2>
+<p>Tester loben Latenz und Einstellmöglichkeiten, und manche kritisieren das Tippgefühl.</p>
+<table>
+<caption>Ausgewählte Tests von Hall-Effect-, TMR- und analogen Tastaturen</caption>
+<thead><tr><th scope="col">Tastatur</th><th scope="col">Medium und Wertung</th><th scope="col">Was es schrieb</th></tr></thead>
+<tbody>
+<tr><th scope="row">Wooting 60HE v2</th><td>PC Gamer, 93/100</td><td>Wootings bisher beste Tastatur, gut zum Spielen und Tippen; teurer als die 60HE, und manche Tasten klingeln leicht</td></tr>
+<tr><th scope="row">Wooting 60HE v2</th><td>RTINGS</td><td>Herausragende Gaming-Tastatur mit extrem niedriger, gleichmäßiger Latenz, Rapid Trigger und SOCD-Optionen</td></tr>
+<tr><th scope="row"><a href="db:keyboard/wooting-80he">Wooting 80HE</a></th><td>PC Gamer, 78/100</td><td>Starke Hall-Effect-Switches und schlanke Web-Software, das Gehäuse biegt sich aber</td></tr>
+<tr><th scope="row">Logitech PRO X TKL Rapid</th><td>TechRadar, 3,5/5</td><td>Hervorragend verarbeitet und mit analogen Funktionen, den analogen Switches fehlt aber die taktile Rückmeldung</td></tr>
+<tr><th scope="row">Logitech G515 Rapid TKL</th><td>PC Gamer, 72/100</td><td>Gute Software und Rapid Trigger, aber nur mit Kabel, und die Switches fühlen sich bei langem Tippen hohl an</td></tr>
+<tr><th scope="row">Corsair K70 Pro TKL</th><td>TechRadar, 4/5</td><td>Starke Leistung der Hall-Effect-Switches ab Werk, mit einem großen Nachteil</td></tr>
+<tr><th scope="row"><a href="db:keyboard/razer-huntsman-v3-tenkeyless-8khz">Razer Huntsman V3 TKL 8KHz</a></th><td>TechRadar, 3,5/5</td><td>Sehr anpassbare analoge Tastatur, deren Switches wenig Rückmeldung geben</td></tr>
+</tbody>
+</table>
+<p>Latenz und Konfiguration bekommen gute Noten, die Kritik betrifft Rückmeldung, Anschlaggeräusch, Preis und Software. Wenn du stundenlang tippst, lies einen Test genau der Tastatur, die dich interessiert, und probier den Switch aus, wo es geht, denn ein magnetischer linearer Switch hat keinen Druckpunkt. Der Vergleich <a href="guide:linear-vs-tactile-vs-clicky">lineare, taktile und clicky Switches</a> erklärt, was das in der Praxis heißt, und der Ratgeber zu <a href="guide:keyboard-sizes">Tastaturgrößen</a> hilft bei der Formatfrage, denn viele Hall-Effect-Tastaturen gibt es als 60 %, 65 %, 75 % oder TKL.</p>
+
+<h2>Machen Hall Effect Switches das Tippen schneller?</h2>
+<p>Keine Quelle misst das Tipptempo auf Hall-Effect-Tastaturen. Die veröffentlichten Vorteile betreffen die Reaktionszeit, die einstellbare Auslösung und Spiele, die analoge Eingabe lesen. petitdoigt bietet im Browser Übungen, in denen jede Taste die Farbe ihres Fingers trägt, mit Tastenklängen von 13 echten Switches, die du in den Einstellungen aus einer Liste wählst, und verspricht keinen Tempogewinn. Fang mit dem Ratgeber zum <a href="guide:touch-typing">Zehnfingersystem</a> an und nimm den Switch, mit dem du eine Taste drückst, ohne Nachbartasten mitzunehmen. Wenn es leiser sein soll, stellt der Ratgeber zu <a href="guide:quiet-switches">leisen Switches</a> Silent-Varianten vor; Gateron verkauft leise magnetische Switches wie den Magnetic Jade Silent.</p>
