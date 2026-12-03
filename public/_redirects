@@ -8,3 +8,6 @@
 /es/teclados/teclados-efecto-hall /es/teclados/teclados-magneticos/ 301
 /es/teclados/teclados-perfil-bajo/ /es/teclados/teclados-low-profile/ 301
 /es/teclados/teclados-perfil-bajo /es/teclados/teclados-low-profile/ 301
+# Spanish full-size list renamed 2026-12-03: people search "con teclado numérico", not "tamaño completo".
+/es/teclados/teclados-tamano-completo/ /es/teclados/teclados-con-teclado-numerico/ 301
+/es/teclados/teclados-tamano-completo /es/teclados/teclados-con-teclado-numerico/ 301

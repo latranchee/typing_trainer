@@ -24,6 +24,38 @@ export const APP_PAGES = {
       ],
     },
   },
+  fr: {
+    // How French speakers ask for a typing tool; "cours de dactylo" rides along in the title.
+    // The guide "Dactylographie" (fr/dactylographie/) explains the method; this page is the tool.
+    slug: 'apprendre-a-taper-au-clavier',
+    title: 'Apprendre à taper au clavier : cours de dactylo gratuit · petitdoigt',
+    description: 'Apprenez à taper au clavier, gratuitement et sans inscription. Chaque touche a la couleur du doigt qui la frappe, sur AZERTY et 10 autres dispositions.',
+    noscript: {
+      lead: "L'entraîneur a besoin de JavaScript. Les guides fonctionnent sans :",
+      links: [
+        ['fr/', 'Guides de frappe'],
+        ['fr/claviers/', 'Claviers'],
+        ['fr/claviers/recherche/', 'Recherche de clavier'],
+        ['fr/switchs/', 'Switchs de clavier'],
+      ],
+    },
+  },
+  es: {
+    // The tool query in Spanish ("mecanografía online", with "gratis" and "curso" in the title),
+    // apart from the guide "Mecanografía al tacto" (es/mecanografia-al-tacto/), which explains the method.
+    slug: 'mecanografia-online',
+    title: 'Mecanografía online gratis: curso sin registro · petitdoigt',
+    description: 'Mecanografía online gratis y sin registro. Cada tecla tiene el color del dedo que la pulsa, en el teclado español, el latinoamericano y 9 distribuciones más.',
+    noscript: {
+      lead: 'El entrenador necesita JavaScript. Las guías funcionan sin él:',
+      links: [
+        ['es/', 'Guías de mecanografía'],
+        ['es/teclados/', 'Teclados'],
+        ['es/teclados/buscador/', 'Buscador de teclados'],
+        ['es/switches/', 'Switches de teclado'],
+      ],
+    },
+  },
 };
 
 /** The trainer page of this language from the root, without a leading slash: '' for the root. */

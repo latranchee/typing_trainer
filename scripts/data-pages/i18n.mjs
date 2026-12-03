@@ -167,7 +167,7 @@ export const LIST_TEXT = {
   'full-size-keyboards': {
     fr: { slug: 'claviers-pleine-taille', name: 'Claviers pleine taille', what: 'claviers pleine taille et 96 %, avec pavé numérique', q: 'pleine taille' },
     de: { slug: 'tastaturen-mit-nummernblock', name: 'Tastaturen mit Nummernblock', what: 'Tastaturen in voller Größe und 96-%-Tastaturen, beide mit Nummernblock', q: 'mit nummernblock' },
-    es: { slug: 'teclados-tamano-completo', name: 'Teclados de tamaño completo', what: 'teclados de tamaño completo y 96 %, con teclado numérico', q: 'tamaño completo' },
+    es: { slug: 'teclados-con-teclado-numerico', name: 'Teclados con teclado numérico', what: 'teclados de tamaño completo y 96 %, ambos con teclado numérico', q: 'con teclado numérico' },
   },
   'mac-keyboards': {
     fr: { slug: 'claviers-mecaniques-mac', name: 'Claviers mécaniques pour Mac', what: 'claviers mécaniques dont la marque indique la compatibilité macOS', q: 'pour mac' },
