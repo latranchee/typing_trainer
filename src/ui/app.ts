@@ -43,6 +43,7 @@ import { dayStreak, fingerGain, HOT_BASE, isAhead, isHot, setVerdict, Streak, ST
 import type { DrillId, Lang, Settings } from '../core/store';
 import { DRILL_IDS, LANGS, Store } from '../core/store';
 import { attachSoft, foldTyped } from '../core/soft';
+import { track } from '../core/track';
 import type { KeySound } from '../core/switches';
 import { SWITCHES } from '../core/switches';
 import { AnchorsDrill } from '../drills/anchors';
@@ -627,6 +628,17 @@ export class App implements DrillHost {
         chars: stats.chars,
         secs: Math.round(stats.activeMs / 100) / 10,
         keys,
+      });
+      // The site's own count of finished sets: the drill and how it went, never the text.
+      track('set_finished', {
+        drill: this.drill.id,
+        layout: layout.id,
+        lang: settings.lang,
+        ui: settings.ui,
+        input: this.inputKind,
+        wpm: Math.round(stats.wpm),
+        accuracy: Math.round(stats.accuracy * 100),
+        secs: Math.round(stats.activeMs / 1000),
       });
     }
 

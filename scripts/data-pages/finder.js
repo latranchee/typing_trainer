@@ -709,6 +709,7 @@ if (typeof document !== 'undefined') {
   let db = null;
   let sort = 'price';
   let limit = 30;
+  let heard = { results: 0, filters: 0, unread: '' };
   let kits = new URL(location.href).searchParams.get('kits') === '1';
   const n = (x) => x.toLocaleString(loc);
   // Where keyboard pages live, relative to this page (the record pages of the page's language, or English).
@@ -755,6 +756,7 @@ if (typeof document !== 'undefined') {
     const isKit = (k) => k.kind === 'kit' || k.kind === 'pcb';
     const shown = (k) => kits || askedKind || !isKit(k);
     const list = exact.filter(shown).sort(sorter[sort]);
+    heard = { results: list.length, filters: groups.length, unread: unknown.join(' ').slice(0, 80) };
     const hiddenKits = exact.length - list.length;
     const nearShown = near.filter(({ k }) => shown(k));
     const pool = db.keyboards.filter(shown).length;
@@ -778,6 +780,7 @@ if (typeof document !== 'undefined') {
   }
 
   let timer = 0;
+  let told = 0;
   function update() {
     limit = 30;
     const url = new URL(location.href);
@@ -787,6 +790,10 @@ if (typeof document !== 'undefined') {
     else url.searchParams.delete('kits');
     history.replaceState(null, '', url);
     render();
+    clearTimeout(told);
+    const q = input.value.trim();
+    // Counted once the typing stops (window.pd: scripts/analytics/gate.mjs); the words themselves, never who typed them.
+    if (q) told = setTimeout(() => window.pd?.('finder_search', { q: q.slice(0, 120), lang, ...heard, kits }), 2000);
   }
   input.addEventListener('input', () => {
     clearTimeout(timer);

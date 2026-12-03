@@ -11,6 +11,7 @@ import { STAGGER_NAMES, boardShapes, fingerChart, staggerShapes } from './figure
 import { dbPath, finderPath, hubPath } from '../data-pages/db.mjs';
 import { DB_LANGS } from '../data-pages/i18n.mjs';
 import { APP_PAGES, appAlternates, appPath, trainerHref } from '../app-pages/pages.mjs';
+import { GATE } from '../analytics/gate.mjs';
 import { GUIDE_LANGS, PAGE_IDS } from './pages.mjs';
 import { GROUPS, STRINGS } from './strings.mjs';
 
@@ -335,6 +336,7 @@ ${html}
 </main>
 ${footer(lang, depth)}
 ${TOC_SCRIPT}
+${GATE}
 </body>
 </html>
 `;
@@ -385,6 +387,7 @@ ${header(lang, depth, alternates, 'index')}
   </div>
 </main>
 ${footer(lang, depth)}
+${GATE}
 </body>
 </html>
 `;

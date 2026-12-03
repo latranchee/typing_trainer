@@ -1,6 +1,7 @@
 import type { Lang } from '../core/lang';
 import type { Account, KeyboardInfo, RunAnswer, RunSubmit } from '../core/online';
 import type { Store } from '../core/store';
+import { track } from '../core/track';
 import { api, ApiError } from './api';
 
 /** Where the profile an account follows is remembered, on this device. */
@@ -99,6 +100,7 @@ export class Online {
       try {
         const done = await api.finishByToken(token);
         this.signedIn(done.account);
+        if (done.created) track('account_created', { by: 'link' });
         outcome = { created: done.created };
       } catch (error) {
         this.changed();
@@ -121,6 +123,7 @@ export class Online {
   async finishByCode(email: string, code: string): Promise<{ created: boolean }> {
     const done = await api.finishByCode(email, code);
     this.signedIn(done.account);
+    if (done.created) track('account_created', { by: 'code' });
     return { created: done.created };
   }
 

@@ -3,6 +3,7 @@ import type { InputKind, RankedDrill, RoomConfig, RunSubmit } from '../src/core/
 import { RANKED_DRILLS, ROOM_CODE } from '../src/core/online';
 import type { TextKind } from '../src/core/texts';
 import { isTrainerText, TEXT_ID, TEXT_KINDS } from '../src/core/texts';
+import { analyticsScript, proxyPostHog } from './analytics';
 import { accountOf, deleteAccount, readProfile, suggestKeyboards, updateAccount, writeProfile } from './account';
 import { clearCookie, finishSignIn, requireUser, session, signOut, startSignIn } from './auth';
 import { database } from './db';
@@ -151,8 +152,10 @@ async function api(request: Request, env: Env, url: URL): Promise<Response> {
 }
 
 export default {
-  async fetch(request: Request, env: Env): Promise<Response> {
+  async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
+    if (url.pathname.startsWith('/ingest/')) return proxyPostHog(request, ctx, url);
+    if (url.pathname === '/api/ph.js') return analyticsScript(request, env);
     if (!url.pathname.startsWith('/api/')) return env.ASSETS.fetch(request);
     try {
       return await api(request, env, url);

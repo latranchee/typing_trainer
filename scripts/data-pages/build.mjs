@@ -19,6 +19,7 @@ import { strings } from './strings.mjs';
 import { parseGuide } from '../guides/content.mjs';
 import { STRINGS as GUIDE_STRINGS } from '../guides/strings.mjs';
 import { appPath, trainerHref } from '../app-pages/pages.mjs';
+import { GATE } from '../analytics/gate.mjs';
 
 const SITE = 'https://petitdoigt.ca';
 const repo = join(import.meta.dirname, '..', '..');
@@ -146,6 +147,7 @@ ${body}
   <nav class="foot-links" aria-label="${esc(t.sectionsAria)}"><a href="${u}${lang}/">${esc(t.footLinks.guides)}</a><a href="${u}${hubPath('keyboards', lang)}">${esc(t.footLinks.keyboards)}</a><a href="${u}${finderPath(lang)}">${esc(t.footLinks.finder)}</a><a href="${u}${hubPath('switches', lang)}">${esc(t.footLinks.switches)}</a><a href="https://github.com/latranchee/typing_trainer">${esc(t.footLinks.source)}</a></nav>
 </footer>
 ${scripts}
+${GATE}
 </body>
 </html>
 `;

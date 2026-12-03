@@ -10,4 +10,6 @@ export interface Env {
   MAIL_FROM: string;
   /** "1" in local development only (.dev.vars): the sign-in answer carries the link and the code instead of sending them. */
   ECHO_LINKS?: string;
+  /** PostHog project token (a secret, set with `wrangler secret put POSTHOG_TOKEN`). Without it the pages count nothing. */
+  POSTHOG_TOKEN?: string;
 }

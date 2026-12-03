@@ -50,5 +50,6 @@
       </nav>
     </noscript>
     <script type="module" src="/src/main.ts"></script>
+    <script>(()=>{if(window.pd)return;const q=[],o={capture:true,passive:true},on=['pointerdown','pointermove','keydown','touchstart','scroll','wheel'],load=()=>{const s=document.createElement('script');s.src='/api/ph.js';s.async=true;document.head.append(s)},go=()=>{on.forEach((e)=>removeEventListener(e,go,o));'requestIdleCallback'in window?requestIdleCallback(load,{timeout:3000}):setTimeout(load,200)};window.pd=(e,p)=>{q.push([e,p])};window.pd.q=q;on.forEach((e)=>addEventListener(e,go,o))})();</script>
   </body>
 </html>
